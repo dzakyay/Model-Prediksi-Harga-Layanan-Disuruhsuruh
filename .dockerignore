@@ -1,0 +1,23 @@
+# Exclude datasets, notebooks, scripts, tests, and old v1 artifacts from Docker build
+data/
+notebooks/
+scripts/
+tests/
+*.ipynb
+*.pdf
+implementation_plan.md
+
+# Old v1 model files (keep only layer2_*.joblib)
+models/model_antar_barang_motor.joblib
+models/model_antar_barang_mobil.joblib
+models/model_titip_beli.joblib
+models/model_cleaning.joblib
+models/model_metadata.json
+
+# Python / IDE / cache files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.git/
+.env

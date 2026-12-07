@@ -1,0 +1,153 @@
+{
+    "project": "Smart Pricing Predictor V2 - Arsitektur 2-Layer (UMKM disuruhsuruh)",
+    "updated_at": "2026-12-07T11:38:37.258259",
+    "team": "A26-CS031",
+    "excluded_services": {
+        "cleaning": "Dikeluarkan dari pemodelan ML karena parameter lapangan terlalu dinamis dan inkonsisten."
+    },
+    "services": {
+        "antar_barang_motor": {
+            "service_name": "Antar Barang (Motor)",
+            "architecture": "2-Layer Additive Bounded (SOP Base + ML Delta)",
+            "model_file": "models/layer2_antar_barang_motor.joblib",
+            "layer1_features": [
+                "distance_km",
+                "additional_stops"
+            ],
+            "layer2_features": {
+                "numeric": [],
+                "categorical": [
+                    "is_night_order",
+                    "urgency_level",
+                    "item_condition",
+                    "pickup_location",
+                    "delivery_location"
+                ]
+            },
+            "guardrail": {
+                "alpha": 1.0,
+                "min_cap_rp": 0,
+                "max_cap_rp": 40000,
+                "min_total_price_rp": 15000,
+                "round_unit_rp": 500
+            },
+            "best_params": {
+                "regressor__max_depth": 10,
+                "regressor__min_samples_split": 5,
+                "regressor__n_estimators": 100
+            },
+            "metrics": {
+                "Total_MAE": 766.7,
+                "Total_RMSE": 1869.57,
+                "Total_R2": 0.9545,
+                "Avg_Layer2_Share_Pct": 9.32
+            }
+        },
+        "antar_barang_mobil": {
+            "service_name": "Antar Barang (Mobil / Pickup)",
+            "architecture": "2-Layer Additive Bounded (SOP Base + ML Delta)",
+            "model_file": "models/layer2_antar_barang_mobil.joblib",
+            "layer1_features": [
+                "distance_km",
+                "additional_stops"
+            ],
+            "layer2_features": {
+                "numeric": [],
+                "categorical": [
+                    "is_night_order",
+                    "urgency_level",
+                    "item_condition",
+                    "pickup_location",
+                    "delivery_location"
+                ]
+            },
+            "guardrail": {
+                "alpha": 1.0,
+                "min_cap_rp": 0,
+                "max_cap_rp": 98000,
+                "min_total_price_rp": 175000,
+                "round_unit_rp": 1000
+            },
+            "best_params": {
+                "regressor__max_depth": null,
+                "regressor__min_samples_split": 2,
+                "regressor__n_estimators": 50
+            },
+            "metrics": {
+                "Total_MAE": 0.0,
+                "Total_RMSE": 0.0,
+                "Total_R2": 1.0,
+                "Avg_Layer2_Share_Pct": 8.15
+            }
+        },
+        "titip_beli": {
+            "service_name": "Titip Beli",
+            "architecture": "2-Layer Additive Bounded (SOP Base + ML Delta)",
+            "model_file": "models/layer2_titip_beli.joblib",
+            "layer1_features": [
+                "distance_km"
+            ],
+            "layer2_features": {
+                "numeric": [
+                    "item_count",
+                    "store_count"
+                ],
+                "categorical": [
+                    "shopping_location",
+                    "difficulty_item",
+                    "difficulty_level"
+                ]
+            },
+            "guardrail": {
+                "alpha": 1.0,
+                "min_cap_rp": 5000,
+                "max_cap_rp": 15000,
+                "min_total_price_rp": 20000,
+                "round_unit_rp": 500
+            },
+            "best_params": {
+                "regressor__max_depth": null,
+                "regressor__min_samples_split": 2,
+                "regressor__n_estimators": 50
+            },
+            "metrics": {
+                "Total_MAE": 0.0,
+                "Total_RMSE": 0.0,
+                "Total_R2": 1.0,
+                "Avg_Layer2_Share_Pct": 34.11
+            }
+        }
+    },
+    "side_quest_balancing_summary": [
+        {
+            "Layanan": "Antar Barang (Motor)",
+            "Ukuran Train Asli": 1600,
+            "Ukuran Balanced": 2772,
+            "MAE Asli (Rp)": 796.06,
+            "MAE Balanced (Rp)": 819.72,
+            "R2 Asli": 0.9515,
+            "R2 Balanced": 0.9457,
+            "Efek Balancing": "Tidak Meningkat (Train Asli Optimal)"
+        },
+        {
+            "Layanan": "Antar Barang (Mobil / Pickup)",
+            "Ukuran Train Asli": 1600,
+            "Ukuran Balanced": 2625,
+            "MAE Asli (Rp)": 0.0,
+            "MAE Balanced (Rp)": 0.0,
+            "R2 Asli": 1.0,
+            "R2 Balanced": 1.0,
+            "Efek Balancing": "Tidak Meningkat (Train Asli Optimal)"
+        },
+        {
+            "Layanan": "Titip Beli",
+            "Ukuran Train Asli": 1600,
+            "Ukuran Balanced": 1695,
+            "MAE Asli (Rp)": 0.0,
+            "MAE Balanced (Rp)": 0.0,
+            "R2 Asli": 1.0,
+            "R2 Balanced": 1.0,
+            "Efek Balancing": "Tidak Meningkat (Train Asli Optimal)"
+        }
+    ]
+}

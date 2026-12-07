@@ -1,0 +1,401 @@
+id,item_count,difficulty_item,shopping_location,store_count,difficulty_level,distance_km,total_price
+TTB-1419,15,sederhana,Pasar Pagi,1,sederhana,4.69,29000
+TTB-1301,3,sederhana,Pasar Pagi,2,kompleks,3.82,32000
+TTB-1399,11,sederhana,Supermarket Hypermart,3,kompleks,12.05,50000
+TTB-0046,15,sulit/khusus,Toko Bangunan Samarinda,1,kompleks,1.42,30000
+TTB-1902,15,sedang/banyak,Apotek,2,kompleks,7.81,40000
+TTB-1046,2,sederhana,Alfamidi,1,sederhana,8.25,32000
+TTB-1786,6,sederhana,Pasar Segiri,1,sederhana,3.0,25000
+TTB-1485,1,sedang/banyak,Pasar Segiri,1,sederhana,4.54,29000
+TTB-1906,6,sedang/banyak,Pasar Segiri,2,kompleks,9.39,44000
+TTB-1662,1,sederhana,Toko Bangunan Samarinda,1,sederhana,1.98,20000
+TTB-0246,1,sedang/banyak,Indomaret,1,sederhana,2.15,25000
+TTB-0944,2,sederhana,Pasar Pagi,1,sederhana,2.54,20000
+TTB-0782,4,sederhana,Indomaret,2,kompleks,6.73,38000
+TTB-1162,10,sederhana,Toko Perlengkapan Rumah,1,sederhana,4.19,29000
+TTB-1348,15,sederhana,Mall Lembuswana,1,sederhana,2.82,25000
+TTB-1289,15,sederhana,Alfamidi,1,sederhana,2.21,25000
+TTB-1340,1,sedang/banyak,Pasar Segiri,1,sederhana,2.46,25000
+TTB-0065,10,sederhana,Supermarket Hypermart,1,sederhana,5.23,31000
+TTB-0306,14,sulit/khusus,Apotek,1,kompleks,2.83,30000
+TTB-0211,14,sederhana,Mall Lembuswana,1,sederhana,2.04,25000
+TTB-1949,15,sulit/khusus,Supermarket Hypermart,1,kompleks,3.98,32000
+TTB-1208,1,sulit/khusus,Pasar Pagi,1,kompleks,1.75,30000
+TTB-0411,5,sederhana,Pasar Segiri,1,sederhana,2.99,25000
+TTB-0946,3,sedang/banyak,Supermarket Hypermart,1,sederhana,4.15,29000
+TTB-1349,15,sederhana,Toko Perlengkapan Rumah,1,sederhana,6.78,33000
+TTB-0635,5,sedang/banyak,Toko Perlengkapan Rumah,1,sederhana,3.44,27000
+TTB-0996,3,sedang/banyak,Pasar Pagi,1,sederhana,2.4,25000
+TTB-0817,3,sederhana,Alfamidi,2,kompleks,6.32,38000
+TTB-1412,8,sedang/banyak,Alfamidi,1,sederhana,1.84,25000
+TTB-0021,15,sederhana,Pasar Segiri,1,sederhana,5.82,31000
+TTB-0238,15,sulit/khusus,Toko Bangunan Samarinda,1,kompleks,1.73,30000
+TTB-1523,11,sulit/khusus,Supermarket Hypermart,1,kompleks,8.33,42000
+TTB-0637,1,sederhana,Pasar Pagi,1,sederhana,3.88,22000
+TTB-1536,1,sederhana,Toko Perlengkapan Rumah,1,sederhana,5.88,26000
+TTB-1716,3,sederhana,Alfamidi,1,sederhana,1.91,20000
+TTB-0615,1,sederhana,Supermarket Hypermart,1,sederhana,4.58,24000
+TTB-1593,15,sederhana,Alfamidi,1,sederhana,5.28,31000
+TTB-0098,3,sederhana,Mall Lembuswana,1,sederhana,1.23,20000
+TTB-0882,7,sedang/banyak,Toko Bangunan Samarinda,1,sederhana,3.3,27000
+TTB-1908,15,sederhana,Mall Lembuswana,1,sederhana,3.35,27000
+TTB-1047,3,sedang/banyak,Supermarket Hypermart,2,kompleks,4.66,34000
+TTB-0463,15,sederhana,Pasar Segiri,1,sederhana,1.86,25000
+TTB-1793,2,sederhana,Alfamidi,1,sederhana,2.14,20000
+TTB-0348,2,sederhana,Pasar Segiri,2,kompleks,4.35,34000
+TTB-0706,11,sederhana,Pasar Pagi,1,sederhana,7.19,35000
+TTB-1066,2,sederhana,Toko Bangunan Samarinda,1,sederhana,6.96,28000
+TTB-0724,2,sederhana,Pasar Segiri,1,sederhana,2.14,20000
+TTB-1831,2,sederhana,Pasar Segiri,1,sederhana,2.85,20000
+TTB-1191,12,sederhana,Pasar Pagi,2,kompleks,3.92,32000
+TTB-1955,3,sulit/khusus,Apotek,1,kompleks,5.46,36000
+TTB-0303,3,sederhana,Pasar Segiri,1,sederhana,5.97,26000
+TTB-0636,6,sederhana,Pasar Segiri,1,sederhana,1.52,25000
+TTB-0364,1,sedang/banyak,Pasar Segiri,1,sederhana,8.4,37000
+TTB-0126,10,sederhana,Toko Bangunan Samarinda,1,sederhana,1.73,25000
+TTB-1597,15,sederhana,Pasar Pagi,1,sederhana,3.43,27000
+TTB-0986,15,sederhana,Mall Lembuswana,1,sederhana,1.82,25000
+TTB-0541,6,sederhana,Mall Lembuswana,1,sederhana,1.94,25000
+TTB-0220,4,sedang/banyak,Pasar Segiri,3,kompleks,5.88,36000
+TTB-0990,2,sederhana,Indomaret,1,sederhana,3.78,22000
+TTB-0038,13,sederhana,Pasar Segiri,1,sederhana,1.84,25000
+TTB-0948,1,sederhana,Toko Perlengkapan Rumah,2,kompleks,4.45,34000
+TTB-0085,1,sederhana,Pasar Segiri,1,sederhana,5.22,26000
+TTB-1248,13,sedang/banyak,Toko Bangunan Samarinda,1,sederhana,3.93,27000
+TTB-1681,15,sederhana,Pasar Segiri,1,sederhana,4.21,29000
+TTB-0386,1,sederhana,Alfamidi,1,sederhana,2.61,20000
+TTB-0009,1,sederhana,Indomaret,1,sederhana,2.59,20000
+TTB-0227,2,sederhana,Apotek,2,kompleks,6.04,38000
+TTB-1091,1,sederhana,Mall Lembuswana,1,sederhana,1.91,20000
+TTB-0095,15,sederhana,Alfamidi,1,sederhana,1.83,25000
+TTB-0793,13,sedang/banyak,Supermarket Hypermart,1,sederhana,2.57,25000
+TTB-1987,9,sederhana,Toko Bangunan Samarinda,2,kompleks,4.81,34000
+TTB-1256,1,sedang/banyak,Mall Lembuswana,1,sederhana,6.54,33000
+TTB-1319,1,sederhana,Pasar Pagi,1,sederhana,2.36,20000
+TTB-1456,10,sederhana,Mall Lembuswana,1,sederhana,6.83,33000
+TTB-0806,1,sedang/banyak,Toko Perlengkapan Rumah,2,kompleks,8.7,42000
+TTB-1504,1,sederhana,Pasar Pagi,1,sederhana,4.63,24000
+TTB-0402,1,sederhana,Toko Perlengkapan Rumah,1,sederhana,1.79,20000
+TTB-0496,11,sedang/banyak,Supermarket Hypermart,1,sederhana,4.64,29000
+TTB-0511,1,sedang/banyak,Toko Perlengkapan Rumah,1,sederhana,2.3,25000
+TTB-0459,2,sederhana,Mall Lembuswana,1,sederhana,4.41,24000
+TTB-1791,3,sulit/khusus,Apotek,2,kompleks,6.78,38000
+TTB-0827,15,sulit/khusus,Pasar Pagi,1,kompleks,2.8,30000
+TTB-0469,2,sederhana,Pasar Pagi,1,sederhana,3.69,22000
+TTB-0783,7,sederhana,Alfamidi,1,sederhana,2.25,25000
+TTB-1910,2,sederhana,Mall Lembuswana,1,sederhana,3.25,22000
+TTB-0023,13,sederhana,Supermarket Hypermart,1,sederhana,3.98,27000
+TTB-1330,2,sederhana,Alfamidi,1,sederhana,1.79,20000
+TTB-1160,1,sulit/khusus,Supermarket Hypermart,1,kompleks,2.37,30000
+TTB-0747,3,sederhana,Pasar Pagi,1,sederhana,4.65,24000
+TTB-1480,3,sederhana,Toko Bangunan Samarinda,1,sederhana,2.22,20000
+TTB-0904,2,sederhana,Mall Lembuswana,1,sederhana,7.34,30000
+TTB-0004,15,sedang/banyak,Indomaret,1,sederhana,3.59,27000
+TTB-1377,9,sedang/banyak,Pasar Pagi,1,sederhana,1.86,25000
+TTB-1755,6,sedang/banyak,Supermarket Hypermart,2,kompleks,4.69,34000
+TTB-0019,12,sulit/khusus,Pasar Pagi,1,kompleks,4.78,34000
+TTB-1152,1,sedang/banyak,Apotek,1,sederhana,4.13,29000
+TTB-0205,4,sederhana,Indomaret,1,sederhana,5.44,26000
+TTB-0307,1,sederhana,Supermarket Hypermart,1,sederhana,3.01,22000
+TTB-1972,2,sederhana,Supermarket Hypermart,1,sederhana,2.53,20000
+TTB-1302,7,sederhana,Alfamidi,1,sederhana,2.46,25000
+TTB-1177,5,sederhana,Apotek,2,kompleks,5.34,36000
+TTB-0330,15,sederhana,Toko Bangunan Samarinda,1,sederhana,5.32,31000
+TTB-0429,3,sedang/banyak,Pasar Segiri,1,sederhana,7.59,35000
+TTB-0740,1,sedang/banyak,Alfamidi,1,sederhana,3.71,27000
+TTB-0964,15,sedang/banyak,Pasar Pagi,1,sederhana,8.01,37000
+TTB-1798,4,sulit/khusus,Toko Bangunan Samarinda,1,kompleks,3.47,32000
+TTB-1464,13,sederhana,Apotek,1,sederhana,4.83,29000
+TTB-0045,1,sederhana,Pasar Segiri,1,sederhana,7.23,30000
+TTB-0377,1,sederhana,Pasar Pagi,3,kompleks,8.26,42000
+TTB-1531,3,sederhana,Mall Lembuswana,1,sederhana,2.02,20000
+TTB-1216,3,sederhana,Alfamidi,1,sederhana,2.38,20000
+TTB-0878,4,sederhana,Pasar Pagi,1,sederhana,2.86,20000
+TTB-1727,15,sederhana,Toko Perlengkapan Rumah,1,sederhana,3.12,27000
+TTB-0173,10,sulit/khusus,Apotek,1,kompleks,5.35,36000
+TTB-1106,15,sulit/khusus,Pasar Pagi,1,kompleks,5.59,36000
+TTB-0240,3,sederhana,Pasar Segiri,1,sederhana,5.97,26000
+TTB-1920,10,sederhana,Apotek,1,sederhana,3.69,27000
+TTB-0054,15,sedang/banyak,Supermarket Hypermart,2,kompleks,6.1,38000
+TTB-0774,15,sedang/banyak,Alfamidi,1,sederhana,2.41,25000
+TTB-1371,8,sedang/banyak,Toko Perlengkapan Rumah,2,kompleks,4.55,34000
+TTB-0762,1,sedang/banyak,Toko Perlengkapan Rumah,2,kompleks,5.89,36000
+TTB-0101,1,sulit/khusus,Pasar Pagi,2,kompleks,6.2,38000
+TTB-0923,15,sedang/banyak,Toko Perlengkapan Rumah,2,kompleks,8.85,42000
+TTB-0504,4,sederhana,Supermarket Hypermart,1,sederhana,4.22,24000
+TTB-0475,5,sulit/khusus,Pasar Segiri,1,kompleks,2.12,30000
+TTB-1973,5,sederhana,Pasar Pagi,2,kompleks,5.67,36000
+TTB-0830,1,sederhana,Mall Lembuswana,2,kompleks,5.02,36000
+TTB-1481,11,sederhana,Pasar Segiri,1,sederhana,1.9,25000
+TTB-0236,1,sederhana,Pasar Pagi,1,sederhana,4.6,24000
+TTB-0498,1,sederhana,Toko Perlengkapan Rumah,1,sederhana,2.65,20000
+TTB-0067,6,sederhana,Mall Lembuswana,1,sederhana,1.94,25000
+TTB-0955,14,sulit/khusus,Alfamidi,1,kompleks,8.41,42000
+TTB-0976,1,sederhana,Pasar Pagi,1,sederhana,3.7,22000
+TTB-1359,15,sederhana,Pasar Pagi,1,sederhana,3.11,27000
+TTB-1420,1,sederhana,Apotek,1,sederhana,1.93,20000
+TTB-0785,1,sederhana,Pasar Pagi,1,sederhana,3.37,22000
+TTB-0911,4,sedang/banyak,Mall Lembuswana,1,sederhana,1.78,25000
+TTB-0500,3,sedang/banyak,Supermarket Hypermart,1,sederhana,5.28,31000
+TTB-1821,15,sederhana,Toko Bangunan Samarinda,2,kompleks,4.36,34000
+TTB-0691,4,sederhana,Pasar Segiri,1,sederhana,2.63,20000
+TTB-1350,8,sederhana,Mall Lembuswana,1,sederhana,3.21,27000
+TTB-1151,2,sederhana,Alfamidi,1,sederhana,6.58,28000
+TTB-1988,2,sederhana,Alfamidi,1,sederhana,1.62,20000
+TTB-0582,2,sederhana,Mall Lembuswana,1,sederhana,1.93,20000
+TTB-0539,7,sedang/banyak,Supermarket Hypermart,1,sederhana,5.03,31000
+TTB-1646,4,sedang/banyak,Pasar Segiri,1,sederhana,2.2,25000
+TTB-1486,5,sederhana,Supermarket Hypermart,1,sederhana,3.4,27000
+TTB-1615,3,sedang/banyak,Pasar Pagi,1,sederhana,2.5,25000
+TTB-1184,1,sederhana,Supermarket Hypermart,1,sederhana,3.81,22000
+TTB-0603,1,sedang/banyak,Toko Perlengkapan Rumah,2,kompleks,4.26,34000
+TTB-1495,3,sederhana,Toko Bangunan Samarinda,2,kompleks,4.52,34000
+TTB-0622,9,sedang/banyak,Pasar Segiri,1,sederhana,2.5,25000
+TTB-1994,4,sederhana,Mall Lembuswana,1,sederhana,2.08,20000
+TTB-1286,2,sedang/banyak,Toko Bangunan Samarinda,1,sederhana,2.54,25000
+TTB-0889,1,sederhana,Pasar Pagi,1,sederhana,2.84,20000
+TTB-1608,4,sederhana,Supermarket Hypermart,1,sederhana,3.38,22000
+TTB-1124,13,sederhana,Alfamidi,1,sederhana,5.38,31000
+TTB-1605,1,sederhana,Pasar Segiri,1,sederhana,7.65,30000
+TTB-0559,7,sederhana,Alfamidi,2,kompleks,3.6,32000
+TTB-1244,8,sedang/banyak,Supermarket Hypermart,1,sederhana,1.79,25000
+TTB-1339,3,sederhana,Supermarket Hypermart,1,sederhana,3.87,22000
+TTB-0886,2,sederhana,Mall Lembuswana,1,sederhana,3.15,22000
+TTB-1215,8,sedang/banyak,Indomaret,1,sederhana,1.58,25000
+TTB-1421,15,sederhana,Alfamidi,1,sederhana,1.75,25000
+TTB-0947,6,sederhana,Toko Perlengkapan Rumah,1,sederhana,7.68,35000
+TTB-0826,15,sederhana,Pasar Pagi,1,sederhana,2.17,25000
+TTB-1056,1,sederhana,Indomaret,1,sederhana,5.72,26000
+TTB-1673,1,sederhana,Apotek,1,sederhana,4.96,24000
+TTB-1836,1,sederhana,Supermarket Hypermart,1,sederhana,3.04,22000
+TTB-1989,15,sedang/banyak,Apotek,1,sederhana,2.39,25000
+TTB-0090,10,sederhana,Pasar Pagi,1,sederhana,3.96,27000
+TTB-0663,6,sederhana,Indomaret,1,sederhana,2.17,25000
+TTB-0232,3,sederhana,Pasar Segiri,1,sederhana,1.81,20000
+TTB-0678,15,sulit/khusus,Supermarket Hypermart,1,kompleks,3.0,30000
+TTB-0213,8,sedang/banyak,Alfamidi,1,sederhana,6.14,33000
+TTB-0759,1,sederhana,Supermarket Hypermart,1,sederhana,2.45,20000
+TTB-0499,5,sederhana,Apotek,1,sederhana,5.8,31000
+TTB-0516,15,sedang/banyak,Apotek,1,sederhana,5.48,31000
+TTB-0294,15,sederhana,Apotek,1,sederhana,5.05,31000
+TTB-1078,3,sedang/banyak,Mall Lembuswana,2,kompleks,2.77,30000
+TTB-0359,7,sederhana,Supermarket Hypermart,1,sederhana,2.79,25000
+TTB-0686,1,sederhana,Pasar Pagi,1,sederhana,1.88,20000
+TTB-1923,15,sederhana,Indomaret,1,sederhana,3.1,27000
+TTB-1291,8,sedang/banyak,Pasar Segiri,1,sederhana,5.48,31000
+TTB-1101,7,sederhana,Alfamidi,1,sederhana,8.47,37000
+TTB-1113,1,sedang/banyak,Mall Lembuswana,1,sederhana,7.22,35000
+TTB-1572,6,sederhana,Supermarket Hypermart,1,sederhana,4.81,29000
+TTB-0509,3,sedang/banyak,Mall Lembuswana,1,sederhana,5.97,31000
+TTB-0161,2,sederhana,Pasar Pagi,1,sederhana,3.68,22000
+TTB-1265,1,sederhana,Apotek,1,sederhana,2.24,20000
+TTB-0189,12,sederhana,Indomaret,1,sederhana,3.03,27000
+TTB-1310,12,sederhana,Mall Lembuswana,1,sederhana,2.7,25000
+TTB-0078,15,sederhana,Apotek,1,sederhana,4.6,29000
+TTB-0262,5,sederhana,Toko Perlengkapan Rumah,1,sederhana,3.85,27000
+TTB-1490,3,sedang/banyak,Pasar Pagi,1,sederhana,5.74,31000
+TTB-0231,2,sederhana,Supermarket Hypermart,1,sederhana,1.82,20000
+TTB-1543,6,sederhana,Alfamidi,1,sederhana,7.24,35000
+TTB-1132,2,sederhana,Toko Perlengkapan Rumah,1,sederhana,4.12,24000
+TTB-0745,15,sedang/banyak,Mall Lembuswana,1,sederhana,2.57,25000
+TTB-1273,15,sederhana,Indomaret,2,kompleks,9.2,44000
+TTB-0687,6,sederhana,Apotek,1,sederhana,3.29,27000
+TTB-0845,15,sederhana,Pasar Pagi,2,kompleks,5.67,36000
+TTB-0519,1,sederhana,Toko Bangunan Samarinda,3,kompleks,5.19,36000
+TTB-1119,5,sederhana,Mall Lembuswana,1,sederhana,2.07,25000
+TTB-0707,1,sederhana,Pasar Pagi,1,sederhana,7.04,30000
+TTB-0513,1,sederhana,Supermarket Hypermart,2,kompleks,2.42,30000
+TTB-0133,1,sedang/banyak,Supermarket Hypermart,1,sederhana,3.49,27000
+TTB-1889,15,sedang/banyak,Pasar Segiri,1,sederhana,2.78,25000
+TTB-1427,3,sederhana,Indomaret,1,sederhana,2.55,20000
+TTB-1978,2,sederhana,Mall Lembuswana,1,sederhana,6.36,28000
+TTB-1253,15,sedang/banyak,Indomaret,1,sederhana,1.77,25000
+TTB-1367,2,sederhana,Pasar Pagi,3,kompleks,10.49,46000
+TTB-1434,5,sederhana,Toko Perlengkapan Rumah,1,sederhana,7.37,35000
+TTB-1018,1,sederhana,Toko Bangunan Samarinda,1,sederhana,8.11,32000
+TTB-0546,7,sedang/banyak,Alfamidi,1,sederhana,1.95,25000
+TTB-1851,9,sederhana,Pasar Segiri,2,kompleks,4.9,34000
+TTB-0144,5,sedang/banyak,Pasar Segiri,1,sederhana,7.49,35000
+TTB-1204,2,sederhana,Pasar Segiri,1,sederhana,6.85,28000
+TTB-1537,15,sedang/banyak,Pasar Pagi,1,sederhana,6.78,33000
+TTB-1657,3,sedang/banyak,Alfamidi,1,sederhana,2.04,25000
+TTB-1520,1,sederhana,Mall Lembuswana,1,sederhana,1.7,20000
+TTB-1799,2,sederhana,Apotek,2,kompleks,4.42,34000
+TTB-0241,4,sederhana,Toko Bangunan Samarinda,1,sederhana,2.58,20000
+TTB-0932,15,sederhana,Apotek,1,sederhana,3.5,27000
+TTB-1749,1,sedang/banyak,Toko Perlengkapan Rumah,1,sederhana,7.77,35000
+TTB-0512,1,sedang/banyak,Indomaret,1,sederhana,3.69,27000
+TTB-1747,15,sedang/banyak,Supermarket Hypermart,1,sederhana,3.1,27000
+TTB-1845,3,sederhana,Pasar Pagi,1,sederhana,3.01,22000
+TTB-0296,1,sederhana,Pasar Pagi,3,kompleks,4.98,34000
+TTB-0523,5,sedang/banyak,Toko Bangunan Samarinda,1,sederhana,2.15,25000
+TTB-1210,4,sederhana,Indomaret,2,kompleks,4.63,34000
+TTB-0867,2,sederhana,Supermarket Hypermart,1,sederhana,2.56,20000
+TTB-0871,3,sedang/banyak,Pasar Pagi,2,kompleks,3.63,32000
+TTB-1686,1,sedang/banyak,Toko Bangunan Samarinda,2,kompleks,3.58,32000
+TTB-0731,1,sedang/banyak,Indomaret,1,sederhana,5.07,31000
+TTB-0140,1,sedang/banyak,Supermarket Hypermart,1,sederhana,3.4,27000
+TTB-0058,15,sederhana,Mall Lembuswana,1,sederhana,6.81,33000
+TTB-1134,7,sedang/banyak,Indomaret,1,sederhana,2.39,25000
+TTB-1555,3,sederhana,Apotek,1,sederhana,2.5,20000
+TTB-1912,1,sedang/banyak,Toko Perlengkapan Rumah,1,sederhana,3.49,27000
+TTB-1266,1,sederhana,Alfamidi,2,kompleks,4.57,34000
+TTB-0725,3,sederhana,Apotek,1,sederhana,2.44,20000
+TTB-1756,15,sederhana,Supermarket Hypermart,1,sederhana,1.56,25000
+TTB-1187,1,sederhana,Indomaret,1,sederhana,4.33,24000
+TTB-1603,15,sedang/banyak,Toko Perlengkapan Rumah,1,sederhana,3.65,27000
+TTB-1966,1,sederhana,Indomaret,1,sederhana,2.35,20000
+TTB-1512,15,sedang/banyak,Apotek,1,sederhana,5.76,31000
+TTB-1659,3,sederhana,Toko Perlengkapan Rumah,1,sederhana,3.71,22000
+TTB-0050,1,sederhana,Apotek,1,sederhana,4.77,24000
+TTB-1933,11,sederhana,Supermarket Hypermart,1,sederhana,2.87,25000
+TTB-0117,1,sedang/banyak,Indomaret,1,sederhana,3.91,27000
+TTB-1164,9,sederhana,Mall Lembuswana,1,sederhana,6.46,33000
+TTB-0484,1,sederhana,Mall Lembuswana,1,sederhana,5.76,26000
+TTB-1219,1,sedang/banyak,Mall Lembuswana,1,sederhana,2.65,25000
+TTB-1042,7,sedang/banyak,Toko Bangunan Samarinda,1,sederhana,1.81,25000
+TTB-1730,15,sedang/banyak,Apotek,1,sederhana,5.13,31000
+TTB-1626,1,sulit/khusus,Supermarket Hypermart,1,kompleks,3.15,32000
+TTB-0345,4,sedang/banyak,Pasar Segiri,1,sederhana,3.26,27000
+TTB-0210,13,sederhana,Indomaret,1,sederhana,4.76,29000
+TTB-1333,15,sedang/banyak,Apotek,1,sederhana,5.46,31000
+TTB-1804,15,sedang/banyak,Pasar Segiri,1,sederhana,4.05,29000
+TTB-0697,2,sederhana,Apotek,1,sederhana,6.0,26000
+TTB-0591,14,sederhana,Indomaret,1,sederhana,3.4,27000
+TTB-0069,4,sederhana,Mall Lembuswana,2,kompleks,8.77,42000
+TTB-0239,15,sederhana,Mall Lembuswana,1,sederhana,1.83,25000
+TTB-1656,1,sedang/banyak,Toko Perlengkapan Rumah,1,sederhana,2.68,25000
+TTB-1663,15,sederhana,Toko Bangunan Samarinda,2,kompleks,8.84,42000
+TTB-0104,4,sederhana,Supermarket Hypermart,2,kompleks,4.25,34000
+TTB-1990,15,sedang/banyak,Mall Lembuswana,1,sederhana,2.62,25000
+TTB-0209,7,sederhana,Indomaret,1,sederhana,4.54,29000
+TTB-0548,14,sederhana,Mall Lembuswana,1,sederhana,3.44,27000
+TTB-1063,5,sederhana,Pasar Pagi,1,sederhana,3.41,27000
+TTB-0489,8,sederhana,Pasar Pagi,1,sederhana,3.32,27000
+TTB-0234,2,sederhana,Alfamidi,1,sederhana,3.28,22000
+TTB-1708,15,sedang/banyak,Supermarket Hypermart,1,sederhana,7.5,35000
+TTB-0406,14,sedang/banyak,Pasar Segiri,1,sederhana,3.73,27000
+TTB-0097,9,sederhana,Indomaret,1,sederhana,5.04,31000
+TTB-1236,1,sederhana,Pasar Segiri,1,sederhana,3.25,22000
+TTB-1345,2,sederhana,Alfamidi,2,kompleks,3.67,32000
+TTB-0015,5,sederhana,Toko Perlengkapan Rumah,1,sederhana,1.81,25000
+TTB-0006,9,sedang/banyak,Mall Lembuswana,1,sederhana,1.31,25000
+TTB-1794,15,sedang/banyak,Toko Bangunan Samarinda,2,kompleks,4.24,34000
+TTB-0855,12,sederhana,Alfamidi,1,sederhana,5.68,31000
+TTB-0648,1,sederhana,Toko Bangunan Samarinda,1,sederhana,7.79,30000
+TTB-0905,12,sederhana,Indomaret,1,sederhana,2.56,25000
+TTB-0316,15,sederhana,Mall Lembuswana,1,sederhana,2.09,25000
+TTB-0556,9,sulit/khusus,Toko Perlengkapan Rumah,1,kompleks,2.24,30000
+TTB-1737,3,sederhana,Supermarket Hypermart,1,sederhana,2.93,20000
+TTB-0379,1,sederhana,Mall Lembuswana,1,sederhana,3.17,22000
+TTB-1724,3,sedang/banyak,Indomaret,1,sederhana,5.29,31000
+TTB-1143,2,sederhana,Indomaret,1,sederhana,4.41,24000
+TTB-0250,3,sederhana,Supermarket Hypermart,1,sederhana,1.85,20000
+TTB-1934,15,sederhana,Pasar Pagi,1,sederhana,1.9,25000
+TTB-0228,1,sederhana,Toko Bangunan Samarinda,1,sederhana,3.02,22000
+TTB-0916,15,sederhana,Mall Lembuswana,1,sederhana,1.29,25000
+TTB-0844,14,sedang/banyak,Indomaret,2,kompleks,4.87,34000
+TTB-1946,3,sulit/khusus,Alfamidi,1,kompleks,5.64,36000
+TTB-0872,2,sedang/banyak,Pasar Segiri,1,sederhana,7.91,35000
+TTB-1816,6,sedang/banyak,Alfamidi,2,kompleks,7.27,40000
+TTB-1098,15,sederhana,Mall Lembuswana,1,sederhana,6.65,33000
+TTB-1655,15,sulit/khusus,Alfamidi,1,kompleks,6.4,38000
+TTB-0777,5,sederhana,Pasar Segiri,1,sederhana,7.14,35000
+TTB-1214,4,sulit/khusus,Supermarket Hypermart,1,kompleks,3.77,32000
+TTB-0385,4,sedang/banyak,Pasar Pagi,1,sederhana,2.75,25000
+TTB-0549,9,sederhana,Mall Lembuswana,1,sederhana,7.04,35000
+TTB-0967,3,sederhana,Supermarket Hypermart,1,sederhana,2.29,20000
+TTB-0892,15,sederhana,Toko Perlengkapan Rumah,3,kompleks,9.05,44000
+TTB-1578,9,sedang/banyak,Alfamidi,1,sederhana,5.91,31000
+TTB-1167,15,sederhana,Apotek,1,sederhana,5.28,31000
+TTB-1192,1,sedang/banyak,Toko Bangunan Samarinda,2,kompleks,9.57,44000
+TTB-0059,1,sederhana,Mall Lembuswana,1,sederhana,5.95,26000
+TTB-1306,5,sedang/banyak,Indomaret,2,kompleks,4.42,34000
+TTB-0155,6,sederhana,Toko Bangunan Samarinda,1,sederhana,4.4,29000
+TTB-0297,5,sederhana,Apotek,1,sederhana,4.96,29000
+TTB-1381,13,sederhana,Mall Lembuswana,1,sederhana,2.59,25000
+TTB-1123,11,sulit/khusus,Toko Perlengkapan Rumah,2,kompleks,4.85,34000
+TTB-1689,4,sederhana,Alfamidi,2,kompleks,3.94,32000
+TTB-1961,5,sederhana,Indomaret,1,sederhana,3.14,27000
+TTB-1913,2,sederhana,Supermarket Hypermart,2,kompleks,6.97,38000
+TTB-1506,1,sederhana,Indomaret,1,sederhana,3.11,22000
+TTB-1270,1,sederhana,Supermarket Hypermart,1,sederhana,2.88,20000
+TTB-1010,15,sederhana,Toko Perlengkapan Rumah,2,kompleks,5.26,36000
+TTB-0557,15,sedang/banyak,Toko Perlengkapan Rumah,1,sederhana,3.79,27000
+TTB-1493,1,sedang/banyak,Mall Lembuswana,1,sederhana,3.25,27000
+TTB-1624,15,sederhana,Indomaret,2,kompleks,7.25,40000
+TTB-0361,7,sedang/banyak,Apotek,1,sederhana,4.7,29000
+TTB-1209,1,sederhana,Pasar Segiri,1,sederhana,6.12,28000
+TTB-0352,2,sulit/khusus,Apotek,2,kompleks,3.99,32000
+TTB-1246,15,sederhana,Toko Perlengkapan Rumah,1,sederhana,1.7,25000
+TTB-0409,11,sulit/khusus,Supermarket Hypermart,1,kompleks,3.97,32000
+TTB-1489,1,sederhana,Alfamidi,1,sederhana,2.1,20000
+TTB-1636,2,sederhana,Pasar Segiri,1,sederhana,2.17,20000
+TTB-1172,15,sulit/khusus,Toko Bangunan Samarinda,1,kompleks,1.71,30000
+TTB-0304,2,sederhana,Mall Lembuswana,2,kompleks,4.75,34000
+TTB-1532,10,sederhana,Apotek,1,sederhana,5.71,31000
+TTB-0710,5,sederhana,Pasar Segiri,2,kompleks,3.96,32000
+TTB-1402,15,sedang/banyak,Indomaret,1,sederhana,2.83,25000
+TTB-1036,5,sederhana,Indomaret,1,sederhana,4.85,29000
+TTB-1919,4,sederhana,Toko Bangunan Samarinda,1,sederhana,2.24,20000
+TTB-1809,1,sederhana,Alfamidi,1,sederhana,6.06,28000
+TTB-0853,6,sederhana,Mall Lembuswana,1,sederhana,2.98,25000
+TTB-0803,6,sulit/khusus,Toko Perlengkapan Rumah,1,kompleks,3.25,32000
+TTB-1071,4,sedang/banyak,Apotek,2,kompleks,3.62,32000
+TTB-0918,3,sederhana,Pasar Pagi,1,sederhana,3.03,22000
+TTB-0928,3,sederhana,Supermarket Hypermart,1,sederhana,3.08,22000
+TTB-0835,6,sederhana,Mall Lembuswana,1,sederhana,1.83,25000
+TTB-0197,1,sederhana,Toko Perlengkapan Rumah,1,sederhana,2.39,20000
+TTB-1082,15,sedang/banyak,Toko Bangunan Samarinda,1,sederhana,4.39,29000
+TTB-1260,15,sedang/banyak,Supermarket Hypermart,1,sederhana,3.1,27000
+TTB-0350,2,sederhana,Pasar Pagi,1,sederhana,3.48,22000
+TTB-1658,15,sederhana,Supermarket Hypermart,1,sederhana,4.13,29000
+TTB-1840,13,sedang/banyak,Pasar Segiri,1,sederhana,2.28,25000
+TTB-1274,5,sederhana,Pasar Pagi,1,sederhana,4.48,29000
+TTB-0966,15,sederhana,Pasar Segiri,1,sederhana,6.81,33000
+TTB-1457,14,sedang/banyak,Apotek,1,sederhana,4.36,29000
+TTB-1017,4,sederhana,Pasar Segiri,1,sederhana,5.14,26000
+TTB-0128,7,sederhana,Mall Lembuswana,1,sederhana,4.12,29000
+TTB-1089,2,sederhana,Apotek,1,sederhana,3.43,22000
+TTB-1758,8,sederhana,Pasar Segiri,1,sederhana,2.47,25000
+TTB-0055,15,sederhana,Pasar Pagi,1,sederhana,3.58,27000
+TTB-0080,4,sedang/banyak,Pasar Pagi,1,sederhana,3.05,27000
+TTB-1321,3,sederhana,Alfamidi,1,sederhana,1.83,20000
+TTB-0945,3,sedang/banyak,Alfamidi,1,sederhana,2.25,25000
+TTB-0309,11,sedang/banyak,Apotek,1,sederhana,6.47,33000
+TTB-1709,4,sulit/khusus,Alfamidi,1,kompleks,7.52,40000
+TTB-0178,15,sederhana,Indomaret,1,sederhana,2.22,25000
+TTB-1221,15,sederhana,Toko Bangunan Samarinda,1,sederhana,2.67,25000
+TTB-0260,12,sederhana,Pasar Segiri,1,sederhana,2.24,25000
+TTB-1713,8,sedang/banyak,Indomaret,1,sederhana,2.71,25000
+TTB-1928,3,sedang/banyak,Toko Perlengkapan Rumah,1,sederhana,2.2,25000
+TTB-1653,1,sederhana,Supermarket Hypermart,1,sederhana,2.1,20000
+TTB-1589,6,sedang/banyak,Indomaret,1,sederhana,2.41,25000
+TTB-1125,2,sedang/banyak,Indomaret,1,sederhana,2.56,25000
+TTB-0486,15,sedang/banyak,Toko Bangunan Samarinda,1,sederhana,2.39,25000
+TTB-0265,2,sedang/banyak,Indomaret,1,sederhana,2.7,25000
+TTB-0880,15,sulit/khusus,Alfamidi,1,kompleks,2.12,30000
+TTB-1596,1,sederhana,Indomaret,2,kompleks,8.29,42000
+TTB-0999,4,sederhana,Indomaret,3,kompleks,8.75,42000
+TTB-1159,1,sedang/banyak,Indomaret,1,sederhana,5.76,31000
+TTB-1267,1,sulit/khusus,Apotek,1,kompleks,2.07,30000
+TTB-0522,1,sedang/banyak,Toko Perlengkapan Rumah,1,sederhana,1.79,25000
+TTB-0168,10,sederhana,Pasar Pagi,1,sederhana,7.15,35000
+TTB-0600,15,sederhana,Mall Lembuswana,1,sederhana,3.05,27000
+TTB-1958,1,sulit/khusus,Mall Lembuswana,1,kompleks,2.28,30000
+TTB-1770,3,sederhana,Apotek,1,sederhana,5.81,26000
+TTB-1585,8,sederhana,Apotek,1,sederhana,1.57,25000
+TTB-1580,5,sulit/khusus,Alfamidi,1,kompleks,2.09,30000
+TTB-1864,7,sederhana,Supermarket Hypermart,1,sederhana,1.61,25000
+TTB-1838,1,sulit/khusus,Mall Lembuswana,2,kompleks,6.33,38000
+TTB-1170,15,sederhana,Indomaret,1,sederhana,3.56,27000
+TTB-0091,1,sederhana,Pasar Pagi,1,sederhana,4.05,24000
+TTB-0885,2,sederhana,Alfamidi,1,sederhana,2.02,20000
+TTB-1960,1,sedang/banyak,Toko Perlengkapan Rumah,1,sederhana,4.65,29000
+TTB-0063,15,sulit/khusus,Toko Perlengkapan Rumah,1,kompleks,6.48,38000
+TTB-1612,2,sederhana,Apotek,1,sederhana,2.99,20000
+TTB-1130,6,sederhana,Indomaret,1,sederhana,2.21,25000
+TTB-1905,9,sedang/banyak,Apotek,3,kompleks,7.25,40000
+TTB-0048,15,sulit/khusus,Pasar Pagi,1,kompleks,3.03,32000
+TTB-1087,7,sulit/khusus,Toko Perlengkapan Rumah,1,kompleks,4.52,34000
+TTB-0979,2,sederhana,Alfamidi,1,sederhana,7.56,30000

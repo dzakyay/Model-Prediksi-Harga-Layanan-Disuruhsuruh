@@ -1,0 +1,1601 @@
+id,distance_km,pickup_location,delivery_location,additional_stops,urgency_level,item_condition,is_night_order,total_price
+PCK-0235,9.25,Samarinda Seberang,Samarinda Ulu,0,normal,standard,0,245000
+PCK-0233,8.73,Samarinda Utara,Samarinda Ilir,0,normal,standard,0,235000
+PCK-1052,3.41,Sungai Pinang,Samarinda Utara,0,normal,standard,0,185000
+PCK-0972,0.94,Samarinda Ilir,Samarinda Kota,0,normal,heavy,0,235000
+PCK-1225,9.25,Samarinda Seberang,Samarinda Ulu,0,normal,standard,0,245000
+PCK-0048,3.6,Sambutan,Samarinda Kota,0,normal,standard,0,185000
+PCK-1549,2.93,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,175000
+PCK-0478,9.25,Samarinda Seberang,Samarinda Ulu,0,normal,standard,0,245000
+PCK-0809,1.79,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,1,213000
+PCK-0867,3.9,Samarinda Seberang,Samarinda Seberang,0,normal,heavy,0,245000
+PCK-0896,3.2,Palaran,Palaran,0,normal,standard,0,185000
+PCK-1778,8.27,Samarinda Ulu,Samarinda Seberang,0,urgent,standard,0,273000
+PCK-0833,3.6,Sambutan,Samarinda Kota,0,normal,standard,0,185000
+PCK-1974,2.97,Samarinda Utara,Samarinda Utara,0,normal,standard,0,175000
+PCK-0948,8.21,Samarinda Seberang,Sungai Kunjang,0,normal,heavy,0,295000
+PCK-0551,8.23,Sungai Kunjang,Samarinda Ulu,0,normal,standard,0,235000
+PCK-0973,0.96,Samarinda Seberang,Samarinda Seberang,0,normal,heavy,0,235000
+PCK-0431,1.64,Samarinda Utara,Samarinda Utara,1,normal,standard,0,200000
+PCK-0260,8.72,Sambutan,Sungai Pinang,0,normal,standard,1,273000
+PCK-1705,2.47,Samarinda Utara,Samarinda Utara,0,normal,standard,0,175000
+PCK-1143,7.38,Samarinda Ulu,Sambutan,0,normal,standard,0,225000
+PCK-1958,0.94,Samarinda Kota,Samarinda Ilir,0,normal,heavy,0,235000
+PCK-1120,9.49,Samarinda Utara,Samarinda Kota,0,urgent,heavy,0,343000
+PCK-1183,18.1,Palaran,Samarinda Seberang,0,normal,heavy,0,395000
+PCK-0993,3.97,Samarinda Kota,Samarinda Kota,3,normal,standard,0,260000
+PCK-0451,12.0,Samarinda Ilir,Samarinda Seberang,0,normal,heavy,0,325000
+PCK-0222,17.45,Samarinda Ilir,Loa Janan Ilir,0,normal,heavy,0,385000
+PCK-1797,6.06,Samarinda Ilir,Samarinda Ulu,0,normal,heavy,0,275000
+PCK-0435,2.97,Samarinda Utara,Samarinda Utara,0,normal,standard,0,175000
+PCK-0644,3.97,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,223000
+PCK-1329,1.85,Sambutan,Sambutan,0,normal,standard,0,175000
+PCK-0789,5.97,Samarinda Ulu,Samarinda Kota,0,normal,heavy,0,265000
+PCK-1041,0.94,Samarinda Kota,Samarinda Ilir,0,normal,heavy,1,273000
+PCK-0517,2.96,Palaran,Palaran,1,normal,standard,0,200000
+PCK-1942,0.94,Samarinda Ilir,Samarinda Kota,0,normal,heavy,0,235000
+PCK-1590,3.2,Sambutan,Sambutan,0,normal,standard,0,185000
+PCK-1435,3.47,Samarinda Ilir,Samarinda Ilir,3,normal,standard,0,260000
+PCK-1152,9.56,Sambutan,Samarinda Seberang,0,normal,standard,0,245000
+PCK-0039,0.94,Samarinda Ilir,Samarinda Kota,0,urgent,standard,0,213000
+PCK-1476,1.84,Samarinda Utara,Samarinda Utara,0,urgent,standard,0,213000
+PCK-1011,2.6,Samarinda Utara,Samarinda Utara,0,normal,standard,0,175000
+PCK-1867,3.77,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,185000
+PCK-1802,3.23,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,185000
+PCK-1355,3.37,Palaran,Palaran,0,normal,standard,0,185000
+PCK-1795,2.45,Samarinda Kota,Sambutan,1,urgent,heavy,0,298000
+PCK-0992,3.41,Sungai Pinang,Sungai Pinang,0,normal,standard,0,185000
+PCK-0764,10.94,Sungai Kunjang,Samarinda Ilir,1,urgent,standard,0,318000
+PCK-1372,2.16,Samarinda Kota,Samarinda Kota,0,normal,standard,0,175000
+PCK-0356,2.85,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,175000
+PCK-1025,8.23,Sungai Kunjang,Samarinda Ulu,1,urgent,standard,0,298000
+PCK-0283,19.58,Palaran,Sambutan,0,normal,heavy,0,405000
+PCK-0541,10.82,Sungai Kunjang,Loa Janan Ilir,0,normal,standard,0,255000
+PCK-1235,3.6,Sambutan,Samarinda Kota,0,normal,standard,0,185000
+PCK-0888,10.29,Samarinda Ulu,Sungai Pinang,0,normal,standard,0,255000
+PCK-1190,3.67,Palaran,Palaran,0,urgent,heavy,0,283000
+PCK-0376,8.8,Sungai Pinang,Sambutan,0,urgent,standard,0,273000
+PCK-1583,3.41,Sungai Pinang,Samarinda Utara,0,normal,standard,0,185000
+PCK-1665,18.97,Sungai Kunjang,Samarinda Utara,2,normal,standard,0,385000
+PCK-1470,11.51,Sambutan,Sungai Kunjang,0,normal,standard,0,265000
+PCK-0616,2.22,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,175000
+PCK-0156,12.56,Samarinda Utara,Samarinda Ulu,0,normal,standard,0,275000
+PCK-0158,3.44,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,185000
+PCK-0259,3.77,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,185000
+PCK-1926,3.61,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,185000
+PCK-0262,0.94,Samarinda Kota,Samarinda Ilir,0,urgent,standard,0,213000
+PCK-1815,3.77,Samarinda Utara,Samarinda Utara,0,urgent,standard,0,223000
+PCK-0592,3.58,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,185000
+PCK-1040,3.33,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,185000
+PCK-0595,6.91,Samarinda Ulu,Samarinda Ilir,0,normal,standard,0,215000
+PCK-1841,3.38,Samarinda Ilir,Samarinda Ilir,0,normal,standard,0,185000
+PCK-0538,12.0,Samarinda Ilir,Samarinda Seberang,0,normal,standard,1,303000
+PCK-1955,3.37,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,185000
+PCK-0444,2.33,Palaran,Palaran,0,normal,standard,1,213000
+PCK-1299,3.49,Sungai Kunjang,Sungai Kunjang,0,normal,standard,1,223000
+PCK-1853,1.97,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,175000
+PCK-0360,0.82,Sungai Pinang,Sungai Pinang,0,normal,heavy,0,235000
+PCK-1431,3.18,Sambutan,Sambutan,1,normal,standard,0,210000
+PCK-1624,11.28,Loa Janan Ilir,Sungai Kunjang,0,normal,standard,0,265000
+PCK-0145,1.91,Samarinda Ulu,Samarinda Ulu,0,normal,heavy,0,235000
+PCK-1775,1.58,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,175000
+PCK-0047,0.94,Samarinda Ilir,Samarinda Kota,0,normal,heavy,0,235000
+PCK-0415,1.88,Loa Janan Ilir,Loa Janan Ilir,0,normal,heavy,0,235000
+PCK-1092,2.24,Palaran,Palaran,0,normal,standard,0,175000
+PCK-0919,2.13,Sungai Kunjang,Sungai Kunjang,0,normal,heavy,0,235000
+PCK-1826,3.64,Samarinda Kota,Samarinda Kota,0,urgent,standard,0,223000
+PCK-0856,8.72,Sambutan,Sungai Pinang,0,normal,standard,0,235000
+PCK-1594,3.86,Samarinda Utara,Samarinda Utara,0,normal,standard,0,185000
+PCK-1830,22.92,Sungai Pinang,Loa Janan Ilir,3,urgent,heavy,0,548000
+PCK-1110,2.11,Samarinda Ulu,Samarinda Ulu,1,urgent,standard,0,238000
+PCK-0905,2.37,Palaran,Palaran,0,normal,heavy,0,235000
+PCK-1935,3.49,Palaran,Palaran,0,normal,standard,0,185000
+PCK-0827,1.86,Sambutan,Sambutan,0,normal,standard,0,175000
+PCK-1662,6.16,Sungai Pinang,Samarinda Kota,1,normal,standard,1,278000
+PCK-1497,8.72,Sambutan,Sungai Pinang,0,normal,standard,0,235000
+PCK-1257,3.05,Samarinda Kota,Samarinda Kota,0,normal,standard,0,185000
+PCK-0212,8.21,Samarinda Seberang,Sungai Kunjang,0,normal,standard,0,235000
+PCK-1415,3.4,Samarinda Utara,Sungai Pinang,0,normal,standard,0,185000
+PCK-1812,1.97,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,175000
+PCK-0673,1.79,Sambutan,Sambutan,0,normal,standard,1,213000
+PCK-1049,3.88,Sambutan,Samarinda Ilir,0,normal,standard,0,185000
+PCK-1861,12.56,Samarinda Utara,Samarinda Ulu,1,normal,standard,0,300000
+PCK-0042,0.96,Palaran,Palaran,1,normal,standard,0,200000
+PCK-0030,3.63,Sambutan,Sambutan,0,normal,standard,0,185000
+PCK-0449,3.63,Palaran,Palaran,1,normal,heavy,0,270000
+PCK-1288,0.94,Samarinda Ilir,Samarinda Kota,1,normal,heavy,0,260000
+PCK-1496,2.93,Palaran,Palaran,0,normal,standard,0,175000
+PCK-0684,1.61,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,175000
+PCK-1786,26.26,Samarinda Utara,Loa Janan Ilir,0,normal,standard,0,415000
+PCK-0578,2.18,Sambutan,Sambutan,0,normal,standard,0,175000
+PCK-0824,2.38,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,175000
+PCK-0774,7.7,Samarinda Kota,Samarinda Ulu,0,normal,standard,0,225000
+PCK-1188,11.41,Sungai Kunjang,Sambutan,1,normal,standard,0,290000
+PCK-0585,8.21,Samarinda Seberang,Sungai Kunjang,0,normal,standard,0,235000
+PCK-1810,11.41,Sungai Kunjang,Sambutan,0,urgent,standard,0,303000
+PCK-0159,0.94,Samarinda Ilir,Samarinda Kota,0,normal,standard,0,175000
+PCK-1395,3.41,Samarinda Utara,Samarinda Utara,0,normal,heavy,0,245000
+PCK-1846,10.0,Sungai Kunjang,Samarinda Kota,0,normal,standard,0,245000
+PCK-0325,0.94,Samarinda Ilir,Samarinda Kota,0,normal,standard,0,175000
+PCK-1983,6.91,Samarinda Ulu,Samarinda Ilir,2,normal,standard,0,265000
+PCK-0624,11.41,Sungai Kunjang,Sambutan,0,normal,standard,0,265000
+PCK-0306,2.16,Palaran,Palaran,1,normal,heavy,0,260000
+PCK-1914,3.0,Samarinda Ilir,Samarinda Ilir,0,normal,standard,0,175000
+PCK-1489,3.29,Sungai Kunjang,Sungai Kunjang,2,normal,standard,0,235000
+PCK-1306,1.24,Samarinda Ilir,Samarinda Ilir,0,normal,standard,0,175000
+PCK-0969,3.18,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,185000
+PCK-1916,8.73,Samarinda Utara,Samarinda Ilir,0,normal,standard,0,235000
+PCK-0015,9.25,Samarinda Seberang,Samarinda Ulu,0,normal,heavy,0,305000
+PCK-1831,3.12,Samarinda Ulu,Samarinda Ulu,0,normal,heavy,0,245000
+PCK-1156,3.74,Sungai Pinang,Sungai Pinang,0,normal,standard,0,185000
+PCK-0877,6.65,Samarinda Kota,Sungai Pinang,0,normal,standard,0,215000
+PCK-1605,0.94,Samarinda Ilir,Samarinda Kota,0,normal,standard,0,175000
+PCK-0244,8.23,Sungai Kunjang,Samarinda Ulu,0,normal,standard,0,235000
+PCK-0525,11.51,Sambutan,Sungai Kunjang,1,normal,standard,0,290000
+PCK-1929,0.94,Samarinda Kota,Samarinda Ilir,2,normal,heavy,0,285000
+PCK-1366,5.97,Samarinda Ulu,Samarinda Kota,0,normal,standard,0,205000
+PCK-0075,2.87,Sungai Pinang,Sungai Pinang,0,normal,standard,1,213000
+PCK-1941,2.97,Samarinda Ilir,Sambutan,0,normal,standard,0,175000
+PCK-0268,2.38,Samarinda Ulu,Samarinda Ulu,0,normal,standard,0,175000
+PCK-0756,2.98,Sungai Kunjang,Sungai Kunjang,0,normal,heavy,0,235000
+PCK-1564,2.58,Palaran,Palaran,0,normal,standard,0,175000
+PCK-0593,17.23,Loa Janan Ilir,Samarinda Ilir,0,normal,standard,0,325000
+PCK-0602,10.94,Sungai Kunjang,Samarinda Ilir,1,normal,standard,1,318000
+PCK-0318,8.23,Sungai Kunjang,Samarinda Ulu,0,normal,standard,0,235000
+PCK-0916,2.45,Samarinda Kota,Sambutan,0,normal,standard,0,175000
+PCK-1566,12.56,Samarinda Utara,Samarinda Ulu,0,normal,standard,0,275000
+PCK-1091,2.91,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,175000
+PCK-1241,19.99,Samarinda Seberang,Samarinda Utara,2,urgent,standard,0,433000
+PCK-1494,9.73,Samarinda Seberang,Samarinda Kota,0,urgent,standard,0,283000
+PCK-1645,2.49,Palaran,Palaran,0,normal,standard,0,175000
+PCK-1862,6.16,Sungai Pinang,Samarinda Kota,0,normal,standard,0,215000
+PCK-0606,2.98,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,175000
+PCK-0238,2.33,Sungai Pinang,Sungai Pinang,0,normal,standard,0,175000
+PCK-0358,3.73,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,185000
+PCK-0570,6.06,Samarinda Ilir,Samarinda Ulu,1,normal,heavy,0,300000
+PCK-0421,13.72,Samarinda Ulu,Loa Janan Ilir,0,normal,standard,0,285000
+PCK-1357,5.39,Sungai Pinang,Samarinda Ilir,1,normal,standard,0,230000
+PCK-0460,3.18,Sungai Pinang,Sungai Pinang,0,normal,standard,1,223000
+PCK-0908,8.27,Samarinda Ulu,Samarinda Seberang,0,normal,standard,1,273000
+PCK-0736,3.41,Sungai Pinang,Samarinda Utara,0,normal,standard,0,185000
+PCK-1277,11.28,Loa Janan Ilir,Sungai Kunjang,0,normal,standard,1,303000
+PCK-0528,17.71,Loa Janan Ilir,Sambutan,0,normal,heavy,0,385000
+PCK-0829,3.47,Palaran,Palaran,0,normal,standard,0,185000
+PCK-0714,5.97,Samarinda Ulu,Samarinda Kota,0,normal,standard,0,205000
+PCK-0172,0.94,Samarinda Kota,Samarinda Ilir,1,normal,standard,0,200000
+PCK-1433,1.22,Samarinda Seberang,Samarinda Seberang,0,normal,heavy,0,235000
+PCK-1075,3.31,Samarinda Utara,Samarinda Utara,0,normal,standard,0,185000
+PCK-1709,12.56,Samarinda Utara,Samarinda Ulu,0,normal,standard,0,275000
+PCK-0248,8.8,Sungai Pinang,Sambutan,0,normal,standard,0,235000
+PCK-1781,5.89,Samarinda Ilir,Sungai Pinang,1,normal,standard,0,230000
+PCK-0770,3.44,Samarinda Seberang,Samarinda Seberang,2,normal,standard,0,235000
+PCK-1604,1.72,Samarinda Utara,Samarinda Utara,2,normal,standard,0,225000
+PCK-1360,3.88,Sambutan,Samarinda Ilir,0,normal,standard,0,185000
+PCK-0692,15.81,Loa Janan Ilir,Samarinda Ulu,1,normal,standard,0,330000
+PCK-1192,2.31,Samarinda Utara,Samarinda Utara,3,normal,standard,0,250000
+PCK-0291,6.65,Samarinda Kota,Sungai Pinang,0,normal,standard,0,215000
+PCK-1014,2.36,Sambutan,Sambutan,0,normal,standard,0,175000
+PCK-0652,3.81,Samarinda Kota,Samarinda Kota,0,normal,standard,0,185000
+PCK-1776,3.88,Sambutan,Samarinda Ilir,0,normal,standard,0,185000
+PCK-1062,2.75,Samarinda Seberang,Samarinda Seberang,0,normal,heavy,1,273000
+PCK-1124,1.12,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,213000
+PCK-0580,3.74,Samarinda Utara,Samarinda Utara,0,normal,standard,0,185000
+PCK-0247,3.08,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,185000
+PCK-1286,8.8,Sungai Pinang,Sambutan,0,normal,standard,0,235000
+PCK-0790,3.38,Loa Janan Ilir,Loa Janan Ilir,2,normal,heavy,1,333000
+PCK-1839,2.03,Samarinda Ulu,Samarinda Ulu,0,urgent,standard,0,213000
+PCK-0443,0.94,Samarinda Ilir,Samarinda Kota,0,normal,standard,0,175000
+PCK-0491,3.77,Sambutan,Sambutan,0,normal,heavy,0,245000
+PCK-1060,9.73,Samarinda Seberang,Samarinda Kota,0,normal,heavy,0,305000
+PCK-0771,2.27,Samarinda Utara,Samarinda Utara,0,normal,heavy,0,235000
+PCK-1337,2.96,Samarinda Ilir,Samarinda Ilir,0,normal,standard,0,175000
+PCK-0466,1.39,Palaran,Palaran,0,normal,standard,0,175000
+PCK-0457,3.6,Sambutan,Samarinda Kota,0,normal,standard,0,185000
+PCK-1898,3.93,Sungai Pinang,Sungai Pinang,0,normal,standard,0,185000
+PCK-0819,9.51,Samarinda Kota,Samarinda Utara,0,normal,standard,0,245000
+PCK-0522,17.13,Samarinda Seberang,Sungai Pinang,0,normal,standard,0,325000
+PCK-0184,3.22,Sambutan,Sambutan,0,normal,heavy,0,245000
+PCK-1650,1.87,Palaran,Palaran,0,normal,standard,0,175000
+PCK-0523,8.72,Sambutan,Sungai Pinang,0,normal,standard,0,235000
+PCK-0798,0.94,Samarinda Kota,Samarinda Ilir,0,normal,standard,0,175000
+PCK-1472,3.88,Sambutan,Samarinda Ilir,2,normal,standard,0,235000
+PCK-1164,2.22,Samarinda Ulu,Samarinda Ulu,0,normal,standard,0,175000
+PCK-1770,3.33,Sungai Pinang,Sungai Pinang,0,normal,standard,0,185000
+PCK-0758,15.64,Sungai Pinang,Sungai Kunjang,0,normal,standard,0,305000
+PCK-0940,0.94,Samarinda Ilir,Samarinda Kota,0,normal,heavy,0,235000
+PCK-0146,3.41,Sungai Pinang,Samarinda Utara,0,urgent,standard,0,223000
+PCK-1629,3.4,Samarinda Utara,Sungai Pinang,0,normal,standard,0,185000
+PCK-1451,6.91,Samarinda Ulu,Samarinda Ilir,0,normal,heavy,1,313000
+PCK-1572,3.02,Sungai Kunjang,Sungai Kunjang,1,normal,heavy,0,270000
+PCK-1426,3.48,Sungai Kunjang,Sungai Kunjang,0,normal,heavy,0,245000
+PCK-1482,3.48,Samarinda Ulu,Samarinda Ulu,0,normal,standard,0,185000
+PCK-0467,3.04,Samarinda Utara,Samarinda Utara,0,normal,standard,0,185000
+PCK-0596,9.56,Sambutan,Samarinda Seberang,1,normal,standard,0,270000
+PCK-0796,1.9,Sungai Pinang,Sungai Pinang,0,normal,standard,0,175000
+PCK-1197,2.94,Samarinda Ulu,Samarinda Ulu,2,normal,standard,0,225000
+PCK-1727,2.92,Samarinda Ulu,Samarinda Ulu,1,normal,standard,0,200000
+PCK-0788,7.7,Samarinda Kota,Samarinda Ulu,0,normal,standard,0,225000
+PCK-1927,0.94,Samarinda Ilir,Samarinda Kota,0,normal,standard,0,175000
+PCK-1128,3.91,Palaran,Palaran,0,normal,standard,0,185000
+PCK-0203,1.53,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,175000
+PCK-1653,16.29,Loa Janan Ilir,Samarinda Kota,0,normal,heavy,0,375000
+PCK-0857,10.82,Sungai Kunjang,Loa Janan Ilir,0,urgent,standard,0,293000
+PCK-1481,3.6,Sambutan,Samarinda Kota,1,normal,standard,1,248000
+PCK-1614,13.72,Samarinda Ulu,Loa Janan Ilir,0,normal,standard,0,285000
+PCK-0473,2.92,Samarinda Utara,Samarinda Utara,1,normal,standard,0,200000
+PCK-1307,2.0,Samarinda Utara,Samarinda Utara,0,normal,standard,0,175000
+PCK-0681,1.44,Palaran,Palaran,0,normal,standard,0,175000
+PCK-0613,2.45,Samarinda Kota,Sambutan,1,normal,standard,0,200000
+PCK-0891,3.41,Sungai Pinang,Samarinda Utara,0,normal,heavy,0,245000
+PCK-1347,1.9,Samarinda Ilir,Samarinda Ilir,0,normal,standard,1,213000
+PCK-1899,5.89,Samarinda Ilir,Sungai Pinang,0,normal,standard,0,205000
+PCK-0405,9.34,Sambutan,Samarinda Ulu,0,normal,heavy,0,305000
+PCK-1131,10.82,Sungai Kunjang,Loa Janan Ilir,1,normal,standard,0,280000
+PCK-1429,2.75,Palaran,Palaran,0,normal,standard,0,175000
+PCK-0978,2.11,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,175000
+PCK-1908,3.47,Samarinda Ilir,Samarinda Ilir,0,normal,heavy,0,245000
+PCK-1559,3.18,Sungai Kunjang,Sungai Kunjang,1,normal,standard,0,210000
+PCK-1303,2.95,Sungai Kunjang,Sungai Kunjang,1,normal,heavy,0,260000
+PCK-0328,3.44,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,223000
+PCK-0726,18.97,Sungai Kunjang,Samarinda Utara,0,normal,standard,0,335000
+PCK-0303,22.44,Palaran,Samarinda Ilir,0,normal,standard,0,375000
+PCK-0920,2.97,Samarinda Ilir,Sambutan,1,normal,standard,0,200000
+PCK-0589,3.05,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,185000
+PCK-0721,2.99,Samarinda Utara,Samarinda Utara,0,normal,standard,0,175000
+PCK-1064,3.6,Sambutan,Samarinda Kota,3,normal,standard,0,260000
+PCK-1881,3.53,Samarinda Utara,Samarinda Utara,1,normal,heavy,0,270000
+PCK-0752,9.73,Samarinda Seberang,Samarinda Kota,0,normal,heavy,0,305000
+PCK-1157,3.59,Samarinda Utara,Samarinda Utara,0,normal,standard,0,185000
+PCK-1607,3.21,Samarinda Kota,Samarinda Kota,0,normal,standard,0,185000
+PCK-1552,3.62,Samarinda Ulu,Samarinda Ulu,0,urgent,standard,0,223000
+PCK-0324,2.94,Palaran,Palaran,0,normal,standard,0,175000
+PCK-0688,2.46,Samarinda Utara,Samarinda Utara,0,urgent,standard,0,213000
+PCK-0922,18.98,Samarinda Utara,Sungai Kunjang,0,normal,standard,0,335000
+PCK-1774,8.23,Sungai Kunjang,Samarinda Ulu,0,normal,standard,0,235000
+PCK-1490,3.7,Samarinda Utara,Samarinda Utara,0,normal,standard,0,185000
+PCK-1550,1.62,Loa Janan Ilir,Loa Janan Ilir,0,urgent,heavy,0,273000
+PCK-0979,5.97,Samarinda Ulu,Samarinda Kota,1,urgent,standard,0,268000
+PCK-1346,0.94,Samarinda Ilir,Samarinda Kota,0,normal,standard,0,175000
+PCK-0271,11.41,Sungai Kunjang,Sambutan,1,urgent,standard,0,328000
+PCK-0322,1.55,Sungai Kunjang,Sungai Kunjang,0,normal,heavy,0,235000
+PCK-1388,11.28,Loa Janan Ilir,Sungai Kunjang,0,normal,standard,0,265000
+PCK-0117,9.87,Samarinda Kota,Sungai Kunjang,0,normal,standard,0,245000
+PCK-0837,3.1,Palaran,Palaran,0,normal,standard,0,185000
+PCK-0806,3.04,Sungai Kunjang,Sungai Kunjang,0,urgent,standard,1,223000
+PCK-1713,5.89,Samarinda Ilir,Sungai Pinang,0,normal,standard,0,205000
+PCK-0463,3.6,Sambutan,Samarinda Kota,2,normal,heavy,0,295000
+PCK-1960,1.55,Palaran,Palaran,0,normal,standard,0,175000
+PCK-0017,1.53,Sungai Pinang,Sungai Pinang,0,normal,standard,0,175000
+PCK-1721,1.57,Sungai Kunjang,Sungai Kunjang,3,normal,heavy,0,310000
+PCK-0292,2.97,Samarinda Ilir,Sambutan,0,urgent,standard,0,213000
+PCK-1486,2.26,Samarinda Utara,Samarinda Utara,2,normal,standard,1,263000
+PCK-0893,3.56,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,185000
+PCK-0964,3.2,Palaran,Palaran,0,normal,standard,0,185000
+PCK-0320,2.97,Samarinda Ilir,Sambutan,0,normal,standard,0,175000
+PCK-1996,2.8,Palaran,Palaran,0,normal,standard,0,175000
+PCK-1660,8.23,Sungai Kunjang,Samarinda Ulu,0,urgent,standard,0,273000
+PCK-0648,9.73,Samarinda Seberang,Samarinda Kota,0,urgent,standard,0,283000
+PCK-0510,9.73,Samarinda Seberang,Samarinda Kota,2,urgent,standard,1,333000
+PCK-0379,0.94,Samarinda Ilir,Samarinda Kota,0,normal,standard,0,175000
+PCK-0500,16.11,Sungai Kunjang,Sungai Pinang,0,normal,standard,0,315000
+PCK-1342,2.58,Samarinda Utara,Samarinda Utara,0,normal,standard,1,213000
+PCK-0106,3.6,Sambutan,Samarinda Kota,0,normal,standard,0,185000
+PCK-1947,1.74,Sambutan,Sambutan,0,normal,standard,1,213000
+PCK-1258,2.91,Palaran,Palaran,0,normal,heavy,1,273000
+PCK-1483,5.89,Samarinda Ilir,Sungai Pinang,1,normal,standard,0,230000
+PCK-1106,3.78,Samarinda Utara,Samarinda Utara,0,normal,standard,0,185000
+PCK-0096,3.47,Sambutan,Sambutan,3,normal,standard,0,260000
+PCK-1016,3.02,Samarinda Utara,Samarinda Utara,0,normal,standard,0,185000
+PCK-0947,3.9,Loa Janan Ilir,Loa Janan Ilir,1,normal,heavy,0,270000
+PCK-0092,3.16,Palaran,Palaran,0,normal,standard,0,185000
+PCK-0210,1.3,Samarinda Ulu,Samarinda Ulu,0,normal,heavy,0,235000
+PCK-1923,9.87,Samarinda Kota,Sungai Kunjang,0,normal,heavy,0,305000
+PCK-1145,3.64,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,185000
+PCK-0719,22.44,Palaran,Samarinda Ilir,0,normal,standard,0,375000
+PCK-1931,9.44,Sungai Kunjang,Samarinda Seberang,0,normal,heavy,0,305000
+PCK-1859,6.06,Samarinda Ilir,Samarinda Ulu,0,normal,heavy,0,275000
+PCK-0447,3.76,Samarinda Utara,Samarinda Utara,3,normal,heavy,0,320000
+PCK-0093,3.2,Samarinda Utara,Samarinda Utara,0,normal,standard,0,185000
+PCK-1994,2.8,Palaran,Palaran,1,normal,standard,0,200000
+PCK-0409,3.88,Sambutan,Samarinda Ilir,0,normal,heavy,0,245000
+PCK-1070,1.92,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,175000
+PCK-0295,9.68,Samarinda Seberang,Loa Janan Ilir,1,normal,standard,0,270000
+PCK-0860,6.44,Samarinda Ulu,Sungai Kunjang,0,normal,standard,0,215000
+PCK-0426,3.24,Sambutan,Sambutan,0,normal,heavy,1,283000
+PCK-1125,3.88,Sambutan,Samarinda Ilir,0,normal,standard,0,185000
+PCK-0880,6.65,Samarinda Kota,Sungai Pinang,0,urgent,standard,0,253000
+PCK-1492,3.6,Sambutan,Samarinda Kota,0,normal,standard,0,185000
+PCK-1687,0.94,Samarinda Ilir,Samarinda Kota,0,normal,standard,0,175000
+PCK-1171,11.51,Sambutan,Sungai Kunjang,0,normal,standard,0,265000
+PCK-0194,10.23,Loa Janan Ilir,Samarinda Seberang,3,normal,standard,0,330000
+PCK-1959,5.39,Sungai Pinang,Samarinda Ilir,0,normal,standard,0,205000
+PCK-1030,3.44,Loa Janan Ilir,Loa Janan Ilir,1,normal,standard,0,210000
+PCK-1525,2.68,Sungai Kunjang,Sungai Kunjang,1,normal,standard,0,200000
+PCK-0666,2.45,Samarinda Kota,Sambutan,0,normal,standard,0,175000
+PCK-0697,8.73,Samarinda Utara,Samarinda Ilir,0,normal,heavy,0,295000
+PCK-1104,6.06,Samarinda Ilir,Samarinda Ulu,2,urgent,standard,0,303000
+PCK-1467,2.67,Sungai Pinang,Sungai Pinang,0,normal,standard,0,175000
+PCK-1278,10.44,Samarinda Kota,Samarinda Seberang,0,urgent,standard,0,293000
+PCK-1263,1.18,Sungai Pinang,Sungai Pinang,1,normal,standard,0,200000
+PCK-1158,2.15,Sungai Pinang,Sungai Pinang,0,normal,standard,0,175000
+PCK-0363,2.35,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,175000
+PCK-1577,2.45,Samarinda Kota,Sambutan,0,normal,standard,0,175000
+PCK-1180,3.7,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,185000
+PCK-0446,9.49,Samarinda Utara,Samarinda Kota,1,normal,standard,0,270000
+PCK-0705,5.39,Sungai Pinang,Samarinda Ilir,0,urgent,standard,0,243000
+PCK-1084,7.7,Samarinda Kota,Samarinda Ulu,0,normal,standard,1,263000
+PCK-0963,3.89,Loa Janan Ilir,Loa Janan Ilir,1,normal,standard,0,210000
+PCK-0102,1.03,Sungai Pinang,Sungai Pinang,0,urgent,standard,0,213000
+PCK-0079,19.58,Sambutan,Palaran,0,normal,standard,0,345000
+PCK-1068,2.36,Samarinda Kota,Samarinda Kota,0,normal,heavy,0,235000
+PCK-0225,3.56,Samarinda Utara,Samarinda Utara,1,urgent,heavy,0,308000
+PCK-1804,3.78,Loa Janan Ilir,Loa Janan Ilir,0,normal,heavy,0,245000
+PCK-1291,3.21,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,185000
+PCK-0898,3.6,Sambutan,Samarinda Kota,0,normal,standard,0,185000
+PCK-0198,22.16,Palaran,Samarinda Kota,0,normal,standard,1,413000
+PCK-0452,3.0,Sambutan,Sambutan,0,normal,standard,0,175000
+PCK-0487,17.71,Loa Janan Ilir,Sambutan,0,normal,standard,0,325000
+PCK-0960,3.04,Sungai Kunjang,Sungai Kunjang,0,normal,heavy,1,283000
+PCK-0087,8.73,Samarinda Utara,Samarinda Ilir,0,normal,heavy,1,333000
+PCK-0267,2.58,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,175000
+PCK-0724,3.4,Samarinda Utara,Sungai Pinang,2,normal,standard,0,235000
+PCK-0843,18.1,Palaran,Samarinda Seberang,0,normal,standard,0,335000
+PCK-0258,1.88,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,175000
+PCK-1214,8.72,Sambutan,Sungai Pinang,2,normal,standard,0,285000
+PCK-1149,0.94,Samarinda Ilir,Samarinda Kota,0,normal,standard,0,175000
+PCK-1506,2.97,Samarinda Ilir,Sambutan,0,normal,standard,1,213000
+PCK-0518,11.43,Samarinda Ilir,Sungai Kunjang,0,urgent,standard,1,303000
+PCK-0155,2.37,Palaran,Palaran,0,normal,heavy,0,235000
+PCK-1569,3.12,Sungai Pinang,Sungai Pinang,0,normal,standard,0,185000
+PCK-1189,11.28,Loa Janan Ilir,Sungai Kunjang,0,urgent,heavy,0,363000
+PCK-1968,2.15,Samarinda Kota,Samarinda Kota,0,normal,standard,0,175000
+PCK-1973,3.91,Samarinda Seberang,Samarinda Seberang,0,normal,standard,1,223000
+PCK-1964,2.83,Sungai Pinang,Sungai Pinang,0,normal,standard,0,175000
+PCK-1745,3.57,Samarinda Ilir,Samarinda Ilir,0,normal,heavy,0,245000
+PCK-1185,3.56,Samarinda Utara,Samarinda Utara,0,normal,standard,0,185000
+PCK-1446,3.6,Sambutan,Samarinda Kota,0,normal,standard,0,185000
+PCK-1987,2.93,Sungai Pinang,Sungai Pinang,0,normal,standard,0,175000
+PCK-1905,10.29,Samarinda Ulu,Sungai Pinang,0,normal,standard,0,255000
+PCK-1621,11.51,Sambutan,Sungai Kunjang,0,normal,standard,0,265000
+PCK-1374,9.38,Samarinda Seberang,Sambutan,0,normal,standard,0,245000
+PCK-1917,0.94,Samarinda Ilir,Samarinda Kota,0,normal,standard,0,175000
+PCK-0569,6.16,Sungai Pinang,Samarinda Kota,0,normal,standard,0,215000
+PCK-0175,7.7,Samarinda Kota,Samarinda Ulu,0,normal,heavy,0,285000
+PCK-1671,8.27,Samarinda Ulu,Samarinda Seberang,0,normal,standard,1,273000
+PCK-0974,6.06,Samarinda Ilir,Samarinda Ulu,0,normal,standard,0,215000
+PCK-0382,17.71,Loa Janan Ilir,Sambutan,1,normal,standard,1,388000
+PCK-1840,3.15,Samarinda Utara,Samarinda Utara,0,normal,standard,0,185000
+PCK-1111,1.74,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,175000
+PCK-1109,11.6,Sambutan,Samarinda Utara,0,normal,heavy,0,325000
+PCK-0261,3.2,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,185000
+PCK-0509,10.29,Samarinda Ulu,Sungai Pinang,0,urgent,standard,1,293000
+PCK-0786,2.79,Samarinda Seberang,Samarinda Seberang,0,normal,standard,1,213000
+PCK-1938,17.47,Sungai Pinang,Samarinda Seberang,1,normal,heavy,0,410000
+PCK-0617,3.88,Sambutan,Samarinda Ilir,0,normal,standard,1,223000
+PCK-1669,2.82,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,175000
+PCK-1195,0.94,Samarinda Ilir,Samarinda Kota,0,urgent,heavy,0,273000
+PCK-1945,2.12,Sungai Kunjang,Sungai Kunjang,1,normal,standard,0,200000
+PCK-0643,1.35,Samarinda Utara,Samarinda Utara,1,normal,standard,0,200000
+PCK-0546,2.26,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,175000
+PCK-0477,3.96,Samarinda Kota,Samarinda Kota,0,normal,standard,0,185000
+PCK-0696,3.88,Sambutan,Samarinda Ilir,0,normal,standard,0,185000
+PCK-1445,1.79,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,213000
+PCK-0411,3.38,Samarinda Ulu,Samarinda Ulu,0,normal,heavy,0,245000
+PCK-0958,2.08,Samarinda Kota,Samarinda Kota,2,normal,standard,1,263000
+PCK-1683,8.73,Samarinda Utara,Samarinda Ilir,0,normal,standard,0,235000
+PCK-0794,3.2,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,185000
+PCK-1405,12.0,Samarinda Ilir,Samarinda Seberang,0,normal,standard,0,265000
+PCK-1267,2.54,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,175000
+PCK-1266,2.97,Samarinda Ilir,Sambutan,1,normal,standard,0,200000
+PCK-0188,8.23,Sungai Kunjang,Samarinda Ulu,1,urgent,heavy,0,358000
+PCK-0077,1.33,Samarinda Kota,Samarinda Kota,0,normal,standard,0,175000
+PCK-1247,2.45,Samarinda Kota,Sambutan,0,normal,heavy,1,273000
+PCK-0547,3.53,Palaran,Palaran,2,normal,heavy,0,295000
+PCK-0698,10.0,Sungai Kunjang,Samarinda Kota,0,urgent,standard,0,283000
+PCK-1250,2.77,Samarinda Ilir,Samarinda Ilir,0,normal,heavy,1,273000
+PCK-1864,2.37,Loa Janan Ilir,Loa Janan Ilir,0,urgent,heavy,1,273000
+PCK-0215,2.37,Palaran,Palaran,0,normal,standard,0,175000
+PCK-1007,10.0,Sungai Kunjang,Samarinda Kota,0,normal,standard,0,245000
+PCK-0461,2.88,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,175000
+PCK-0389,2.48,Loa Janan Ilir,Loa Janan Ilir,0,urgent,heavy,0,273000
+PCK-1845,8.27,Samarinda Ulu,Samarinda Seberang,0,normal,standard,0,235000
+PCK-1087,1.35,Palaran,Palaran,0,normal,standard,0,175000
+PCK-1163,3.77,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,185000
+PCK-0662,9.51,Samarinda Kota,Samarinda Utara,0,normal,heavy,0,305000
+PCK-1102,3.84,Sungai Pinang,Sungai Pinang,0,normal,heavy,1,283000
+PCK-0938,6.91,Samarinda Ulu,Samarinda Ilir,0,urgent,standard,0,253000
+PCK-1280,3.41,Sungai Pinang,Samarinda Utara,0,normal,standard,0,185000
+PCK-1479,2.94,Palaran,Palaran,2,normal,standard,0,225000
+PCK-1390,2.96,Samarinda Ulu,Samarinda Ulu,0,urgent,standard,1,213000
+PCK-0712,3.43,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,185000
+PCK-0454,8.21,Samarinda Seberang,Sungai Kunjang,0,normal,standard,0,235000
+PCK-0100,2.82,Samarinda Kota,Samarinda Kota,1,normal,standard,0,200000
+PCK-0638,3.6,Samarinda Ilir,Samarinda Ilir,0,normal,standard,1,223000
+PCK-1612,20.17,Palaran,Loa Janan Ilir,0,normal,standard,0,355000
+PCK-1457,8.75,Samarinda Ilir,Samarinda Utara,0,normal,standard,0,235000
+PCK-0573,9.38,Samarinda Seberang,Sambutan,1,normal,heavy,0,330000
+PCK-1024,2.17,Samarinda Utara,Samarinda Utara,2,normal,standard,1,263000
+PCK-1178,3.02,Sungai Pinang,Sungai Pinang,0,normal,standard,0,185000
+PCK-1822,2.93,Sambutan,Sambutan,0,normal,standard,0,175000
+PCK-0110,8.21,Samarinda Seberang,Sungai Kunjang,0,urgent,standard,0,273000
+PCK-0112,8.8,Sungai Pinang,Sambutan,0,urgent,standard,0,273000
+PCK-0485,3.88,Sambutan,Samarinda Ilir,0,normal,standard,0,185000
+PCK-1001,2.37,Samarinda Ulu,Samarinda Ulu,0,normal,standard,0,175000
+PCK-1238,1.47,Samarinda Ilir,Samarinda Ilir,1,normal,standard,0,200000
+PCK-0800,8.75,Samarinda Ilir,Samarinda Utara,0,normal,standard,0,235000
+PCK-0699,9.87,Samarinda Kota,Sungai Kunjang,0,normal,standard,0,245000
+PCK-0623,2.45,Samarinda Kota,Sambutan,1,urgent,standard,0,238000
+PCK-1900,7.38,Samarinda Ulu,Sambutan,0,normal,standard,0,225000
+PCK-1824,3.54,Sambutan,Sambutan,0,normal,standard,0,185000
+PCK-0190,3.22,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,223000
+PCK-1099,1.55,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,175000
+PCK-1508,0.94,Samarinda Ilir,Samarinda Kota,0,urgent,standard,0,213000
+PCK-1148,2.45,Samarinda Kota,Sambutan,0,normal,standard,0,175000
+PCK-1285,2.34,Samarinda Utara,Samarinda Utara,0,normal,standard,0,175000
+PCK-1836,3.15,Palaran,Palaran,0,normal,standard,0,185000
+PCK-1981,8.27,Samarinda Ulu,Samarinda Seberang,0,normal,standard,0,235000
+PCK-1249,2.18,Samarinda Seberang,Samarinda Seberang,0,normal,heavy,1,273000
+PCK-1878,0.94,Samarinda Kota,Samarinda Ilir,2,normal,standard,0,225000
+PCK-0656,0.94,Samarinda Ilir,Samarinda Kota,0,urgent,heavy,0,273000
+PCK-1132,5.97,Samarinda Ulu,Samarinda Kota,0,normal,standard,1,243000
+PCK-0147,3.98,Palaran,Palaran,0,urgent,standard,0,223000
+PCK-1416,3.22,Palaran,Palaran,1,urgent,standard,0,248000
+PCK-0136,3.1,Sambutan,Sambutan,0,normal,standard,0,185000
+PCK-0245,2.05,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,175000
+PCK-1519,10.67,Samarinda Seberang,Samarinda Ilir,0,normal,standard,0,255000
+PCK-0282,2.03,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,175000
+PCK-0242,7.7,Samarinda Kota,Samarinda Ulu,0,normal,standard,0,225000
+PCK-0338,3.15,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,185000
+PCK-0841,1.93,Palaran,Palaran,1,normal,standard,0,200000
+PCK-1913,11.41,Sungai Kunjang,Sambutan,0,normal,standard,0,265000
+PCK-1466,5.39,Sungai Pinang,Samarinda Ilir,0,normal,standard,0,205000
+PCK-1281,1.25,Samarinda Ilir,Samarinda Ilir,0,normal,standard,0,175000
+PCK-1711,2.26,Loa Janan Ilir,Loa Janan Ilir,1,normal,standard,0,200000
+PCK-1083,0.94,Samarinda Kota,Samarinda Ilir,0,normal,heavy,0,235000
+PCK-1992,2.19,Samarinda Kota,Samarinda Kota,0,normal,standard,0,175000
+PCK-1234,1.77,Loa Janan Ilir,Loa Janan Ilir,0,normal,heavy,0,235000
+PCK-0213,2.92,Sungai Pinang,Sungai Pinang,1,normal,standard,0,200000
+PCK-0575,0.94,Samarinda Kota,Samarinda Ilir,0,urgent,standard,0,213000
+PCK-1616,1.15,Sambutan,Sambutan,0,normal,standard,0,175000
+PCK-1339,3.6,Sambutan,Samarinda Kota,0,normal,standard,0,185000
+PCK-0012,2.37,Loa Janan Ilir,Loa Janan Ilir,1,normal,standard,0,200000
+PCK-0584,1.74,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,1,213000
+PCK-1743,10.94,Sungai Kunjang,Samarinda Ilir,0,normal,standard,1,293000
+PCK-0084,10.23,Loa Janan Ilir,Samarinda Seberang,0,normal,heavy,0,315000
+PCK-1037,2.73,Samarinda Ilir,Samarinda Ilir,0,normal,heavy,0,235000
+PCK-1610,3.6,Sambutan,Samarinda Kota,2,normal,standard,0,235000
+PCK-0626,10.23,Loa Janan Ilir,Samarinda Seberang,0,normal,standard,0,255000
+PCK-1331,3.07,Samarinda Seberang,Samarinda Seberang,0,normal,heavy,0,245000
+PCK-1204,2.48,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,175000
+PCK-0432,5.39,Sungai Pinang,Samarinda Ilir,0,normal,standard,0,205000
+PCK-0519,1.58,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,175000
+PCK-1290,3.41,Sungai Pinang,Samarinda Utara,0,normal,standard,0,185000
+PCK-1576,3.01,Sungai Pinang,Sungai Pinang,1,normal,standard,0,210000
+PCK-0597,3.88,Sambutan,Samarinda Ilir,0,normal,standard,0,185000
+PCK-0384,2.24,Palaran,Palaran,0,normal,heavy,0,235000
+PCK-1352,3.06,Samarinda Kota,Samarinda Kota,0,normal,standard,0,185000
+PCK-1807,3.56,Sungai Pinang,Sungai Pinang,0,normal,standard,0,185000
+PCK-1414,7.38,Samarinda Ulu,Sambutan,1,normal,standard,0,250000
+PCK-0078,3.79,Sungai Kunjang,Sungai Kunjang,0,normal,heavy,1,283000
+PCK-0205,10.23,Loa Janan Ilir,Samarinda Seberang,0,urgent,heavy,0,353000
+PCK-1239,10.0,Sungai Kunjang,Samarinda Kota,0,normal,standard,0,245000
+PCK-1298,1.47,Loa Janan Ilir,Loa Janan Ilir,0,normal,heavy,0,235000
+PCK-0895,0.94,Samarinda Ilir,Samarinda Kota,0,normal,heavy,0,235000
+PCK-0006,0.94,Samarinda Kota,Samarinda Ilir,0,normal,standard,0,175000
+PCK-0482,2.75,Palaran,Palaran,0,normal,standard,1,213000
+PCK-1162,5.97,Samarinda Ulu,Samarinda Kota,0,normal,standard,1,243000
+PCK-0926,0.94,Samarinda Ilir,Samarinda Kota,0,normal,standard,0,175000
+PCK-1755,8.72,Sambutan,Sungai Pinang,1,normal,heavy,0,320000
+PCK-0521,2.82,Palaran,Palaran,0,normal,heavy,0,235000
+PCK-1642,2.84,Samarinda Utara,Samarinda Utara,0,normal,heavy,0,235000
+PCK-0028,2.36,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,175000
+PCK-0511,1.18,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,213000
+PCK-1579,9.25,Samarinda Seberang,Samarinda Ulu,2,normal,standard,0,295000
+PCK-0252,2.26,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,175000
+PCK-0290,12.0,Samarinda Ilir,Samarinda Seberang,0,normal,standard,0,265000
+PCK-0858,2.75,Palaran,Palaran,0,normal,standard,0,175000
+PCK-0516,2.18,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,175000
+PCK-0298,27.13,Palaran,Samarinda Ulu,2,normal,standard,0,475000
+PCK-0171,2.45,Samarinda Kota,Sambutan,0,normal,standard,0,175000
+PCK-1358,9.49,Samarinda Utara,Samarinda Kota,0,normal,standard,0,245000
+PCK-1098,1.64,Samarinda Ulu,Samarinda Ulu,0,normal,standard,0,175000
+PCK-0767,3.22,Samarinda Ulu,Samarinda Ulu,0,normal,standard,0,185000
+PCK-1082,22.16,Palaran,Samarinda Kota,0,urgent,heavy,1,473000
+PCK-1977,3.77,Samarinda Ilir,Samarinda Ilir,2,normal,standard,0,235000
+PCK-0946,17.53,Sambutan,Loa Janan Ilir,0,normal,standard,0,325000
+PCK-0407,0.94,Samarinda Kota,Samarinda Ilir,2,normal,standard,0,225000
+PCK-0254,9.38,Samarinda Seberang,Sambutan,0,normal,standard,0,245000
+PCK-0026,3.59,Palaran,Palaran,0,normal,standard,0,185000
+PCK-0720,8.72,Sambutan,Sungai Pinang,0,normal,standard,0,235000
+PCK-1689,11.43,Samarinda Ilir,Sungai Kunjang,0,normal,standard,0,265000
+PCK-0183,6.91,Samarinda Ulu,Samarinda Ilir,0,normal,heavy,0,275000
+PCK-0646,2.13,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,175000
+PCK-0671,6.91,Samarinda Ulu,Samarinda Ilir,0,normal,standard,0,215000
+PCK-0177,6.16,Sungai Pinang,Samarinda Kota,0,normal,standard,0,215000
+PCK-0419,3.99,Sungai Kunjang,Sungai Kunjang,0,urgent,standard,0,223000
+PCK-1371,17.99,Samarinda Seberang,Palaran,0,normal,standard,0,325000
+PCK-0065,2.13,Sungai Kunjang,Sungai Kunjang,0,normal,heavy,1,273000
+PCK-1172,3.47,Sungai Pinang,Sungai Pinang,1,normal,standard,0,210000
+PCK-1639,2.54,Sungai Pinang,Sungai Pinang,0,normal,standard,0,175000
+PCK-0986,2.26,Sungai Kunjang,Sungai Kunjang,0,normal,heavy,0,235000
+PCK-1350,12.0,Samarinda Ilir,Samarinda Seberang,0,normal,standard,0,265000
+PCK-0101,9.68,Samarinda Seberang,Loa Janan Ilir,0,normal,heavy,0,305000
+PCK-0641,3.6,Sungai Pinang,Sungai Pinang,0,normal,standard,0,185000
+PCK-1362,3.6,Sambutan,Samarinda Kota,0,normal,heavy,0,245000
+PCK-1118,1.35,Sambutan,Sambutan,0,normal,standard,1,213000
+PCK-0897,2.99,Loa Janan Ilir,Loa Janan Ilir,1,normal,standard,0,200000
+PCK-1716,10.44,Samarinda Kota,Samarinda Seberang,0,normal,standard,0,255000
+PCK-1105,9.44,Sungai Kunjang,Samarinda Seberang,0,normal,heavy,0,305000
+PCK-0445,9.34,Sambutan,Samarinda Ulu,0,normal,standard,0,245000
+PCK-0359,3.84,Samarinda Ulu,Samarinda Ulu,3,urgent,standard,0,298000
+PCK-1860,3.88,Sambutan,Samarinda Ilir,0,normal,standard,0,185000
+PCK-0853,8.75,Samarinda Ilir,Samarinda Utara,0,normal,standard,0,235000
+PCK-1595,0.94,Samarinda Ilir,Samarinda Kota,0,normal,standard,0,175000
+PCK-0694,2.99,Sungai Kunjang,Sungai Kunjang,1,normal,heavy,0,260000
+PCK-0757,22.92,Sungai Pinang,Loa Janan Ilir,0,normal,standard,0,375000
+PCK-1702,2.3,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,1,213000
+PCK-0861,11.28,Loa Janan Ilir,Sungai Kunjang,1,normal,standard,0,290000
+PCK-0392,3.64,Loa Janan Ilir,Loa Janan Ilir,0,normal,heavy,0,245000
+PCK-0164,1.86,Samarinda Seberang,Samarinda Seberang,2,urgent,standard,0,263000
+PCK-0219,1.93,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,175000
+PCK-0197,3.34,Samarinda Seberang,Samarinda Seberang,0,normal,standard,1,223000
+PCK-1027,0.88,Sambutan,Sambutan,0,normal,standard,1,213000
+PCK-0605,9.56,Sambutan,Samarinda Seberang,0,normal,standard,0,245000
+PCK-1485,11.28,Loa Janan Ilir,Sungai Kunjang,0,normal,standard,0,265000
+PCK-0849,6.65,Samarinda Kota,Sungai Pinang,0,normal,standard,0,215000
+PCK-1310,5.89,Samarinda Ilir,Sungai Pinang,0,normal,standard,0,205000
+PCK-0128,2.36,Sungai Pinang,Sungai Pinang,0,normal,standard,0,175000
+PCK-1284,1.9,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,175000
+PCK-0313,3.61,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,185000
+PCK-0081,3.41,Sungai Pinang,Samarinda Utara,0,normal,heavy,0,245000
+PCK-0984,3.23,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,185000
+PCK-1450,17.99,Samarinda Seberang,Palaran,0,normal,standard,0,325000
+PCK-0031,2.87,Samarinda Utara,Samarinda Utara,0,normal,standard,0,175000
+PCK-1034,3.28,Samarinda Utara,Samarinda Utara,0,urgent,heavy,0,283000
+PCK-0942,6.16,Sungai Pinang,Samarinda Kota,1,normal,standard,0,240000
+PCK-0424,3.96,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,185000
+PCK-1275,0.94,Samarinda Kota,Samarinda Ilir,0,urgent,heavy,0,273000
+PCK-1383,17.53,Sambutan,Loa Janan Ilir,0,normal,standard,0,325000
+PCK-1293,17.71,Loa Janan Ilir,Sambutan,0,normal,standard,0,325000
+PCK-0434,9.22,Sungai Pinang,Samarinda Ulu,0,normal,standard,0,245000
+PCK-0564,7.38,Samarinda Ulu,Sambutan,0,normal,standard,0,225000
+PCK-1269,3.84,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,185000
+PCK-1454,6.91,Samarinda Ulu,Samarinda Ilir,0,urgent,heavy,0,313000
+PCK-0811,2.48,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,175000
+PCK-1252,3.31,Samarinda Seberang,Samarinda Seberang,0,normal,heavy,0,245000
+PCK-0493,3.28,Palaran,Palaran,1,normal,standard,0,210000
+PCK-0812,0.94,Samarinda Ilir,Samarinda Kota,0,normal,heavy,0,235000
+PCK-0380,3.63,Samarinda Kota,Samarinda Kota,0,normal,standard,0,185000
+PCK-0373,16.11,Sungai Kunjang,Sungai Pinang,0,normal,standard,0,315000
+PCK-1419,3.47,Loa Janan Ilir,Loa Janan Ilir,0,normal,heavy,0,245000
+PCK-1051,1.93,Samarinda Utara,Samarinda Utara,0,normal,standard,0,175000
+PCK-0250,2.16,Loa Janan Ilir,Loa Janan Ilir,0,normal,heavy,0,235000
+PCK-0340,13.72,Samarinda Ulu,Loa Janan Ilir,3,normal,standard,0,360000
+PCK-1986,0.94,Samarinda Ilir,Samarinda Kota,0,normal,standard,0,175000
+PCK-1634,1.61,Samarinda Kota,Samarinda Kota,0,normal,standard,0,175000
+PCK-1688,8.27,Samarinda Ulu,Samarinda Seberang,0,normal,standard,0,235000
+PCK-1501,8.27,Samarinda Ulu,Samarinda Seberang,0,normal,standard,1,273000
+PCK-0823,6.06,Samarinda Ilir,Samarinda Ulu,0,normal,standard,0,215000
+PCK-1788,3.76,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,185000
+PCK-0953,3.79,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,185000
+PCK-1413,1.44,Samarinda Utara,Samarinda Utara,0,urgent,standard,0,213000
+PCK-0018,1.2,Palaran,Palaran,0,normal,standard,0,175000
+PCK-0527,7.7,Samarinda Kota,Samarinda Ulu,0,normal,standard,0,225000
+PCK-0727,2.37,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,175000
+PCK-1019,1.61,Palaran,Palaran,0,normal,standard,1,213000
+PCK-0775,9.73,Samarinda Seberang,Samarinda Kota,0,normal,standard,1,283000
+PCK-1514,2.23,Samarinda Kota,Samarinda Kota,1,urgent,standard,0,238000
+PCK-1617,2.37,Samarinda Utara,Samarinda Utara,0,normal,standard,0,175000
+PCK-0711,3.4,Samarinda Utara,Sungai Pinang,0,normal,standard,0,185000
+PCK-1870,0.94,Samarinda Ilir,Samarinda Kota,0,normal,standard,0,175000
+PCK-1738,3.2,Samarinda Ilir,Samarinda Ilir,0,normal,standard,1,223000
+PCK-1220,2.98,Palaran,Palaran,0,normal,standard,0,175000
+PCK-1736,9.68,Samarinda Seberang,Loa Janan Ilir,0,normal,heavy,0,305000
+PCK-0672,1.62,Palaran,Palaran,0,normal,standard,0,175000
+PCK-1545,2.97,Samarinda Ilir,Sambutan,0,normal,heavy,0,235000
+PCK-0660,10.29,Samarinda Ulu,Sungai Pinang,0,normal,standard,0,255000
+PCK-1537,3.47,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,185000
+PCK-0351,2.27,Sungai Pinang,Sungai Pinang,0,normal,standard,0,175000
+PCK-0506,2.18,Samarinda Utara,Samarinda Utara,0,urgent,heavy,0,273000
+PCK-0615,9.22,Sungai Pinang,Samarinda Ulu,0,normal,heavy,0,305000
+PCK-0792,7.7,Samarinda Kota,Samarinda Ulu,1,normal,standard,0,250000
+PCK-0677,3.52,Palaran,Palaran,0,normal,standard,1,223000
+PCK-1746,2.16,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,175000
+PCK-1783,3.18,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,185000
+PCK-0929,11.6,Sambutan,Samarinda Utara,0,normal,standard,0,265000
+PCK-0761,2.79,Sungai Pinang,Sungai Pinang,0,normal,standard,0,175000
+PCK-0091,8.21,Samarinda Seberang,Sungai Kunjang,1,normal,standard,0,260000
+PCK-1892,11.43,Samarinda Ilir,Sungai Kunjang,0,normal,heavy,0,325000
+PCK-1640,3.54,Sungai Pinang,Sungai Pinang,0,normal,standard,0,185000
+PCK-1871,10.67,Samarinda Seberang,Samarinda Ilir,1,urgent,standard,1,318000
+PCK-0214,0.94,Samarinda Kota,Samarinda Ilir,1,normal,standard,0,200000
+PCK-1385,1.76,Palaran,Palaran,1,normal,standard,0,200000
+PCK-0141,6.16,Sungai Pinang,Samarinda Kota,0,normal,standard,0,215000
+PCK-1524,2.45,Samarinda Kota,Sambutan,1,normal,standard,0,200000
+PCK-1032,3.2,Sungai Pinang,Sungai Pinang,0,normal,standard,0,185000
+PCK-1231,8.73,Samarinda Utara,Samarinda Ilir,2,normal,standard,0,285000
+PCK-0649,3.47,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,185000
+PCK-1555,1.53,Palaran,Palaran,0,normal,standard,0,175000
+PCK-0068,1.15,Samarinda Utara,Samarinda Utara,0,normal,standard,0,175000
+PCK-0927,6.65,Samarinda Kota,Sungai Pinang,0,normal,standard,0,215000
+PCK-0695,2.97,Samarinda Ilir,Sambutan,0,normal,standard,0,175000
+PCK-0202,2.61,Loa Janan Ilir,Loa Janan Ilir,0,urgent,heavy,0,273000
+PCK-1283,1.42,Sungai Kunjang,Sungai Kunjang,1,normal,standard,0,200000
+PCK-0885,10.94,Sungai Kunjang,Samarinda Ilir,0,normal,standard,0,255000
+PCK-0393,12.14,Samarinda Utara,Sambutan,0,urgent,heavy,0,373000
+PCK-0335,3.4,Samarinda Utara,Sungai Pinang,0,normal,standard,1,223000
+PCK-1276,8.27,Samarinda Ulu,Samarinda Seberang,0,normal,standard,0,235000
+PCK-1518,6.44,Samarinda Ulu,Sungai Kunjang,0,normal,standard,0,215000
+PCK-1680,6.91,Samarinda Ulu,Samarinda Ilir,0,normal,standard,0,215000
+PCK-0951,2.87,Palaran,Palaran,1,normal,standard,0,200000
+PCK-1882,16.11,Sungai Kunjang,Sungai Pinang,0,urgent,standard,0,353000
+PCK-0286,3.41,Sungai Pinang,Samarinda Utara,1,urgent,standard,0,248000
+PCK-0243,8.27,Samarinda Ulu,Samarinda Seberang,0,urgent,standard,1,273000
+PCK-0314,5.97,Samarinda Ulu,Samarinda Kota,0,normal,standard,0,205000
+PCK-0272,2.94,Samarinda Kota,Samarinda Kota,0,normal,standard,0,175000
+PCK-1919,2.83,Sungai Pinang,Sungai Pinang,0,normal,standard,0,175000
+PCK-0339,6.16,Sungai Pinang,Samarinda Kota,0,urgent,standard,0,253000
+PCK-0801,3.34,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,185000
+PCK-1659,6.91,Samarinda Ulu,Samarinda Ilir,0,normal,standard,0,215000
+PCK-0465,12.14,Samarinda Utara,Sambutan,0,normal,standard,0,275000
+PCK-0400,1.42,Palaran,Palaran,0,urgent,standard,0,213000
+PCK-1704,3.09,Sungai Pinang,Sungai Pinang,0,normal,standard,0,185000
+PCK-1790,5.39,Sungai Pinang,Samarinda Ilir,1,normal,standard,1,268000
+PCK-0731,6.91,Samarinda Ulu,Samarinda Ilir,0,normal,standard,0,215000
+PCK-0647,3.04,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,185000
+PCK-1182,8.27,Samarinda Ulu,Samarinda Seberang,0,urgent,standard,0,273000
+PCK-0350,2.97,Samarinda Ilir,Sambutan,1,normal,standard,0,200000
+PCK-1452,8.21,Samarinda Seberang,Sungai Kunjang,3,normal,standard,0,310000
+PCK-0554,2.31,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,175000
+PCK-1505,0.93,Samarinda Kota,Samarinda Kota,0,normal,standard,0,175000
+PCK-1971,2.45,Samarinda Kota,Sambutan,0,normal,standard,1,213000
+PCK-0372,6.65,Samarinda Kota,Sungai Pinang,0,normal,standard,0,215000
+PCK-0387,11.51,Sambutan,Sungai Kunjang,0,normal,standard,0,265000
+PCK-1227,3.18,Sungai Kunjang,Sungai Kunjang,0,normal,heavy,0,245000
+PCK-0097,3.31,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,185000
+PCK-1985,3.5,Sungai Pinang,Sungai Pinang,1,normal,heavy,0,270000
+PCK-1686,2.6,Sungai Pinang,Sungai Pinang,0,normal,standard,0,175000
+PCK-0280,3.04,Samarinda Utara,Samarinda Utara,0,normal,heavy,0,245000
+PCK-0663,3.97,Palaran,Palaran,0,normal,standard,0,185000
+PCK-1378,1.87,Samarinda Utara,Samarinda Utara,0,normal,standard,0,175000
+PCK-1370,3.48,Sungai Pinang,Sungai Pinang,0,normal,heavy,0,245000
+PCK-0095,10.94,Sungai Kunjang,Samarinda Ilir,1,normal,standard,0,280000
+PCK-1858,16.29,Loa Janan Ilir,Samarinda Kota,0,normal,standard,0,315000
+PCK-0760,9.56,Sambutan,Samarinda Seberang,0,normal,standard,0,245000
+PCK-0089,3.96,Samarinda Ulu,Samarinda Ulu,0,normal,standard,0,185000
+PCK-0634,9.34,Sambutan,Samarinda Ulu,0,normal,standard,0,245000
+PCK-1448,3.38,Loa Janan Ilir,Loa Janan Ilir,0,urgent,heavy,0,283000
+PCK-1223,0.86,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,175000
+PCK-0862,9.68,Samarinda Seberang,Loa Janan Ilir,1,normal,standard,0,270000
+PCK-1230,2.97,Samarinda Ilir,Sambutan,0,normal,standard,0,175000
+PCK-0836,5.97,Samarinda Ulu,Samarinda Kota,0,normal,heavy,0,265000
+PCK-1989,18.1,Palaran,Samarinda Seberang,0,normal,standard,0,335000
+PCK-1308,3.79,Palaran,Palaran,1,normal,standard,0,210000
+PCK-1656,2.67,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,175000
+PCK-0308,3.41,Sungai Pinang,Samarinda Utara,0,normal,standard,1,223000
+PCK-1937,1.24,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,175000
+PCK-1181,1.12,Samarinda Utara,Samarinda Utara,0,normal,standard,0,175000
+PCK-1071,3.97,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,185000
+PCK-0098,0.94,Samarinda Kota,Samarinda Ilir,0,normal,standard,1,213000
+PCK-0255,0.94,Samarinda Kota,Samarinda Ilir,0,urgent,standard,0,213000
+PCK-1081,3.88,Sambutan,Samarinda Ilir,1,normal,standard,0,210000
+PCK-0336,7.38,Samarinda Ulu,Sambutan,0,urgent,standard,0,263000
+PCK-0685,3.31,Samarinda Utara,Samarinda Utara,0,urgent,standard,0,223000
+PCK-0178,2.24,Palaran,Palaran,2,normal,heavy,0,285000
+PCK-1543,9.49,Samarinda Utara,Samarinda Kota,0,normal,heavy,0,305000
+PCK-0352,21.01,Samarinda Kota,Palaran,0,normal,standard,0,365000
+PCK-0566,6.44,Samarinda Ulu,Sungai Kunjang,0,normal,heavy,0,275000
+PCK-0037,2.97,Samarinda Ilir,Sambutan,1,normal,standard,0,200000
+PCK-0293,3.16,Palaran,Palaran,0,normal,standard,0,185000
+PCK-1842,5.89,Samarinda Ilir,Sungai Pinang,2,normal,standard,0,255000
+PCK-0576,3.42,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,185000
+PCK-1137,19.99,Samarinda Seberang,Samarinda Utara,1,normal,standard,0,370000
+PCK-1122,2.13,Samarinda Ulu,Samarinda Ulu,0,normal,standard,1,213000
+PCK-1975,5.39,Sungai Pinang,Samarinda Ilir,2,normal,standard,0,255000
+PCK-1411,2.97,Samarinda Utara,Samarinda Utara,0,normal,standard,0,175000
+PCK-1706,9.25,Samarinda Seberang,Samarinda Ulu,0,urgent,standard,0,283000
+PCK-1386,2.68,Palaran,Palaran,0,normal,heavy,0,235000
+PCK-0555,8.27,Samarinda Ulu,Samarinda Seberang,0,normal,heavy,0,295000
+PCK-0968,5.39,Sungai Pinang,Samarinda Ilir,0,normal,standard,0,205000
+PCK-0420,12.56,Samarinda Utara,Samarinda Ulu,0,normal,standard,0,275000
+PCK-1309,3.31,Samarinda Kota,Samarinda Kota,0,normal,standard,0,185000
+PCK-1088,3.6,Sambutan,Samarinda Kota,0,normal,standard,0,185000
+PCK-1317,3.88,Sambutan,Samarinda Ilir,0,normal,standard,1,223000
+PCK-0542,5.39,Sungai Pinang,Samarinda Ilir,0,normal,standard,0,205000
+PCK-1160,2.11,Samarinda Ulu,Samarinda Ulu,1,normal,heavy,0,260000
+PCK-1895,10.82,Sungai Kunjang,Loa Janan Ilir,1,normal,standard,0,280000
+PCK-1400,3.12,Palaran,Palaran,0,normal,heavy,0,245000
+PCK-1800,13.72,Samarinda Ulu,Loa Janan Ilir,0,normal,heavy,0,345000
+PCK-0374,3.41,Sungai Pinang,Samarinda Utara,2,normal,standard,0,235000
+PCK-0679,5.89,Samarinda Ilir,Sungai Pinang,0,normal,standard,0,205000
+PCK-0961,11.41,Sungai Kunjang,Sambutan,0,normal,standard,0,265000
+PCK-0475,8.27,Samarinda Ulu,Samarinda Seberang,0,normal,heavy,0,295000
+PCK-0459,2.34,Sungai Pinang,Sungai Pinang,0,urgent,standard,0,213000
+PCK-1510,1.65,Sungai Pinang,Sungai Pinang,0,normal,standard,0,175000
+PCK-1909,2.08,Samarinda Kota,Samarinda Kota,0,normal,standard,0,175000
+PCK-0639,3.47,Sungai Kunjang,Sungai Kunjang,1,normal,standard,0,210000
+PCK-0739,9.73,Samarinda Seberang,Samarinda Kota,3,urgent,standard,0,358000
+PCK-0378,2.91,Samarinda Ilir,Samarinda Ilir,0,normal,standard,0,175000
+PCK-0734,3.41,Sungai Pinang,Samarinda Utara,0,normal,standard,0,185000
+PCK-1077,11.6,Sambutan,Samarinda Utara,0,normal,standard,0,265000
+PCK-0680,8.27,Samarinda Ulu,Samarinda Seberang,0,normal,heavy,0,295000
+PCK-0601,10.67,Samarinda Seberang,Samarinda Ilir,0,normal,heavy,0,315000
+PCK-1675,3.77,Sambutan,Sambutan,0,normal,standard,0,185000
+PCK-1177,13.15,Samarinda Ulu,Samarinda Utara,0,normal,standard,0,285000
+PCK-0064,3.61,Samarinda Ulu,Samarinda Ulu,0,normal,standard,0,185000
+PCK-0505,1.2,Palaran,Palaran,0,normal,standard,0,175000
+PCK-0241,3.88,Sambutan,Samarinda Ilir,1,normal,heavy,0,270000
+PCK-1794,1.92,Sungai Kunjang,Sungai Kunjang,0,normal,heavy,0,235000
+PCK-0137,2.45,Samarinda Kota,Sambutan,1,normal,standard,0,200000
+PCK-0134,2.97,Samarinda Ilir,Sambutan,0,normal,standard,0,175000
+PCK-0848,3.77,Samarinda Ilir,Samarinda Ilir,1,normal,standard,0,210000
+PCK-1340,3.4,Samarinda Utara,Sungai Pinang,0,normal,standard,0,185000
+PCK-0362,3.34,Samarinda Ulu,Samarinda Ulu,0,normal,heavy,0,245000
+PCK-1598,3.41,Sungai Pinang,Samarinda Utara,0,normal,standard,0,185000
+PCK-1690,6.65,Samarinda Kota,Sungai Pinang,0,normal,standard,0,215000
+PCK-0982,3.46,Sambutan,Sambutan,0,normal,standard,0,185000
+PCK-1768,3.41,Sungai Pinang,Samarinda Utara,0,normal,standard,0,185000
+PCK-0828,3.96,Palaran,Palaran,1,normal,standard,0,210000
+PCK-1351,3.61,Samarinda Utara,Samarinda Utara,0,normal,standard,0,185000
+PCK-1407,1.88,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,175000
+PCK-0795,2.37,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,175000
+PCK-1644,1.81,Samarinda Kota,Samarinda Kota,0,normal,heavy,0,235000
+PCK-0619,22.44,Palaran,Samarinda Ilir,1,normal,standard,0,400000
+PCK-1657,8.23,Sungai Kunjang,Samarinda Ulu,0,normal,standard,0,235000
+PCK-0990,2.11,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,175000
+PCK-0868,5.97,Samarinda Ulu,Samarinda Kota,0,normal,standard,0,205000
+PCK-1002,5.97,Samarinda Ulu,Samarinda Kota,0,normal,heavy,0,265000
+PCK-1004,1.26,Palaran,Palaran,3,urgent,heavy,0,348000
+PCK-0086,10.23,Loa Janan Ilir,Samarinda Seberang,0,normal,standard,0,255000
+PCK-0052,22.16,Palaran,Samarinda Kota,1,normal,standard,0,400000
+PCK-1793,3.39,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,185000
+PCK-1511,2.35,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,175000
+PCK-1796,2.45,Samarinda Kota,Sambutan,0,normal,heavy,0,235000
+PCK-0016,8.21,Samarinda Seberang,Sungai Kunjang,1,normal,standard,0,260000
+PCK-0674,9.56,Sambutan,Samarinda Seberang,0,normal,heavy,0,305000
+PCK-1811,2.24,Samarinda Ulu,Samarinda Ulu,0,normal,standard,0,175000
+PCK-1979,2.96,Samarinda Seberang,Samarinda Seberang,1,normal,heavy,1,298000
+PCK-0417,1.44,Samarinda Seberang,Samarinda Seberang,2,normal,standard,0,225000
+PCK-0635,10.29,Samarinda Ulu,Sungai Pinang,0,normal,standard,0,255000
+PCK-1879,1.64,Sungai Kunjang,Sungai Kunjang,1,normal,standard,0,200000
+PCK-1134,18.1,Palaran,Samarinda Seberang,0,normal,heavy,0,395000
+PCK-1951,0.94,Samarinda Kota,Samarinda Ilir,1,normal,heavy,0,260000
+PCK-0976,5.89,Samarinda Ilir,Sungai Pinang,0,normal,heavy,0,265000
+PCK-1028,6.65,Samarinda Kota,Sungai Pinang,0,urgent,standard,0,253000
+PCK-0815,2.23,Sungai Kunjang,Sungai Kunjang,0,urgent,heavy,0,273000
+PCK-0560,3.56,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,185000
+PCK-1074,5.97,Samarinda Ulu,Samarinda Kota,1,normal,standard,0,230000
+PCK-0970,3.41,Sungai Pinang,Samarinda Utara,0,normal,standard,0,185000
+PCK-0429,0.94,Samarinda Ilir,Samarinda Kota,0,normal,standard,0,175000
+PCK-1536,0.94,Samarinda Ilir,Samarinda Kota,0,normal,standard,0,175000
+PCK-0765,6.91,Samarinda Ulu,Samarinda Ilir,1,normal,standard,0,240000
+PCK-1375,3.53,Samarinda Ilir,Samarinda Ilir,1,normal,standard,0,210000
+PCK-1324,11.51,Sambutan,Sungai Kunjang,0,normal,standard,0,265000
+PCK-1495,2.42,Sambutan,Sambutan,0,normal,standard,0,175000
+PCK-0296,1.45,Sambutan,Sambutan,0,normal,standard,0,175000
+PCK-0590,26.09,Palaran,Sungai Kunjang,0,normal,standard,0,415000
+PCK-0814,2.78,Sambutan,Sambutan,0,normal,standard,0,175000
+PCK-0300,1.97,Palaran,Palaran,0,urgent,standard,0,213000
+PCK-0632,2.18,Samarinda Utara,Samarinda Utara,1,normal,standard,0,200000
+PCK-0050,9.22,Sungai Pinang,Samarinda Ulu,0,normal,standard,0,245000
+PCK-1712,2.13,Samarinda Utara,Samarinda Utara,1,normal,standard,0,200000
+PCK-1843,2.68,Samarinda Utara,Samarinda Utara,0,normal,standard,0,175000
+PCK-0046,1.42,Sungai Pinang,Sungai Pinang,0,normal,standard,0,175000
+PCK-0278,5.39,Sungai Pinang,Samarinda Ilir,0,normal,standard,0,205000
+PCK-0116,0.94,Samarinda Ilir,Samarinda Kota,0,normal,standard,0,175000
+PCK-1911,8.23,Sungai Kunjang,Samarinda Ulu,0,normal,standard,0,235000
+PCK-0371,6.44,Samarinda Ulu,Sungai Kunjang,0,normal,heavy,0,275000
+PCK-0474,2.71,Sambutan,Sambutan,0,normal,standard,0,175000
+PCK-1210,3.88,Sambutan,Samarinda Ilir,0,normal,standard,0,185000
+PCK-0287,2.45,Samarinda Kota,Sambutan,0,normal,standard,0,175000
+PCK-1856,1.35,Sambutan,Sambutan,0,normal,standard,0,175000
+PCK-0852,3.41,Sungai Pinang,Samarinda Utara,0,normal,heavy,0,245000
+PCK-0766,8.27,Samarinda Ulu,Samarinda Seberang,0,urgent,standard,0,273000
+PCK-0355,2.58,Palaran,Palaran,0,normal,standard,0,175000
+PCK-1782,3.4,Samarinda Utara,Sungai Pinang,0,normal,standard,0,185000
+PCK-0315,19.58,Sambutan,Palaran,0,normal,heavy,0,405000
+PCK-1872,3.4,Samarinda Utara,Sungai Pinang,1,normal,standard,0,210000
+PCK-1488,19.58,Palaran,Sambutan,0,normal,heavy,0,405000
+PCK-0831,9.25,Samarinda Seberang,Samarinda Ulu,0,normal,standard,0,245000
+PCK-0687,8.72,Sambutan,Sungai Pinang,0,urgent,heavy,0,333000
+PCK-0131,5.39,Sungai Pinang,Samarinda Ilir,0,normal,standard,0,205000
+PCK-0627,2.04,Samarinda Ulu,Samarinda Ulu,1,normal,standard,0,200000
+PCK-1930,1.64,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,175000
+PCK-1725,0.94,Samarinda Ilir,Samarinda Kota,0,urgent,standard,0,213000
+PCK-0838,3.88,Sambutan,Samarinda Ilir,0,normal,standard,0,185000
+PCK-1897,3.6,Sambutan,Samarinda Kota,0,normal,standard,1,223000
+PCK-0620,1.49,Loa Janan Ilir,Loa Janan Ilir,1,urgent,standard,1,238000
+PCK-1020,3.88,Sambutan,Samarinda Ilir,0,normal,standard,0,185000
+PCK-1326,17.45,Samarinda Ilir,Loa Janan Ilir,1,normal,standard,0,350000
+PCK-1539,8.27,Samarinda Ulu,Samarinda Seberang,0,normal,standard,0,235000
+PCK-0808,9.51,Samarinda Kota,Samarinda Utara,0,normal,standard,0,245000
+PCK-1756,2.63,Loa Janan Ilir,Loa Janan Ilir,0,normal,heavy,0,235000
+PCK-1468,2.88,Samarinda Utara,Samarinda Utara,1,normal,standard,0,200000
+PCK-0611,2.9,Samarinda Kota,Samarinda Kota,0,normal,standard,0,175000
+PCK-1343,6.65,Samarinda Kota,Sungai Pinang,0,urgent,standard,0,253000
+PCK-1925,2.98,Sungai Pinang,Sungai Pinang,0,normal,standard,0,175000
+PCK-0549,3.6,Sambutan,Samarinda Kota,0,normal,heavy,1,283000
+PCK-0745,10.94,Sungai Kunjang,Samarinda Ilir,2,normal,heavy,0,365000
+PCK-0377,16.29,Loa Janan Ilir,Samarinda Kota,0,normal,standard,0,315000
+PCK-1760,1.39,Palaran,Palaran,0,normal,standard,0,175000
+PCK-0450,6.16,Sungai Pinang,Samarinda Kota,0,normal,standard,0,215000
+PCK-1901,3.31,Samarinda Ulu,Samarinda Ulu,0,normal,heavy,0,245000
+PCK-0637,10.29,Samarinda Ulu,Sungai Pinang,1,normal,heavy,0,340000
+PCK-0497,2.15,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,175000
+PCK-1233,3.97,Samarinda Utara,Samarinda Utara,0,normal,standard,0,185000
+PCK-0813,8.75,Samarinda Ilir,Samarinda Utara,2,normal,standard,0,285000
+PCK-0553,1.64,Sungai Kunjang,Sungai Kunjang,0,normal,heavy,0,235000
+PCK-1619,1.74,Sungai Pinang,Sungai Pinang,1,normal,standard,0,200000
+PCK-1670,2.35,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,175000
+PCK-1718,8.27,Samarinda Ulu,Samarinda Seberang,0,normal,standard,0,235000
+PCK-1112,1.9,Samarinda Ulu,Samarinda Ulu,0,normal,standard,0,175000
+PCK-1321,10.0,Sungai Kunjang,Samarinda Kota,0,urgent,standard,0,283000
+PCK-1010,9.49,Samarinda Utara,Samarinda Kota,0,normal,standard,0,245000
+PCK-1499,0.86,Samarinda Ilir,Samarinda Ilir,0,normal,standard,0,175000
+PCK-1095,1.93,Sungai Kunjang,Sungai Kunjang,0,normal,heavy,0,235000
+PCK-0678,1.37,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,175000
+PCK-0840,3.88,Palaran,Palaran,0,normal,standard,0,185000
+PCK-1593,1.55,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,1,213000
+PCK-1557,3.37,Sungai Pinang,Sungai Pinang,2,normal,standard,0,235000
+PCK-1606,2.78,Palaran,Palaran,0,normal,standard,0,175000
+PCK-1600,6.91,Samarinda Ulu,Samarinda Ilir,0,normal,standard,0,215000
+PCK-0414,2.1,Sambutan,Sambutan,0,normal,standard,0,175000
+PCK-0999,5.97,Samarinda Ulu,Samarinda Kota,0,normal,heavy,1,303000
+PCK-1136,9.68,Samarinda Seberang,Loa Janan Ilir,0,normal,standard,0,245000
+PCK-0598,2.93,Sungai Pinang,Sungai Pinang,0,urgent,standard,0,213000
+PCK-1710,9.68,Samarinda Seberang,Loa Janan Ilir,1,normal,standard,0,270000
+PCK-1533,2.14,Samarinda Utara,Samarinda Utara,1,urgent,standard,1,238000
+PCK-0665,5.89,Samarinda Ilir,Sungai Pinang,0,normal,standard,0,205000
+PCK-1316,3.4,Samarinda Utara,Sungai Pinang,0,normal,standard,0,185000
+PCK-1581,10.82,Sungai Kunjang,Loa Janan Ilir,0,normal,standard,0,255000
+PCK-1318,1.55,Palaran,Palaran,0,normal,heavy,1,273000
+PCK-0066,3.4,Samarinda Utara,Sungai Pinang,0,normal,standard,0,185000
+PCK-0067,0.94,Samarinda Kota,Samarinda Ilir,1,normal,standard,0,200000
+PCK-1813,10.67,Samarinda Seberang,Samarinda Ilir,0,normal,heavy,0,315000
+PCK-1849,0.94,Samarinda Kota,Samarinda Ilir,0,normal,standard,0,175000
+PCK-1877,1.44,Palaran,Palaran,0,normal,heavy,0,235000
+PCK-0642,11.28,Loa Janan Ilir,Sungai Kunjang,0,normal,standard,0,265000
+PCK-1404,11.28,Loa Janan Ilir,Sungai Kunjang,0,normal,standard,0,265000
+PCK-0932,9.34,Sambutan,Samarinda Ulu,1,normal,standard,0,270000
+PCK-1637,0.94,Samarinda Ilir,Samarinda Kota,0,normal,standard,0,175000
+PCK-1888,8.72,Sambutan,Sungai Pinang,0,normal,heavy,0,295000
+PCK-1147,3.4,Samarinda Utara,Sungai Pinang,2,normal,standard,0,235000
+PCK-0285,2.63,Sungai Pinang,Sungai Pinang,1,normal,standard,0,200000
+PCK-1384,3.97,Sungai Pinang,Sungai Pinang,0,normal,heavy,0,245000
+PCK-1113,2.95,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,175000
+PCK-0124,2.82,Palaran,Palaran,0,normal,heavy,0,235000
+PCK-1694,0.94,Samarinda Kota,Samarinda Ilir,0,normal,heavy,0,235000
+PCK-0572,2.45,Samarinda Kota,Sambutan,0,normal,standard,1,213000
+PCK-0943,3.54,Loa Janan Ilir,Loa Janan Ilir,0,urgent,heavy,0,283000
+PCK-0750,8.21,Samarinda Seberang,Sungai Kunjang,0,normal,standard,0,235000
+PCK-1154,2.42,Samarinda Seberang,Samarinda Seberang,1,normal,standard,0,200000
+PCK-0144,0.82,Samarinda Ilir,Samarinda Ilir,0,normal,standard,0,175000
+PCK-0403,9.51,Samarinda Kota,Samarinda Utara,0,normal,standard,0,245000
+PCK-0020,3.54,Sungai Pinang,Sungai Pinang,0,normal,standard,0,185000
+PCK-0904,1.05,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,175000
+PCK-1677,9.38,Samarinda Seberang,Sambutan,1,normal,heavy,0,330000
+PCK-0645,0.94,Samarinda Ilir,Samarinda Kota,3,normal,standard,0,250000
+PCK-1921,5.97,Samarinda Ulu,Samarinda Kota,2,normal,heavy,0,315000
+PCK-0152,3.41,Sungai Pinang,Samarinda Utara,0,urgent,standard,0,223000
+PCK-0965,8.21,Samarinda Seberang,Sungai Kunjang,0,urgent,standard,0,273000
+PCK-0934,3.79,Loa Janan Ilir,Loa Janan Ilir,0,normal,heavy,1,283000
+PCK-1655,3.61,Samarinda Utara,Samarinda Utara,1,normal,standard,0,210000
+PCK-1933,3.38,Samarinda Utara,Samarinda Utara,0,normal,heavy,0,245000
+PCK-1422,2.47,Palaran,Palaran,1,normal,standard,0,200000
+PCK-1072,8.73,Samarinda Utara,Samarinda Ilir,0,urgent,standard,0,273000
+PCK-1592,3.56,Palaran,Palaran,1,normal,standard,0,210000
+PCK-0997,12.56,Samarinda Utara,Samarinda Ulu,0,normal,standard,0,275000
+PCK-0881,13.72,Samarinda Ulu,Loa Janan Ilir,0,normal,heavy,1,383000
+PCK-0906,22.16,Palaran,Samarinda Kota,0,normal,standard,0,375000
+PCK-0845,9.25,Samarinda Seberang,Samarinda Ulu,0,normal,heavy,0,305000
+PCK-1648,0.94,Samarinda Kota,Samarinda Ilir,0,normal,standard,0,175000
+PCK-0228,3.42,Sungai Kunjang,Sungai Kunjang,0,urgent,standard,0,223000
+PCK-0983,8.23,Sungai Kunjang,Samarinda Ulu,0,normal,standard,0,235000
+PCK-1885,0.94,Samarinda Kota,Samarinda Ilir,1,normal,standard,0,200000
+PCK-1287,1.05,Palaran,Palaran,0,normal,standard,0,175000
+PCK-0994,6.06,Samarinda Ilir,Samarinda Ulu,0,normal,standard,0,215000
+PCK-1418,5.89,Samarinda Ilir,Sungai Pinang,0,normal,standard,0,205000
+PCK-0464,2.97,Samarinda Ilir,Sambutan,0,normal,standard,0,175000
+PCK-0689,6.06,Samarinda Ilir,Samarinda Ulu,0,normal,standard,0,215000
+PCK-0274,5.97,Samarinda Ulu,Samarinda Kota,0,normal,standard,0,205000
+PCK-0928,8.73,Samarinda Utara,Samarinda Ilir,2,normal,standard,0,285000
+PCK-0563,3.96,Samarinda Ilir,Samarinda Ilir,0,normal,heavy,0,245000
+PCK-0878,2.13,Samarinda Ilir,Samarinda Ilir,1,normal,standard,0,200000
+PCK-0732,1.61,Palaran,Palaran,0,normal,standard,0,175000
+PCK-1315,1.76,Sungai Pinang,Sungai Pinang,0,normal,standard,0,175000
+PCK-0561,13.72,Samarinda Ulu,Loa Janan Ilir,2,normal,standard,0,335000
+PCK-1033,2.22,Palaran,Palaran,0,normal,standard,0,175000
+PCK-0655,1.18,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,175000
+PCK-0349,6.06,Samarinda Ilir,Samarinda Ulu,0,normal,standard,0,215000
+PCK-1389,2.58,Palaran,Palaran,0,normal,standard,0,175000
+PCK-0182,3.64,Samarinda Seberang,Samarinda Seberang,0,normal,heavy,0,245000
+PCK-0567,8.73,Samarinda Utara,Samarinda Ilir,0,normal,standard,1,273000
+PCK-1980,5.39,Sungai Pinang,Samarinda Ilir,0,normal,standard,0,205000
+PCK-1773,3.09,Sambutan,Sambutan,0,normal,standard,0,185000
+PCK-0277,1.15,Palaran,Palaran,0,normal,standard,1,213000
+PCK-0914,8.23,Sungai Kunjang,Samarinda Ulu,1,normal,standard,0,260000
+PCK-1311,6.65,Samarinda Kota,Sungai Pinang,0,normal,standard,0,215000
+PCK-1735,2.16,Samarinda Ulu,Samarinda Ulu,0,urgent,standard,0,213000
+PCK-1460,3.88,Sambutan,Samarinda Ilir,0,normal,standard,1,223000
+PCK-0543,9.22,Sungai Pinang,Samarinda Ulu,0,normal,standard,1,283000
+PCK-0302,10.23,Loa Janan Ilir,Samarinda Seberang,0,normal,standard,0,255000
+PCK-1107,2.01,Palaran,Palaran,0,normal,heavy,0,235000
+PCK-1101,5.97,Samarinda Ulu,Samarinda Kota,0,urgent,standard,0,243000
+PCK-1719,10.82,Sungai Kunjang,Loa Janan Ilir,0,normal,heavy,0,315000
+PCK-1676,2.45,Samarinda Kota,Sambutan,0,normal,standard,1,213000
+PCK-0558,15.64,Sungai Pinang,Sungai Kunjang,0,normal,standard,0,305000
+PCK-0865,3.47,Sungai Kunjang,Sungai Kunjang,0,normal,heavy,0,245000
+PCK-0227,3.6,Sambutan,Samarinda Kota,1,normal,standard,0,210000
+PCK-0723,10.82,Sungai Kunjang,Loa Janan Ilir,0,normal,standard,0,255000
+PCK-0495,3.68,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,185000
+PCK-1819,2.33,Samarinda Ilir,Samarinda Ilir,0,normal,heavy,0,235000
+PCK-0839,10.29,Samarinda Ulu,Sungai Pinang,0,normal,standard,0,255000
+PCK-1066,0.82,Samarinda Ilir,Samarinda Ilir,1,normal,heavy,0,260000
+PCK-1771,3.41,Sungai Pinang,Samarinda Utara,0,normal,standard,0,185000
+PCK-1167,10.82,Sungai Kunjang,Loa Janan Ilir,0,normal,standard,0,255000
+PCK-1042,3.6,Sambutan,Samarinda Kota,0,normal,standard,0,185000
+PCK-0820,10.44,Samarinda Kota,Samarinda Seberang,0,normal,standard,0,255000
+PCK-0470,1.06,Sungai Pinang,Sungai Pinang,0,normal,standard,0,175000
+PCK-0945,8.23,Sungai Kunjang,Samarinda Ulu,3,normal,heavy,0,370000
+PCK-1212,3.4,Samarinda Utara,Sungai Pinang,0,urgent,standard,0,223000
+PCK-1789,3.4,Samarinda Utara,Sungai Pinang,0,normal,heavy,0,245000
+PCK-0869,1.65,Palaran,Palaran,0,normal,standard,0,175000
+PCK-0348,6.44,Samarinda Ulu,Sungai Kunjang,0,normal,standard,0,215000
+PCK-0056,3.73,Samarinda Ilir,Samarinda Ilir,0,normal,standard,1,223000
+PCK-0743,2.18,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,175000
+PCK-1622,3.41,Sungai Pinang,Samarinda Utara,0,normal,standard,0,185000
+PCK-1319,2.37,Sungai Pinang,Sungai Pinang,0,normal,standard,0,175000
+PCK-1588,3.39,Samarinda Ulu,Samarinda Ulu,0,normal,standard,0,185000
+PCK-0548,3.39,Sungai Pinang,Sungai Pinang,0,urgent,standard,0,223000
+PCK-1312,3.81,Samarinda Ulu,Samarinda Ulu,0,normal,standard,0,185000
+PCK-1762,2.75,Samarinda Kota,Samarinda Kota,2,normal,standard,0,225000
+PCK-1408,3.88,Sambutan,Samarinda Ilir,0,normal,standard,0,185000
+PCK-1146,2.14,Palaran,Palaran,2,normal,standard,0,225000
+PCK-0729,2.16,Samarinda Ulu,Samarinda Ulu,0,normal,standard,0,175000
+PCK-0265,3.88,Sambutan,Samarinda Ilir,0,urgent,standard,0,223000
+PCK-0667,6.44,Samarinda Ulu,Sungai Kunjang,0,normal,standard,0,215000
+PCK-0941,3.23,Sambutan,Sambutan,1,normal,standard,0,210000
+PCK-0957,2.65,Sungai Pinang,Sungai Pinang,0,urgent,standard,0,213000
+PCK-1353,17.47,Sungai Pinang,Samarinda Seberang,1,normal,standard,0,350000
+PCK-0631,11.41,Sungai Kunjang,Sambutan,1,normal,heavy,0,350000
+PCK-0488,6.91,Samarinda Ulu,Samarinda Ilir,0,urgent,standard,0,253000
+PCK-1165,8.73,Samarinda Utara,Samarinda Ilir,1,normal,standard,0,260000
+PCK-0501,10.44,Samarinda Kota,Samarinda Seberang,0,normal,standard,0,255000
+PCK-0700,3.88,Sambutan,Samarinda Ilir,1,normal,heavy,0,270000
+PCK-1957,3.12,Samarinda Utara,Samarinda Utara,0,urgent,standard,0,223000
+PCK-1580,1.31,Sungai Kunjang,Sungai Kunjang,0,urgent,standard,0,213000
+PCK-0654,0.94,Samarinda Kota,Samarinda Ilir,0,normal,standard,0,175000
+PCK-1516,6.06,Samarinda Ilir,Samarinda Ulu,0,urgent,standard,0,253000
+PCK-1632,3.66,Samarinda Seberang,Samarinda Seberang,2,normal,standard,0,235000
+PCK-0738,1.92,Samarinda Ilir,Samarinda Ilir,0,normal,standard,1,213000
+PCK-1368,0.94,Samarinda Ilir,Samarinda Kota,0,urgent,standard,0,213000
+PCK-0604,2.14,Samarinda Ulu,Samarinda Ulu,0,normal,standard,0,175000
+PCK-0083,3.4,Samarinda Utara,Sungai Pinang,3,normal,standard,0,260000
+PCK-0239,1.71,Sungai Kunjang,Sungai Kunjang,1,normal,standard,0,200000
+PCK-1349,3.6,Sambutan,Samarinda Kota,0,normal,standard,0,185000
+PCK-0911,3.82,Samarinda Kota,Samarinda Kota,0,normal,standard,0,185000
+PCK-1910,0.94,Samarinda Ilir,Samarinda Kota,0,urgent,heavy,0,273000
+PCK-1635,6.06,Samarinda Ilir,Samarinda Ulu,1,normal,heavy,0,300000
+PCK-0883,3.39,Palaran,Palaran,0,normal,standard,0,185000
+PCK-0494,3.38,Samarinda Utara,Samarinda Utara,0,urgent,standard,0,223000
+PCK-1224,3.4,Samarinda Utara,Sungai Pinang,0,normal,standard,0,185000
+PCK-1369,2.96,Palaran,Palaran,0,normal,heavy,0,235000
+PCK-1361,3.4,Samarinda Utara,Sungai Pinang,3,normal,standard,0,260000
+PCK-1668,3.42,Palaran,Palaran,0,normal,standard,0,185000
+PCK-1512,3.4,Samarinda Utara,Sungai Pinang,0,normal,heavy,0,245000
+PCK-0502,11.43,Samarinda Ilir,Sungai Kunjang,1,normal,standard,1,328000
+PCK-1887,30.7,Samarinda Utara,Palaran,0,normal,standard,0,455000
+PCK-0582,10.94,Sungai Kunjang,Samarinda Ilir,0,normal,standard,0,255000
+PCK-1652,1.15,Sungai Kunjang,Sungai Kunjang,3,normal,standard,1,288000
+PCK-0762,3.4,Samarinda Utara,Sungai Pinang,0,normal,standard,0,185000
+PCK-1563,1.15,Sungai Kunjang,Sungai Kunjang,0,urgent,heavy,0,273000
+PCK-1658,1.12,Palaran,Palaran,2,normal,standard,0,225000
+PCK-0468,8.75,Samarinda Ilir,Samarinda Utara,0,normal,heavy,0,295000
+PCK-0496,2.16,Sungai Kunjang,Sungai Kunjang,0,normal,standard,1,213000
+PCK-0273,9.25,Samarinda Seberang,Samarinda Ulu,0,normal,standard,0,245000
+PCK-1620,5.89,Samarinda Ilir,Sungai Pinang,0,normal,heavy,1,303000
+PCK-0476,3.41,Sungai Pinang,Samarinda Utara,0,urgent,heavy,0,283000
+PCK-0608,9.34,Sambutan,Samarinda Ulu,0,normal,standard,0,245000
+PCK-0872,5.89,Samarinda Ilir,Sungai Pinang,1,normal,standard,0,230000
+PCK-1421,7.7,Samarinda Kota,Samarinda Ulu,0,normal,standard,0,225000
+PCK-0693,3.88,Sambutan,Samarinda Ilir,3,normal,standard,0,260000
+PCK-0742,5.39,Sungai Pinang,Samarinda Ilir,0,normal,standard,0,205000
+PCK-0311,3.72,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,185000
+PCK-0821,3.84,Palaran,Palaran,0,normal,standard,0,185000
+PCK-0507,5.89,Samarinda Ilir,Sungai Pinang,0,normal,standard,0,205000
+PCK-0886,5.89,Samarinda Ilir,Sungai Pinang,2,normal,standard,0,255000
+PCK-0206,1.61,Samarinda Utara,Samarinda Utara,2,urgent,heavy,0,323000
+PCK-0162,2.3,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,175000
+PCK-0622,3.88,Sambutan,Samarinda Ilir,0,urgent,standard,0,223000
+PCK-1367,2.93,Samarinda Utara,Samarinda Utara,0,normal,standard,0,175000
+PCK-0591,3.6,Sambutan,Samarinda Kota,0,normal,standard,0,185000
+PCK-1969,6.44,Samarinda Ulu,Sungai Kunjang,0,normal,standard,0,215000
+PCK-1521,19.58,Palaran,Sambutan,0,normal,standard,0,345000
+PCK-0433,2.27,Sambutan,Sambutan,0,normal,standard,0,175000
+PCK-1963,3.96,Sambutan,Sambutan,0,normal,standard,0,185000
+PCK-1596,9.49,Samarinda Utara,Samarinda Kota,0,normal,standard,0,245000
+PCK-0123,8.72,Sambutan,Sungai Pinang,0,normal,standard,0,235000
+PCK-0135,5.97,Samarinda Ulu,Samarinda Kota,0,normal,heavy,0,265000
+PCK-0207,12.0,Samarinda Ilir,Samarinda Seberang,0,normal,standard,0,265000
+PCK-1643,3.98,Palaran,Palaran,0,normal,standard,0,185000
+PCK-0226,9.34,Sambutan,Samarinda Ulu,0,normal,standard,0,245000
+PCK-1976,13.72,Samarinda Ulu,Loa Janan Ilir,1,urgent,standard,0,348000
+PCK-1732,1.55,Sungai Pinang,Sungai Pinang,0,normal,standard,0,175000
+PCK-0610,3.82,Sambutan,Sambutan,0,normal,standard,0,185000
+PCK-0530,9.34,Sambutan,Samarinda Ulu,0,normal,heavy,0,305000
+PCK-1691,2.93,Samarinda Ulu,Samarinda Ulu,1,normal,standard,0,200000
+PCK-0053,3.37,Samarinda Utara,Samarinda Utara,0,normal,standard,0,185000
+PCK-0237,2.68,Samarinda Seberang,Samarinda Seberang,0,normal,heavy,0,235000
+PCK-0640,17.71,Loa Janan Ilir,Sambutan,0,normal,standard,0,325000
+PCK-0167,0.94,Samarinda Ilir,Samarinda Kota,1,normal,standard,0,200000
+PCK-0027,2.27,Samarinda Ulu,Samarinda Ulu,0,normal,standard,0,175000
+PCK-1748,5.39,Sungai Pinang,Samarinda Ilir,0,normal,standard,0,205000
+PCK-0907,3.56,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,185000
+PCK-0139,3.63,Loa Janan Ilir,Loa Janan Ilir,1,normal,standard,0,210000
+PCK-1268,1.53,Samarinda Kota,Samarinda Kota,0,normal,standard,0,175000
+PCK-1681,11.28,Loa Janan Ilir,Sungai Kunjang,2,normal,standard,0,315000
+PCK-0001,0.94,Samarinda Ilir,Samarinda Kota,2,normal,standard,0,225000
+PCK-1663,1.62,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,175000
+PCK-1341,8.27,Samarinda Ulu,Samarinda Seberang,0,normal,standard,1,273000
+PCK-1673,3.41,Sungai Pinang,Samarinda Utara,0,normal,standard,0,185000
+PCK-1159,6.16,Sungai Pinang,Samarinda Kota,0,normal,standard,0,215000
+PCK-1377,3.81,Sungai Pinang,Sungai Pinang,0,normal,standard,1,223000
+PCK-0846,0.92,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,175000
+PCK-1799,2.77,Loa Janan Ilir,Loa Janan Ilir,0,urgent,heavy,0,273000
+PCK-1295,8.27,Samarinda Ulu,Samarinda Seberang,0,urgent,standard,0,273000
+PCK-1242,2.93,Palaran,Palaran,0,normal,standard,0,175000
+PCK-0577,0.94,Samarinda Ilir,Samarinda Kota,0,normal,heavy,0,235000
+PCK-1787,2.77,Samarinda Kota,Samarinda Kota,1,urgent,standard,0,238000
+PCK-0469,6.91,Samarinda Ulu,Samarinda Ilir,1,normal,standard,0,240000
+PCK-1661,9.38,Samarinda Seberang,Sambutan,0,normal,standard,0,245000
+PCK-0111,2.45,Samarinda Kota,Sambutan,0,normal,standard,0,175000
+PCK-0191,3.48,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,185000
+PCK-0170,3.41,Sungai Pinang,Samarinda Utara,0,normal,standard,0,185000
+PCK-0176,3.86,Samarinda Ulu,Samarinda Ulu,0,normal,standard,0,185000
+PCK-0763,3.81,Samarinda Utara,Samarinda Utara,0,normal,standard,0,185000
+PCK-1076,8.73,Samarinda Utara,Samarinda Ilir,0,normal,heavy,0,295000
+PCK-0312,3.4,Samarinda Utara,Sungai Pinang,0,normal,heavy,0,245000
+PCK-1108,10.29,Samarinda Ulu,Sungai Pinang,0,normal,heavy,0,315000
+PCK-0486,6.16,Sungai Pinang,Samarinda Kota,0,normal,standard,0,215000
+PCK-1274,3.12,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,185000
+PCK-0933,3.41,Sungai Pinang,Samarinda Utara,0,normal,standard,0,185000
+PCK-0661,3.31,Samarinda Utara,Samarinda Utara,0,normal,standard,0,185000
+PCK-0704,1.63,Palaran,Palaran,0,normal,standard,0,175000
+PCK-1548,3.84,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,185000
+PCK-0915,6.44,Samarinda Ulu,Sungai Kunjang,0,urgent,standard,0,253000
+PCK-0240,9.87,Samarinda Kota,Sungai Kunjang,0,normal,standard,0,245000
+PCK-1944,11.6,Sambutan,Samarinda Utara,0,normal,standard,0,265000
+PCK-0103,5.39,Sungai Pinang,Samarinda Ilir,0,normal,standard,0,205000
+PCK-0354,5.97,Samarinda Ulu,Samarinda Kota,0,normal,heavy,0,265000
+PCK-1821,3.88,Sambutan,Samarinda Ilir,0,normal,standard,1,223000
+PCK-1491,2.97,Samarinda Ilir,Sambutan,1,normal,standard,0,200000
+PCK-0305,3.82,Sambutan,Sambutan,0,normal,standard,0,185000
+PCK-1560,3.82,Palaran,Palaran,0,urgent,heavy,0,283000
+PCK-0702,9.22,Sungai Pinang,Samarinda Ulu,0,normal,standard,0,245000
+PCK-0825,2.26,Samarinda Ilir,Samarinda Ilir,0,normal,standard,0,175000
+PCK-0834,2.91,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,175000
+PCK-1129,3.62,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,185000
+PCK-1922,0.94,Samarinda Kota,Samarinda Ilir,1,urgent,standard,0,238000
+PCK-0059,5.97,Samarinda Ulu,Samarinda Kota,0,normal,standard,0,205000
+PCK-1094,9.73,Samarinda Seberang,Samarinda Kota,2,normal,standard,0,295000
+PCK-0140,7.38,Samarinda Ulu,Sambutan,0,normal,heavy,0,285000
+PCK-0149,9.87,Samarinda Kota,Sungai Kunjang,0,normal,standard,0,245000
+PCK-0873,5.39,Sungai Pinang,Samarinda Ilir,0,normal,heavy,0,265000
+PCK-1423,10.23,Loa Janan Ilir,Samarinda Seberang,0,normal,standard,0,255000
+PCK-1995,3.04,Samarinda Utara,Samarinda Utara,0,normal,standard,1,223000
+PCK-1615,3.56,Sungai Pinang,Sungai Pinang,0,urgent,standard,0,223000
+PCK-0803,3.77,Samarinda Ulu,Samarinda Ulu,3,normal,standard,0,260000
+PCK-0353,2.97,Samarinda Ulu,Samarinda Ulu,0,normal,standard,0,175000
+PCK-1387,3.33,Sungai Pinang,Sungai Pinang,0,normal,standard,0,185000
+PCK-1918,6.16,Sungai Pinang,Samarinda Kota,0,normal,standard,0,215000
+PCK-0917,3.15,Palaran,Palaran,0,normal,standard,0,185000
+PCK-0428,6.91,Samarinda Ulu,Samarinda Ilir,0,normal,standard,0,215000
+PCK-0357,3.31,Samarinda Utara,Samarinda Utara,0,normal,standard,0,185000
+PCK-1304,3.73,Sungai Kunjang,Sungai Kunjang,0,urgent,standard,0,223000
+PCK-1320,8.27,Samarinda Ulu,Samarinda Seberang,1,normal,standard,0,260000
+PCK-0366,5.97,Samarinda Ulu,Samarinda Kota,0,normal,heavy,0,265000
+PCK-0327,17.47,Sungai Pinang,Samarinda Seberang,1,normal,heavy,0,410000
+PCK-1541,1.98,Palaran,Palaran,0,normal,standard,0,175000
+PCK-1211,11.41,Sungai Kunjang,Sambutan,0,normal,standard,0,265000
+PCK-0113,8.23,Sungai Kunjang,Samarinda Ulu,0,normal,standard,0,235000
+PCK-0331,2.78,Samarinda Kota,Samarinda Kota,0,normal,standard,0,175000
+PCK-1682,8.23,Sungai Kunjang,Samarinda Ulu,0,urgent,heavy,0,333000
+PCK-1649,0.94,Samarinda Kota,Samarinda Ilir,0,normal,standard,0,175000
+PCK-1463,3.4,Sambutan,Sambutan,0,normal,standard,0,185000
+PCK-0022,1.47,Sungai Pinang,Sungai Pinang,0,normal,heavy,0,235000
+PCK-1013,3.41,Sungai Pinang,Samarinda Utara,0,normal,standard,0,185000
+PCK-0952,9.44,Sungai Kunjang,Samarinda Seberang,0,normal,heavy,0,305000
+PCK-1444,17.23,Loa Janan Ilir,Samarinda Ilir,0,normal,standard,0,325000
+PCK-0220,3.09,Sambutan,Sambutan,0,normal,standard,0,185000
+PCK-0515,19.99,Samarinda Seberang,Samarinda Utara,2,normal,heavy,0,455000
+PCK-1527,3.77,Palaran,Palaran,0,normal,standard,1,223000
+PCK-0221,9.68,Samarinda Seberang,Loa Janan Ilir,1,normal,heavy,0,330000
+PCK-1801,3.5,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,185000
+PCK-0114,2.46,Samarinda Ilir,Samarinda Ilir,0,normal,heavy,0,235000
+PCK-1330,3.99,Sungai Kunjang,Sungai Kunjang,1,urgent,heavy,0,308000
+PCK-1876,2.82,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,175000
+PCK-1396,12.14,Samarinda Utara,Sambutan,0,normal,standard,0,275000
+PCK-1356,3.61,Sungai Pinang,Sungai Pinang,0,normal,standard,0,185000
+PCK-1048,3.47,Palaran,Palaran,0,normal,standard,0,185000
+PCK-0330,7.38,Samarinda Ulu,Sambutan,0,normal,standard,0,225000
+PCK-0309,2.23,Samarinda Utara,Samarinda Utara,1,urgent,standard,0,238000
+PCK-0310,7.38,Samarinda Ulu,Sambutan,0,normal,standard,0,225000
+PCK-1026,3.72,Sambutan,Sambutan,0,normal,standard,0,185000
+PCK-0995,13.15,Samarinda Ulu,Samarinda Utara,0,normal,standard,0,285000
+PCK-1672,3.6,Sambutan,Samarinda Kota,0,normal,standard,0,185000
+PCK-0163,17.71,Loa Janan Ilir,Sambutan,0,normal,heavy,1,423000
+PCK-0153,2.78,Sungai Pinang,Sungai Pinang,0,normal,standard,0,175000
+PCK-1838,2.43,Sungai Pinang,Sungai Pinang,0,normal,standard,0,175000
+PCK-1461,10.44,Samarinda Kota,Samarinda Seberang,0,normal,standard,0,255000
+PCK-1751,3.24,Palaran,Palaran,0,normal,standard,0,185000
+PCK-0730,3.16,Samarinda Utara,Samarinda Utara,0,normal,standard,0,185000
+PCK-1805,12.14,Samarinda Utara,Sambutan,0,urgent,standard,0,313000
+PCK-0921,1.94,Sungai Kunjang,Sungai Kunjang,0,urgent,standard,1,213000
+PCK-1090,1.61,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,175000
+PCK-0337,2.45,Samarinda Kota,Sambutan,1,normal,standard,0,200000
+PCK-1695,3.88,Sambutan,Samarinda Ilir,1,normal,standard,0,210000
+PCK-1744,2.82,Samarinda Ilir,Samarinda Ilir,0,normal,standard,0,175000
+PCK-1196,10.82,Sungai Kunjang,Loa Janan Ilir,0,normal,heavy,0,315000
+PCK-1850,2.37,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,175000
+PCK-0588,1.12,Palaran,Palaran,0,normal,standard,0,175000
+PCK-0073,2.98,Palaran,Palaran,0,urgent,heavy,0,273000
+PCK-1438,1.71,Samarinda Ilir,Samarinda Ilir,0,normal,standard,0,175000
+PCK-0939,3.4,Samarinda Utara,Sungai Pinang,0,normal,standard,0,185000
+PCK-1226,10.82,Sungai Kunjang,Loa Janan Ilir,0,normal,standard,0,255000
+PCK-0609,18.98,Samarinda Utara,Sungai Kunjang,0,normal,standard,0,335000
+PCK-0805,2.83,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,175000
+PCK-1647,1.77,Samarinda Kota,Samarinda Kota,1,normal,heavy,0,260000
+PCK-0069,9.49,Samarinda Utara,Samarinda Kota,0,normal,standard,0,245000
+PCK-0785,2.48,Samarinda Ulu,Samarinda Ulu,0,normal,heavy,0,235000
+PCK-1999,3.28,Samarinda Ilir,Samarinda Ilir,2,urgent,standard,0,273000
+PCK-0195,2.3,Palaran,Palaran,1,urgent,standard,0,238000
+PCK-1528,3.0,Palaran,Palaran,0,normal,standard,0,175000
+PCK-1940,19.58,Palaran,Sambutan,0,normal,standard,0,345000
+PCK-1814,6.44,Samarinda Ulu,Sungai Kunjang,0,normal,standard,0,215000
+PCK-0513,16.29,Loa Janan Ilir,Samarinda Kota,0,urgent,heavy,0,413000
+PCK-1097,1.74,Sungai Kunjang,Sungai Kunjang,2,urgent,standard,0,263000
+PCK-1779,1.64,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,1,213000
+PCK-1936,12.56,Samarinda Utara,Samarinda Ulu,0,urgent,standard,0,313000
+PCK-1803,2.13,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,175000
+PCK-0967,6.91,Samarinda Ulu,Samarinda Ilir,0,normal,standard,0,215000
+PCK-1818,2.48,Samarinda Ulu,Samarinda Ulu,0,normal,standard,0,175000
+PCK-0535,10.23,Loa Janan Ilir,Samarinda Seberang,3,normal,standard,0,330000
+PCK-1170,9.73,Samarinda Seberang,Samarinda Kota,0,normal,heavy,0,305000
+PCK-0864,2.73,Samarinda Ulu,Samarinda Ulu,0,normal,heavy,0,235000
+PCK-1144,8.23,Sungai Kunjang,Samarinda Ulu,0,normal,standard,0,235000
+PCK-1237,9.73,Samarinda Seberang,Samarinda Kota,0,normal,heavy,1,343000
+PCK-0966,9.87,Samarinda Kota,Sungai Kunjang,0,normal,heavy,0,305000
+PCK-0503,3.31,Samarinda Ulu,Samarinda Ulu,0,normal,standard,0,185000
+PCK-1166,8.75,Samarinda Ilir,Samarinda Utara,0,normal,standard,1,273000
+PCK-0395,3.79,Samarinda Seberang,Samarinda Seberang,1,urgent,standard,0,248000
+PCK-0870,8.21,Samarinda Seberang,Sungai Kunjang,0,normal,standard,1,273000
+PCK-1764,2.27,Sungai Pinang,Sungai Pinang,0,normal,standard,0,175000
+PCK-0876,3.23,Samarinda Ulu,Samarinda Ulu,1,normal,standard,0,210000
+PCK-1313,2.17,Palaran,Palaran,1,urgent,standard,0,238000
+PCK-1245,3.4,Samarinda Utara,Sungai Pinang,0,normal,standard,0,185000
+PCK-0038,9.56,Sambutan,Samarinda Seberang,2,urgent,standard,0,333000
+PCK-0369,3.4,Samarinda Utara,Sungai Pinang,0,normal,standard,0,185000
+PCK-1427,1.03,Sambutan,Sambutan,1,urgent,standard,0,238000
+PCK-0923,2.78,Sambutan,Sambutan,0,normal,standard,0,175000
+PCK-1253,3.82,Palaran,Palaran,0,normal,standard,0,185000
+PCK-0120,3.49,Palaran,Palaran,0,normal,standard,0,185000
+PCK-0550,5.39,Sungai Pinang,Samarinda Ilir,0,normal,standard,0,205000
+PCK-1724,16.29,Loa Janan Ilir,Samarinda Kota,0,normal,standard,0,315000
+PCK-1500,8.72,Sambutan,Sungai Pinang,0,urgent,heavy,0,333000
+PCK-1043,10.44,Samarinda Kota,Samarinda Seberang,0,normal,standard,1,293000
+PCK-1509,15.64,Sungai Pinang,Sungai Kunjang,0,normal,heavy,0,365000
+PCK-1135,8.73,Samarinda Utara,Samarinda Ilir,2,normal,standard,0,285000
+PCK-1547,10.82,Sungai Kunjang,Loa Janan Ilir,0,urgent,standard,0,293000
+PCK-0980,5.39,Sungai Pinang,Samarinda Ilir,0,normal,standard,0,205000
+PCK-0307,1.15,Palaran,Palaran,1,normal,standard,0,200000
+PCK-1763,12.0,Samarinda Ilir,Samarinda Seberang,0,normal,standard,0,265000
+PCK-1912,10.44,Samarinda Kota,Samarinda Seberang,1,normal,standard,0,280000
+PCK-1121,3.25,Palaran,Palaran,0,normal,standard,0,185000
+PCK-0937,3.87,Samarinda Utara,Samarinda Utara,0,normal,standard,0,185000
+PCK-0105,3.61,Palaran,Palaran,0,normal,standard,1,223000
+PCK-0385,3.24,Sungai Pinang,Sungai Pinang,0,normal,standard,0,185000
+PCK-1873,12.56,Samarinda Utara,Samarinda Ulu,0,normal,standard,0,275000
+PCK-0594,3.4,Samarinda Utara,Sungai Pinang,0,normal,standard,0,185000
+PCK-0489,10.29,Samarinda Ulu,Sungai Pinang,0,normal,standard,0,255000
+PCK-1279,3.88,Sambutan,Samarinda Ilir,0,normal,standard,0,185000
+PCK-1928,9.25,Samarinda Seberang,Samarinda Ulu,0,normal,standard,0,245000
+PCK-0741,11.41,Sungai Kunjang,Sambutan,0,normal,standard,0,265000
+PCK-0130,0.94,Samarinda Ilir,Samarinda Kota,0,normal,standard,0,175000
+PCK-1261,2.45,Samarinda Kota,Sambutan,0,normal,standard,0,175000
+PCK-0154,3.09,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,185000
+PCK-1271,9.25,Samarinda Seberang,Samarinda Ulu,2,normal,standard,1,333000
+PCK-1962,1.77,Samarinda Kota,Samarinda Kota,0,normal,standard,0,175000
+PCK-1970,9.51,Samarinda Kota,Samarinda Utara,0,normal,standard,0,245000
+PCK-1920,2.12,Samarinda Ulu,Samarinda Ulu,0,normal,standard,0,175000
+PCK-0055,3.77,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,223000
+PCK-1207,9.25,Samarinda Seberang,Samarinda Ulu,1,normal,standard,1,308000
+PCK-1243,19.64,Loa Janan Ilir,Palaran,0,normal,standard,0,345000
+PCK-1784,0.94,Samarinda Ilir,Samarinda Kota,0,urgent,standard,0,213000
+PCK-0748,2.97,Samarinda Ilir,Sambutan,0,normal,standard,0,175000
+PCK-1978,1.42,Samarinda Ulu,Samarinda Ulu,0,normal,standard,0,175000
+PCK-1953,3.58,Samarinda Ilir,Samarinda Ilir,0,normal,standard,0,185000
+PCK-0707,3.51,Sungai Kunjang,Sungai Kunjang,1,urgent,standard,0,248000
+PCK-0545,3.4,Samarinda Utara,Sungai Pinang,0,normal,standard,0,185000
+PCK-0440,3.68,Palaran,Palaran,1,normal,standard,0,210000
+PCK-1582,6.16,Sungai Pinang,Samarinda Kota,0,normal,heavy,0,275000
+PCK-1119,2.24,Palaran,Palaran,3,normal,standard,0,250000
+PCK-1332,11.6,Sambutan,Samarinda Utara,0,normal,standard,0,265000
+PCK-1674,2.42,Sungai Pinang,Sungai Pinang,0,normal,standard,0,175000
+PCK-1187,3.82,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,185000
+PCK-0925,1.03,Samarinda Utara,Samarinda Utara,0,urgent,heavy,0,273000
+PCK-1432,8.27,Samarinda Ulu,Samarinda Seberang,0,normal,standard,0,235000
+PCK-1692,10.0,Sungai Kunjang,Samarinda Kota,0,normal,standard,0,245000
+PCK-0492,1.17,Palaran,Palaran,0,normal,standard,0,175000
+PCK-1766,0.94,Samarinda Ilir,Samarinda Kota,0,normal,standard,0,175000
+PCK-0935,1.77,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,175000
+PCK-1297,2.83,Loa Janan Ilir,Loa Janan Ilir,0,urgent,heavy,0,273000
+PCK-0826,3.32,Sungai Pinang,Sungai Pinang,0,urgent,standard,0,223000
+PCK-1103,2.45,Samarinda Kota,Sambutan,0,normal,standard,0,175000
+PCK-0193,3.4,Samarinda Utara,Sungai Pinang,0,urgent,standard,1,223000
+PCK-1373,3.31,Sungai Kunjang,Sungai Kunjang,1,normal,standard,0,210000
+PCK-0777,8.23,Sungai Kunjang,Samarinda Ulu,0,normal,standard,0,235000
+PCK-1259,2.87,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,175000
+PCK-0955,9.73,Samarinda Seberang,Samarinda Kota,0,normal,standard,0,245000
+PCK-0514,15.81,Loa Janan Ilir,Samarinda Ulu,0,normal,standard,0,305000
+PCK-1219,2.18,Sungai Kunjang,Sungai Kunjang,0,normal,heavy,0,235000
+PCK-1228,3.6,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,185000
+PCK-0217,11.41,Sungai Kunjang,Sambutan,1,normal,standard,0,290000
+PCK-0975,9.44,Sungai Kunjang,Samarinda Seberang,0,normal,standard,1,283000
+PCK-1176,10.23,Loa Janan Ilir,Samarinda Seberang,0,normal,standard,0,255000
+PCK-0151,3.79,Samarinda Kota,Samarinda Kota,0,normal,standard,0,185000
+PCK-1575,3.82,Samarinda Ilir,Samarinda Ilir,0,normal,heavy,0,245000
+PCK-0810,3.57,Samarinda Ulu,Samarinda Ulu,0,normal,standard,0,185000
+PCK-0174,2.87,Sungai Pinang,Sungai Pinang,0,urgent,heavy,0,273000
+PCK-1314,2.88,Palaran,Palaran,0,normal,heavy,0,235000
+PCK-1138,1.9,Palaran,Palaran,0,normal,standard,0,175000
+PCK-1848,1.06,Sambutan,Sambutan,1,normal,standard,0,200000
+PCK-0150,3.4,Samarinda Utara,Sungai Pinang,0,normal,standard,0,185000
+PCK-0253,8.75,Samarinda Ilir,Samarinda Utara,0,normal,standard,0,235000
+PCK-1380,3.54,Samarinda Ulu,Samarinda Ulu,1,normal,heavy,0,270000
+PCK-1517,7.7,Samarinda Kota,Samarinda Ulu,3,normal,heavy,1,398000
+PCK-1556,2.94,Palaran,Palaran,0,normal,standard,0,175000
+PCK-0540,0.94,Samarinda Kota,Samarinda Ilir,0,urgent,standard,0,213000
+PCK-1966,17.45,Samarinda Ilir,Loa Janan Ilir,1,normal,standard,0,350000
+PCK-0842,15.81,Loa Janan Ilir,Samarinda Ulu,0,urgent,standard,0,343000
+PCK-0002,3.28,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,185000
+PCK-1553,17.45,Samarinda Ilir,Loa Janan Ilir,0,urgent,standard,0,363000
+PCK-0399,3.88,Sambutan,Samarinda Ilir,0,urgent,standard,0,223000
+PCK-0334,3.97,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,185000
+PCK-0319,3.4,Samarinda Utara,Sungai Pinang,0,normal,standard,0,185000
+PCK-1939,0.94,Samarinda Kota,Samarinda Ilir,1,urgent,standard,0,238000
+PCK-0744,2.75,Sungai Kunjang,Sungai Kunjang,0,normal,heavy,0,235000
+PCK-1544,3.86,Sungai Pinang,Sungai Pinang,1,normal,standard,0,210000
+PCK-0587,2.15,Sambutan,Sambutan,0,normal,standard,0,175000
+PCK-0232,1.18,Sambutan,Sambutan,0,normal,standard,0,175000
+PCK-1982,7.7,Samarinda Kota,Samarinda Ulu,2,normal,standard,0,275000
+PCK-0676,8.75,Samarinda Ilir,Samarinda Utara,1,normal,standard,0,260000
+PCK-1449,3.0,Loa Janan Ilir,Loa Janan Ilir,0,normal,heavy,1,273000
+PCK-0479,3.12,Sambutan,Sambutan,1,normal,standard,0,210000
+PCK-1728,9.68,Samarinda Seberang,Loa Janan Ilir,0,normal,heavy,1,343000
+PCK-1852,2.93,Sungai Kunjang,Sungai Kunjang,1,normal,heavy,0,260000
+PCK-0793,10.29,Samarinda Ulu,Sungai Pinang,0,urgent,standard,0,293000
+PCK-1504,2.24,Samarinda Utara,Samarinda Utara,0,normal,standard,0,175000
+PCK-1767,5.39,Sungai Pinang,Samarinda Ilir,1,normal,heavy,0,290000
+PCK-1123,1.84,Samarinda Ulu,Samarinda Ulu,3,normal,standard,0,250000
+PCK-0347,2.45,Samarinda Kota,Sambutan,0,urgent,standard,0,213000
+PCK-0208,1.32,Sungai Pinang,Sungai Pinang,2,normal,heavy,1,323000
+PCK-1609,7.38,Samarinda Ulu,Sambutan,0,normal,standard,0,225000
+PCK-1565,17.99,Samarinda Seberang,Palaran,0,normal,standard,0,325000
+PCK-1038,3.91,Sungai Pinang,Sungai Pinang,0,normal,standard,0,185000
+PCK-1236,3.64,Samarinda Ulu,Samarinda Ulu,3,normal,standard,0,260000
+PCK-1334,10.82,Sungai Kunjang,Loa Janan Ilir,2,normal,standard,0,305000
+PCK-0650,10.23,Loa Janan Ilir,Samarinda Seberang,0,normal,standard,0,255000
+PCK-1260,6.44,Samarinda Ulu,Sungai Kunjang,0,normal,standard,0,215000
+PCK-1022,3.6,Sambutan,Samarinda Kota,0,normal,standard,0,185000
+PCK-0294,2.35,Samarinda Ilir,Samarinda Ilir,0,normal,standard,0,175000
+PCK-1420,6.65,Samarinda Kota,Sungai Pinang,0,normal,heavy,0,275000
+PCK-0778,0.96,Samarinda Ulu,Samarinda Ulu,0,normal,standard,0,175000
+PCK-1203,7.38,Samarinda Ulu,Sambutan,0,normal,heavy,0,285000
+PCK-1069,3.28,Samarinda Ulu,Samarinda Ulu,0,normal,standard,0,185000
+PCK-0264,11.28,Loa Janan Ilir,Sungai Kunjang,0,normal,standard,0,265000
+PCK-0425,8.21,Samarinda Seberang,Sungai Kunjang,0,normal,standard,0,235000
+PCK-1055,1.63,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,175000
+PCK-1328,9.68,Samarinda Seberang,Loa Janan Ilir,0,urgent,standard,0,283000
+PCK-1701,3.88,Sambutan,Samarinda Ilir,1,normal,standard,0,210000
+PCK-1412,9.51,Samarinda Kota,Samarinda Utara,0,normal,heavy,0,305000
+PCK-1436,12.14,Samarinda Utara,Sambutan,0,normal,heavy,0,335000
+PCK-0556,2.11,Samarinda Seberang,Samarinda Seberang,0,normal,heavy,0,235000
+PCK-0266,10.29,Samarinda Ulu,Sungai Pinang,0,normal,standard,0,255000
+PCK-0913,3.41,Sungai Pinang,Samarinda Utara,0,normal,heavy,0,245000
+PCK-1723,1.22,Palaran,Palaran,0,normal,standard,0,175000
+PCK-0185,3.4,Samarinda Utara,Sungai Pinang,0,normal,heavy,0,245000
+PCK-1244,1.53,Loa Janan Ilir,Loa Janan Ilir,0,normal,heavy,1,273000
+PCK-1854,3.76,Samarinda Utara,Samarinda Utara,1,normal,standard,0,210000
+PCK-1894,7.7,Samarinda Kota,Samarinda Ulu,0,normal,standard,0,225000
+PCK-1063,2.88,Samarinda Ilir,Samarinda Ilir,0,normal,standard,0,175000
+PCK-0209,9.68,Samarinda Seberang,Loa Janan Ilir,1,normal,heavy,0,330000
+PCK-0256,9.34,Sambutan,Samarinda Ulu,0,normal,standard,0,245000
+PCK-1399,10.44,Samarinda Kota,Samarinda Seberang,1,normal,standard,0,280000
+PCK-1948,3.6,Sambutan,Samarinda Kota,0,normal,standard,0,185000
+PCK-1344,3.68,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,185000
+PCK-1880,3.15,Samarinda Utara,Samarinda Utara,1,normal,standard,1,248000
+PCK-1535,9.44,Sungai Kunjang,Samarinda Seberang,0,normal,standard,1,283000
+PCK-1638,15.64,Sungai Pinang,Sungai Kunjang,0,normal,standard,0,305000
+PCK-0270,9.22,Sungai Pinang,Samarinda Ulu,0,normal,standard,1,283000
+PCK-1597,3.2,Samarinda Ilir,Samarinda Ilir,0,normal,standard,0,185000
+PCK-1998,11.28,Loa Janan Ilir,Sungai Kunjang,3,normal,standard,0,340000
+PCK-1792,9.51,Samarinda Kota,Samarinda Utara,0,normal,standard,0,245000
+PCK-1000,10.23,Loa Janan Ilir,Samarinda Seberang,0,normal,standard,0,255000
+PCK-1464,6.16,Sungai Pinang,Samarinda Kota,0,normal,standard,0,215000
+PCK-0779,3.7,Palaran,Palaran,0,normal,standard,0,185000
+PCK-1085,6.65,Samarinda Kota,Sungai Pinang,0,normal,heavy,0,275000
+PCK-0289,6.16,Sungai Pinang,Samarinda Kota,0,normal,standard,0,215000
+PCK-1571,17.23,Loa Janan Ilir,Samarinda Ilir,0,normal,heavy,0,385000
+PCK-1127,3.79,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,185000
+PCK-0746,3.96,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,185000
+PCK-0749,6.44,Samarinda Ulu,Sungai Kunjang,0,normal,standard,0,215000
+PCK-1791,3.16,Samarinda Utara,Samarinda Utara,0,normal,standard,0,185000
+PCK-1817,1.74,Samarinda Utara,Samarinda Utara,0,normal,standard,0,175000
+PCK-0391,12.14,Samarinda Utara,Sambutan,0,urgent,heavy,0,373000
+PCK-0007,2.12,Samarinda Ilir,Samarinda Ilir,0,urgent,standard,0,213000
+PCK-0607,1.72,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,175000
+PCK-1202,2.0,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,1,213000
+PCK-1891,2.37,Samarinda Seberang,Samarinda Seberang,0,urgent,heavy,1,273000
+PCK-1562,2.18,Loa Janan Ilir,Loa Janan Ilir,1,normal,heavy,0,260000
+PCK-1602,3.61,Palaran,Palaran,0,urgent,standard,0,223000
+PCK-0924,3.4,Samarinda Utara,Sungai Pinang,0,normal,standard,0,185000
+PCK-1173,3.4,Samarinda Utara,Sungai Pinang,0,normal,heavy,0,245000
+PCK-0109,3.31,Samarinda Utara,Samarinda Utara,0,normal,standard,0,185000
+PCK-1698,10.94,Sungai Kunjang,Samarinda Ilir,0,normal,heavy,0,315000
+PCK-0058,17.13,Samarinda Seberang,Sungai Pinang,1,normal,standard,0,350000
+PCK-0408,1.17,Samarinda Utara,Samarinda Utara,0,normal,standard,0,175000
+PCK-0890,1.15,Samarinda Ulu,Samarinda Ulu,0,normal,standard,0,175000
+PCK-1441,18.97,Sungai Kunjang,Samarinda Utara,0,normal,standard,0,335000
+PCK-1335,3.88,Sambutan,Samarinda Ilir,3,normal,standard,0,260000
+PCK-1747,3.12,Palaran,Palaran,1,normal,standard,0,210000
+PCK-0297,0.94,Samarinda Ilir,Samarinda Kota,3,normal,standard,0,250000
+PCK-1664,3.84,Samarinda Ulu,Samarinda Ulu,1,normal,standard,0,210000
+PCK-0009,2.97,Samarinda Ilir,Sambutan,0,normal,standard,0,175000
+PCK-1586,12.56,Samarinda Utara,Samarinda Ulu,0,normal,standard,0,275000
+PCK-0223,2.97,Samarinda Ilir,Sambutan,0,normal,standard,0,175000
+PCK-1114,3.96,Sambutan,Sambutan,0,normal,standard,0,185000
+PCK-1056,2.8,Sungai Pinang,Sungai Pinang,0,urgent,heavy,0,273000
+PCK-0565,1.9,Samarinda Seberang,Samarinda Seberang,0,normal,heavy,0,235000
+PCK-0122,11.51,Sambutan,Sungai Kunjang,0,normal,standard,0,265000
+PCK-1636,3.76,Samarinda Ulu,Samarinda Ulu,0,urgent,standard,0,223000
+PCK-0816,0.94,Samarinda Ilir,Samarinda Kota,0,normal,standard,0,175000
+PCK-1851,3.4,Samarinda Utara,Sungai Pinang,1,normal,standard,0,210000
+PCK-0889,3.6,Sambutan,Samarinda Kota,0,urgent,heavy,0,283000
+PCK-1707,1.33,Sambutan,Sambutan,0,normal,standard,0,175000
+PCK-1578,0.93,Loa Janan Ilir,Loa Janan Ilir,1,normal,standard,0,200000
+PCK-1018,3.18,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,185000
+PCK-0504,3.06,Sungai Pinang,Sungai Pinang,0,normal,standard,0,185000
+PCK-1540,6.44,Samarinda Ulu,Sungai Kunjang,2,normal,standard,0,265000
+PCK-1428,18.97,Sungai Kunjang,Samarinda Utara,0,normal,heavy,0,395000
+PCK-1757,1.44,Palaran,Palaran,0,normal,standard,0,175000
+PCK-1153,0.94,Samarinda Kota,Samarinda Ilir,0,normal,standard,0,175000
+PCK-0390,13.15,Samarinda Ulu,Samarinda Utara,0,urgent,standard,0,323000
+PCK-1392,9.51,Samarinda Kota,Samarinda Utara,0,normal,standard,0,245000
+PCK-0882,2.7,Palaran,Palaran,0,normal,standard,0,175000
+PCK-0901,3.12,Samarinda Ulu,Samarinda Ulu,0,normal,standard,0,185000
+PCK-0471,6.44,Samarinda Ulu,Sungai Kunjang,0,urgent,standard,0,253000
+PCK-1333,2.73,Samarinda Utara,Samarinda Utara,1,normal,standard,0,200000
+PCK-1393,13.72,Samarinda Ulu,Loa Janan Ilir,0,normal,standard,0,285000
+PCK-0659,9.44,Sungai Kunjang,Samarinda Seberang,0,normal,standard,1,283000
+PCK-0345,7.38,Samarinda Ulu,Sambutan,0,normal,standard,0,225000
+PCK-1835,3.6,Sambutan,Samarinda Kota,0,normal,heavy,0,245000
+PCK-1487,3.81,Samarinda Kota,Samarinda Kota,0,normal,standard,0,185000
+PCK-0281,3.04,Loa Janan Ilir,Loa Janan Ilir,0,normal,heavy,0,245000
+PCK-1991,2.81,Samarinda Kota,Samarinda Kota,0,normal,standard,0,175000
+PCK-1300,2.91,Sambutan,Sambutan,0,normal,standard,0,175000
+PCK-0375,3.88,Sambutan,Samarinda Ilir,0,normal,heavy,0,245000
+PCK-0181,3.41,Sungai Pinang,Samarinda Utara,0,normal,standard,0,185000
+PCK-0722,10.23,Loa Janan Ilir,Samarinda Seberang,0,normal,standard,0,255000
+PCK-1248,3.86,Palaran,Palaran,0,normal,standard,1,223000
+PCK-1628,1.55,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,175000
+PCK-0536,1.74,Sungai Pinang,Sungai Pinang,0,normal,standard,0,175000
+PCK-0422,3.79,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,185000
+PCK-0894,3.86,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,185000
+PCK-1666,8.21,Samarinda Seberang,Sungai Kunjang,0,normal,standard,0,235000
+PCK-0436,15.81,Loa Janan Ilir,Samarinda Ulu,0,normal,standard,0,305000
+PCK-1289,3.44,Sungai Kunjang,Sungai Kunjang,1,normal,standard,0,210000
+PCK-1750,6.16,Sungai Pinang,Samarinda Kota,0,normal,standard,0,215000
+PCK-1828,10.0,Sungai Kunjang,Samarinda Kota,0,urgent,standard,0,283000
+PCK-1117,2.42,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,175000
+PCK-0024,9.68,Samarinda Seberang,Loa Janan Ilir,0,normal,standard,0,245000
+PCK-1323,2.93,Palaran,Palaran,1,urgent,heavy,0,298000
+PCK-0691,3.88,Samarinda Utara,Samarinda Utara,1,normal,standard,0,210000
+PCK-0633,3.4,Samarinda Utara,Sungai Pinang,0,normal,standard,0,185000
+PCK-1354,2.28,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,175000
+PCK-1903,1.74,Samarinda Seberang,Samarinda Seberang,0,normal,heavy,0,235000
+PCK-0216,20.17,Palaran,Loa Janan Ilir,1,normal,standard,0,380000
+PCK-1424,5.89,Samarinda Ilir,Sungai Pinang,0,normal,heavy,0,265000
+PCK-1752,1.0,Samarinda Seberang,Samarinda Seberang,1,normal,standard,0,200000
+PCK-0988,2.91,Samarinda Kota,Samarinda Kota,1,normal,heavy,1,298000
+PCK-1883,0.94,Samarinda Ilir,Samarinda Kota,0,normal,standard,0,175000
+PCK-0832,3.41,Sungai Pinang,Samarinda Utara,1,normal,standard,0,210000
+PCK-0365,11.51,Sambutan,Sungai Kunjang,1,normal,standard,0,290000
+PCK-1546,8.27,Samarinda Ulu,Samarinda Seberang,0,urgent,standard,0,273000
+PCK-0072,0.94,Samarinda Ilir,Samarinda Kota,0,normal,standard,0,175000
+PCK-1886,3.39,Sungai Pinang,Sungai Pinang,0,normal,standard,1,223000
+PCK-1251,6.16,Sungai Pinang,Samarinda Kota,0,normal,heavy,0,275000
+PCK-1246,3.86,Samarinda Seberang,Samarinda Seberang,0,normal,heavy,0,245000
+PCK-0397,3.02,Samarinda Utara,Samarinda Utara,0,normal,standard,0,185000
+PCK-0088,3.04,Sambutan,Sambutan,0,urgent,heavy,0,283000
+PCK-1394,5.97,Samarinda Ulu,Samarinda Kota,0,normal,standard,0,205000
+PCK-1847,20.17,Palaran,Loa Janan Ilir,0,urgent,standard,0,393000
+PCK-1359,0.94,Samarinda Ilir,Samarinda Kota,0,normal,standard,0,175000
+PCK-0199,9.38,Samarinda Seberang,Sambutan,0,normal,heavy,0,305000
+PCK-1365,3.31,Palaran,Palaran,0,urgent,standard,0,223000
+PCK-0817,3.86,Palaran,Palaran,0,normal,standard,1,223000
+PCK-0874,9.38,Samarinda Seberang,Sambutan,0,normal,standard,0,245000
+PCK-1601,3.4,Samarinda Ulu,Samarinda Ulu,0,normal,standard,0,185000
+PCK-1608,3.18,Samarinda Utara,Samarinda Utara,0,normal,standard,0,185000
+PCK-1096,5.97,Samarinda Ulu,Samarinda Kota,0,normal,heavy,0,265000
+PCK-0900,3.28,Palaran,Palaran,1,normal,standard,0,210000
+PCK-0962,3.45,Samarinda Ilir,Samarinda Ilir,0,normal,heavy,0,245000
+PCK-1523,2.97,Samarinda Ilir,Sambutan,0,normal,standard,1,213000
+PCK-1417,3.84,Palaran,Palaran,0,normal,heavy,0,245000
+PCK-0918,2.37,Sambutan,Sambutan,1,normal,standard,1,238000
+PCK-1693,3.41,Sungai Pinang,Samarinda Utara,0,normal,standard,0,185000
+PCK-1967,6.16,Sungai Pinang,Samarinda Kota,0,normal,standard,0,215000
+PCK-1678,3.14,Palaran,Palaran,0,urgent,standard,0,223000
+PCK-1065,5.89,Samarinda Ilir,Sungai Pinang,1,normal,standard,0,230000
+PCK-0201,5.89,Samarinda Ilir,Sungai Pinang,0,normal,standard,0,205000
+PCK-0472,3.6,Sambutan,Samarinda Kota,0,urgent,standard,0,223000
+PCK-1603,10.44,Samarinda Kota,Samarinda Seberang,0,normal,standard,0,255000
+PCK-0715,9.44,Sungai Kunjang,Samarinda Seberang,0,normal,heavy,0,305000
+PCK-0612,3.7,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,185000
+PCK-0246,1.98,Samarinda Ilir,Samarinda Ilir,0,normal,heavy,0,235000
+PCK-1057,3.61,Loa Janan Ilir,Loa Janan Ilir,1,normal,standard,0,210000
+PCK-0043,1.79,Samarinda Ulu,Samarinda Ulu,0,normal,standard,0,175000
+PCK-0859,11.41,Sungai Kunjang,Sambutan,0,normal,standard,0,265000
+PCK-1410,2.36,Sungai Kunjang,Sungai Kunjang,0,normal,heavy,0,235000
+PCK-1053,3.6,Sambutan,Samarinda Kota,0,normal,standard,0,185000
+PCK-1573,0.94,Samarinda Ilir,Samarinda Kota,0,normal,heavy,0,235000
+PCK-1217,9.34,Sambutan,Samarinda Ulu,0,normal,standard,0,245000
+PCK-1029,3.04,Sungai Kunjang,Sungai Kunjang,1,urgent,standard,0,248000
+PCK-1434,9.22,Sungai Pinang,Samarinda Ulu,0,normal,standard,0,245000
+PCK-1769,1.83,Sungai Pinang,Sungai Pinang,1,normal,standard,0,200000
+PCK-1893,1.71,Loa Janan Ilir,Loa Janan Ilir,2,normal,standard,0,225000
+PCK-0875,0.94,Samarinda Kota,Samarinda Ilir,0,normal,standard,0,175000
+PCK-1477,2.14,Palaran,Palaran,2,normal,heavy,0,285000
+PCK-1292,3.61,Palaran,Palaran,0,normal,standard,1,223000
+PCK-0041,9.49,Samarinda Utara,Samarinda Kota,0,normal,standard,1,283000
+PCK-1984,2.38,Palaran,Palaran,0,urgent,heavy,0,273000
+PCK-0119,2.36,Sambutan,Sambutan,0,normal,heavy,0,235000
+PCK-1868,2.75,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,175000
+PCK-1611,3.63,Samarinda Kota,Samarinda Kota,1,normal,standard,0,210000
+PCK-1949,2.37,Palaran,Palaran,0,urgent,standard,0,213000
+PCK-0533,1.14,Sungai Pinang,Sungai Pinang,0,normal,standard,0,175000
+PCK-0032,3.18,Samarinda Ulu,Samarinda Ulu,0,normal,heavy,0,245000
+PCK-0725,3.74,Samarinda Kota,Samarinda Kota,0,normal,standard,0,185000
+PCK-1902,1.44,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,175000
+PCK-0438,7.38,Samarinda Ulu,Sambutan,0,urgent,standard,0,263000
+PCK-0275,1.61,Samarinda Seberang,Samarinda Seberang,0,urgent,heavy,1,273000
+PCK-1208,6.16,Sungai Pinang,Samarinda Kota,0,normal,standard,0,215000
+PCK-0462,9.49,Samarinda Utara,Samarinda Kota,0,normal,heavy,0,305000
+PCK-0276,10.23,Loa Janan Ilir,Samarinda Seberang,0,normal,standard,0,255000
+PCK-1554,6.06,Samarinda Ilir,Samarinda Ulu,0,normal,standard,0,215000
+PCK-1348,12.0,Samarinda Ilir,Samarinda Seberang,0,normal,standard,1,303000
+PCK-0544,20.17,Palaran,Loa Janan Ilir,0,normal,standard,0,355000
+PCK-1498,5.39,Sungai Pinang,Samarinda Ilir,0,normal,standard,0,205000
+PCK-1021,10.67,Samarinda Seberang,Samarinda Ilir,0,urgent,standard,0,293000
+PCK-0871,11.6,Sambutan,Samarinda Utara,3,normal,standard,0,340000
+PCK-1729,6.65,Samarinda Kota,Sungai Pinang,1,normal,standard,0,240000
+PCK-0054,22.44,Palaran,Samarinda Ilir,0,normal,standard,0,375000
+PCK-0499,15.64,Sungai Pinang,Sungai Kunjang,0,normal,standard,0,305000
+PCK-0249,6.06,Samarinda Ilir,Samarinda Ulu,0,normal,standard,1,253000
+PCK-0231,1.03,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,175000
+PCK-1130,3.21,Palaran,Palaran,0,normal,standard,1,223000
+PCK-0057,2.93,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,175000
+PCK-0398,3.05,Sungai Pinang,Sungai Pinang,0,normal,standard,0,185000
+PCK-1054,9.49,Samarinda Utara,Samarinda Kota,1,normal,standard,0,270000
+PCK-0416,2.78,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,175000
+PCK-1262,7.7,Samarinda Kota,Samarinda Ulu,0,normal,standard,0,225000
+PCK-0367,3.39,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,185000
+PCK-1631,2.18,Samarinda Seberang,Samarinda Seberang,0,normal,heavy,0,235000
+PCK-0733,5.97,Samarinda Ulu,Samarinda Kota,0,urgent,standard,0,243000
+PCK-0011,9.56,Sambutan,Samarinda Seberang,1,normal,standard,0,270000
+PCK-1699,12.14,Samarinda Utara,Sambutan,0,normal,standard,0,275000
+PCK-0844,2.97,Samarinda Ilir,Sambutan,1,normal,heavy,0,260000
+PCK-0971,11.51,Sambutan,Sungai Kunjang,0,normal,heavy,1,363000
+PCK-1151,3.4,Samarinda Utara,Sungai Pinang,0,normal,standard,0,185000
+PCK-1740,17.99,Samarinda Seberang,Palaran,2,normal,heavy,0,435000
+PCK-1003,3.39,Palaran,Palaran,0,normal,standard,0,185000
+PCK-0892,5.39,Sungai Pinang,Samarinda Ilir,0,normal,standard,0,205000
+PCK-1168,11.43,Samarinda Ilir,Sungai Kunjang,0,normal,heavy,0,325000
+PCK-0855,2.26,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,175000
+PCK-1924,2.73,Samarinda Utara,Samarinda Utara,0,normal,heavy,0,235000
+PCK-1126,7.38,Samarinda Ulu,Sambutan,3,normal,standard,1,338000
+PCK-0386,2.45,Samarinda Kota,Sambutan,0,normal,standard,0,175000
+PCK-1265,9.87,Samarinda Kota,Sungai Kunjang,0,normal,standard,0,245000
+PCK-0021,10.67,Samarinda Seberang,Samarinda Ilir,0,normal,heavy,0,315000
+PCK-0776,9.68,Samarinda Seberang,Loa Janan Ilir,0,normal,standard,0,245000
+PCK-1934,8.8,Sungai Pinang,Sambutan,0,normal,standard,0,235000
+PCK-1045,10.82,Sungai Kunjang,Loa Janan Ilir,1,normal,standard,0,280000
+PCK-1820,3.4,Samarinda Utara,Sungai Pinang,0,normal,standard,0,185000
+PCK-1455,5.97,Samarinda Ulu,Samarinda Kota,1,normal,standard,1,268000
+PCK-0003,6.91,Samarinda Ulu,Samarinda Ilir,0,urgent,standard,1,253000
+PCK-0683,18.1,Palaran,Samarinda Seberang,1,normal,standard,0,360000
+PCK-1534,7.7,Samarinda Kota,Samarinda Ulu,0,normal,standard,0,225000
+PCK-1772,3.41,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,185000
+PCK-0483,3.67,Palaran,Palaran,0,normal,standard,0,185000
+PCK-0480,3.67,Sambutan,Sambutan,0,urgent,standard,1,223000
+PCK-1023,2.19,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,175000
+PCK-1715,2.45,Samarinda Kota,Sambutan,0,normal,standard,0,175000
+PCK-1520,0.94,Samarinda Kota,Samarinda Ilir,0,normal,standard,1,213000
+PCK-0791,6.16,Sungai Pinang,Samarinda Kota,0,normal,standard,0,215000
+PCK-0670,2.08,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,175000
+PCK-0780,3.41,Sungai Pinang,Samarinda Utara,0,normal,heavy,0,245000
+PCK-1140,9.87,Samarinda Kota,Sungai Kunjang,0,normal,standard,0,245000
+PCK-1254,2.83,Samarinda Seberang,Samarinda Seberang,0,normal,standard,0,175000
+PCK-0192,6.06,Samarinda Ilir,Samarinda Ulu,1,normal,standard,0,240000
+PCK-0412,2.08,Samarinda Kota,Samarinda Kota,1,normal,standard,0,200000
+PCK-0456,3.18,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,185000
+PCK-0797,1.35,Samarinda Ulu,Samarinda Ulu,0,normal,standard,0,175000
+PCK-0138,3.51,Sungai Kunjang,Sungai Kunjang,1,normal,standard,1,248000
+PCK-0115,3.84,Loa Janan Ilir,Loa Janan Ilir,0,normal,standard,0,185000
+PCK-1703,2.03,Sambutan,Sambutan,0,urgent,standard,0,213000
+PCK-0769,3.22,Samarinda Ilir,Samarinda Ilir,0,normal,standard,0,185000
+PCK-0751,3.6,Sambutan,Samarinda Kota,0,normal,standard,0,185000
+PCK-1478,3.6,Sambutan,Samarinda Kota,0,normal,heavy,1,283000
+PCK-1430,2.26,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,175000
+PCK-1015,2.87,Sungai Kunjang,Sungai Kunjang,0,normal,heavy,0,235000
+PCK-0257,3.27,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,185000
+PCK-1950,0.94,Samarinda Ilir,Samarinda Kota,0,urgent,standard,0,213000
+PCK-0168,8.23,Sungai Kunjang,Samarinda Ulu,0,normal,heavy,0,295000
+PCK-0094,2.23,Samarinda Seberang,Samarinda Seberang,2,normal,standard,1,263000
+PCK-0959,13.15,Samarinda Ulu,Samarinda Utara,0,normal,heavy,0,345000
+PCK-0571,1.0,Samarinda Kota,Samarinda Kota,0,normal,standard,0,175000
+PCK-0625,10.44,Samarinda Kota,Samarinda Seberang,0,normal,standard,0,255000
+PCK-0441,3.86,Samarinda Ulu,Samarinda Ulu,0,normal,standard,0,185000
+PCK-0753,6.44,Samarinda Ulu,Sungai Kunjang,0,normal,standard,0,215000
+PCK-1255,9.38,Samarinda Seberang,Sambutan,0,normal,standard,0,245000
+PCK-1009,10.82,Sungai Kunjang,Loa Janan Ilir,0,normal,standard,0,255000
+PCK-0987,3.41,Sungai Pinang,Samarinda Utara,1,normal,standard,0,210000
+PCK-1031,2.45,Samarinda Kota,Sambutan,0,normal,standard,0,175000
+PCK-1641,17.23,Loa Janan Ilir,Samarinda Ilir,0,normal,standard,0,325000
+PCK-1442,3.38,Sungai Pinang,Sungai Pinang,0,urgent,standard,0,223000
+PCK-0628,3.88,Sambutan,Samarinda Ilir,0,normal,standard,0,185000
+PCK-1667,3.4,Samarinda Utara,Sungai Pinang,0,normal,standard,0,185000
+PCK-0686,9.22,Sungai Pinang,Samarinda Ulu,0,normal,standard,0,245000
+PCK-0822,8.27,Samarinda Ulu,Samarinda Seberang,0,normal,standard,0,235000
+PCK-1561,5.39,Sungai Pinang,Samarinda Ilir,0,urgent,standard,0,243000
+PCK-0899,0.92,Samarinda Utara,Samarinda Utara,0,urgent,standard,0,213000
+PCK-0664,2.38,Palaran,Palaran,0,urgent,heavy,0,273000
+PCK-1816,11.28,Loa Janan Ilir,Sungai Kunjang,0,normal,standard,0,265000
+PCK-1806,6.44,Samarinda Ulu,Sungai Kunjang,0,normal,standard,0,215000
+PCK-1584,3.18,Palaran,Palaran,0,normal,heavy,0,245000
+PCK-1855,3.63,Palaran,Palaran,0,normal,standard,0,185000
+PCK-1294,3.41,Sungai Pinang,Samarinda Utara,0,normal,standard,0,185000
+PCK-0034,9.73,Samarinda Seberang,Samarinda Kota,3,normal,standard,1,358000
+PCK-0401,0.94,Samarinda Kota,Samarinda Ilir,0,normal,standard,1,213000
+PCK-1302,2.19,Samarinda Ilir,Samarinda Ilir,0,normal,standard,0,175000
+PCK-1625,8.73,Samarinda Utara,Samarinda Ilir,0,normal,heavy,0,295000
+PCK-0234,3.81,Samarinda Ilir,Samarinda Ilir,0,urgent,heavy,0,283000
+PCK-1462,0.94,Samarinda Kota,Samarinda Ilir,1,normal,standard,0,200000
+PCK-0682,0.94,Samarinda Ilir,Samarinda Kota,0,urgent,standard,0,213000
+PCK-0404,2.45,Samarinda Kota,Sambutan,0,normal,heavy,0,235000
+PCK-0950,3.4,Samarinda Utara,Sungai Pinang,0,normal,standard,0,185000
+PCK-0718,3.12,Palaran,Palaran,0,normal,standard,1,223000
+PCK-0539,11.41,Sungai Kunjang,Sambutan,0,normal,standard,0,265000
+PCK-1515,9.68,Samarinda Seberang,Loa Janan Ilir,0,normal,standard,0,245000
+PCK-1651,2.97,Samarinda Kota,Samarinda Kota,0,urgent,standard,0,213000
+PCK-0884,3.6,Samarinda Ulu,Samarinda Ulu,0,normal,standard,0,185000
+PCK-0651,2.93,Palaran,Palaran,0,normal,heavy,0,235000
+PCK-0621,21.53,Samarinda Ilir,Palaran,1,normal,standard,0,390000
+PCK-0887,18.97,Sungai Kunjang,Samarinda Utara,2,normal,standard,0,385000
+PCK-1186,17.45,Samarinda Ilir,Loa Janan Ilir,0,normal,heavy,0,385000
+PCK-1866,2.81,Palaran,Palaran,2,normal,standard,0,225000
+PCK-0442,17.23,Loa Janan Ilir,Samarinda Ilir,0,normal,standard,1,363000
+PCK-1932,3.39,Loa Janan Ilir,Loa Janan Ilir,3,normal,standard,0,260000
+PCK-1875,3.82,Palaran,Palaran,0,normal,standard,0,185000
+PCK-1785,18.1,Palaran,Samarinda Seberang,0,normal,standard,0,335000
+PCK-1739,17.23,Loa Janan Ilir,Samarinda Ilir,0,normal,heavy,0,385000
+PCK-0799,3.78,Sungai Kunjang,Sungai Kunjang,0,normal,standard,0,185000
+PCK-1345,0.94,Samarinda Ilir,Samarinda Kota,0,normal,standard,0,175000
+PCK-0998,9.22,Sungai Pinang,Samarinda Ulu,0,normal,standard,0,245000
+PCK-0406,15.81,Loa Janan Ilir,Samarinda Ulu,0,urgent,standard,0,343000
+PCK-0675,19.99,Samarinda Seberang,Samarinda Utara,0,normal,standard,1,383000
+PCK-0361,3.59,Sungai Kunjang,Sungai Kunjang,0,normal,heavy,0,245000
+PCK-1199,2.97,Samarinda Ilir,Sambutan,0,normal,standard,0,175000
+PCK-0484,3.91,Samarinda Ulu,Samarinda Ulu,0,normal,heavy,0,245000
+PCK-1809,3.41,Sungai Pinang,Samarinda Utara,1,normal,standard,0,210000
+PCK-1988,0.94,Samarinda Kota,Samarinda Ilir,1,normal,standard,0,200000
+PCK-0437,6.06,Samarinda Ilir,Samarinda Ulu,0,normal,standard,0,215000

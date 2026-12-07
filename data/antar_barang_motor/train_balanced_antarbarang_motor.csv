@@ -1,0 +1,2773 @@
+id,distance_km,pickup_location,delivery_location,additional_stops,urgency_level,item_condition,is_night_order,total_price
+MTR-0066,3.4,Samarinda Utara,Sungai Pinang,0,reguler,standard,0,17000
+MTR-1430,2.18,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-1635,2.97,Samarinda Ilir,Sambutan,0,reguler,standard,0,15000
+MTR-1302,3.24,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-1045,1.15,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-0995,3.16,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,17000
+MTR-0082,2.82,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-0193,2.78,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-1305,3.47,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-1570,3.39,Samarinda Kota,Samarinda Kota,0,reguler,standard,0,17000
+MTR-1502,3.04,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,17000
+MTR-1339,3.88,Sambutan,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-0134,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,0,15000
+MTR-1792,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-0054,1.2,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-1073,3.77,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,17000
+MTR-1703,3.55,Sambutan,Sambutan,0,reguler,standard,0,17000
+MTR-0575,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-0283,3.25,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-0983,2.11,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-1486,3.18,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,17000
+MTR-0465,3.96,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,17000
+MTR-1503,3.34,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,17000
+MTR-1729,3.39,Samarinda Kota,Samarinda Kota,0,reguler,standard,0,17000
+MTR-1893,2.83,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-1992,2.45,Samarinda Kota,Sambutan,0,reguler,standard,0,15000
+MTR-0998,3.41,Sungai Pinang,Samarinda Utara,0,reguler,standard,0,17000
+MTR-1918,2.12,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,15000
+MTR-0872,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,0,15000
+MTR-1112,3.53,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,17000
+MTR-0102,2.18,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,15000
+MTR-1812,3.44,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,17000
+MTR-0826,2.91,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,15000
+MTR-0907,2.27,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-1098,1.74,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,15000
+MTR-0367,2.52,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-1361,1.87,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-1642,3.64,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,17000
+MTR-1511,3.99,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,17000
+MTR-1210,3.6,Sambutan,Samarinda Kota,0,reguler,standard,0,17000
+MTR-1225,2.63,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-0820,1.77,Samarinda Kota,Samarinda Kota,0,reguler,standard,0,15000
+MTR-1703,3.55,Sambutan,Sambutan,0,reguler,standard,0,17000
+MTR-1324,2.95,Sambutan,Sambutan,0,reguler,standard,0,15000
+MTR-1990,3.46,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-0995,3.16,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,17000
+MTR-0703,3.9,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,17000
+MTR-0301,3.49,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-1675,1.15,Sambutan,Sambutan,0,reguler,standard,0,15000
+MTR-0763,3.47,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,17000
+MTR-1551,3.4,Samarinda Utara,Sungai Pinang,0,reguler,standard,0,17000
+MTR-1577,2.35,Samarinda Kota,Samarinda Kota,0,reguler,standard,0,15000
+MTR-0299,3.86,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,17000
+MTR-0665,2.23,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-0137,2.45,Samarinda Kota,Sambutan,0,reguler,standard,0,15000
+MTR-0307,3.79,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-0930,2.53,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-1745,3.56,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-0360,3.59,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,17000
+MTR-0749,1.15,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,15000
+MTR-1710,2.93,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-0594,2.63,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-0120,2.43,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-0823,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,0,15000
+MTR-1157,2.77,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-1675,1.15,Sambutan,Sambutan,0,reguler,standard,0,15000
+MTR-0666,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-0202,3.81,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,17000
+MTR-1058,1.92,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-1690,2.45,Samarinda Kota,Sambutan,0,reguler,standard,0,15000
+MTR-0151,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-0026,1.65,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-0624,3.16,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,17000
+MTR-1379,2.97,Samarinda Ilir,Sambutan,0,reguler,standard,0,15000
+MTR-0253,3.9,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-1837,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-1635,2.97,Samarinda Ilir,Sambutan,0,reguler,standard,0,15000
+MTR-1265,2.45,Samarinda Kota,Sambutan,0,reguler,standard,0,15000
+MTR-0630,0.96,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-1468,3.75,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,17000
+MTR-0976,2.97,Samarinda Ilir,Sambutan,0,reguler,standard,0,15000
+MTR-1793,1.37,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-1655,1.53,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-0182,3.22,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,17000
+MTR-0114,1.9,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-0794,1.64,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-0337,2.45,Samarinda Kota,Sambutan,0,reguler,standard,0,15000
+MTR-1329,2.13,Sambutan,Sambutan,0,reguler,standard,0,15000
+MTR-1866,2.48,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-1780,3.31,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,17000
+MTR-0741,1.97,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-1932,1.5,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-0983,2.11,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-1355,2.16,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-0881,3.77,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,17000
+MTR-0089,3.39,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,17000
+MTR-1891,3.91,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,17000
+MTR-1199,3.01,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-0067,2.23,Samarinda Kota,Samarinda Kota,0,reguler,standard,0,15000
+MTR-0690,3.41,Sungai Pinang,Samarinda Utara,0,reguler,standard,0,17000
+MTR-0770,2.08,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-1713,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,0,15000
+MTR-1104,2.42,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-0992,3.41,Sungai Pinang,Samarinda Utara,0,reguler,standard,0,17000
+MTR-1184,2.82,Sambutan,Sambutan,0,reguler,standard,0,15000
+MTR-1238,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,0,15000
+MTR-1211,3.93,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,17000
+MTR-1329,2.13,Sambutan,Sambutan,0,reguler,standard,0,15000
+MTR-1141,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,0,15000
+MTR-0164,3.79,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,17000
+MTR-1278,2.45,Samarinda Kota,Sambutan,0,reguler,standard,0,15000
+MTR-0776,1.36,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-0732,1.02,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-1387,2.15,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,15000
+MTR-0458,3.86,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,17000
+MTR-1774,2.73,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-0921,1.35,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-1113,2.33,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-1858,2.68,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-0483,3.84,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-0630,0.96,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-0490,1.14,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-1089,3.06,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-1870,1.53,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-1387,2.15,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,15000
+MTR-0052,3.39,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-1748,3.41,Sungai Pinang,Samarinda Utara,0,reguler,standard,0,17000
+MTR-0374,2.48,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,15000
+MTR-1780,3.31,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,17000
+MTR-1499,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,0,15000
+MTR-0662,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-1390,1.88,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,15000
+MTR-1741,3.88,Sambutan,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-1964,3.41,Sungai Pinang,Samarinda Utara,0,reguler,standard,0,17000
+MTR-1584,1.97,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-0401,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-1324,2.95,Sambutan,Sambutan,0,reguler,standard,0,15000
+MTR-0458,3.86,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,17000
+MTR-1211,3.93,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,17000
+MTR-1120,1.53,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-1716,1.74,Samarinda Kota,Samarinda Kota,0,reguler,standard,0,15000
+MTR-0101,1.98,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-0528,3.93,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,17000
+MTR-0201,2.97,Samarinda Ilir,Sambutan,0,reguler,standard,0,15000
+MTR-0524,3.33,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,17000
+MTR-1246,2.43,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-1875,3.73,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-1321,2.96,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-1098,1.74,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,15000
+MTR-1795,2.45,Samarinda Kota,Sambutan,0,reguler,standard,0,15000
+MTR-1774,2.73,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-1572,3.2,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,17000
+MTR-1141,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,0,15000
+MTR-1999,3.39,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-0624,3.16,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,17000
+MTR-0307,3.79,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-1502,3.04,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,17000
+MTR-1070,2.32,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-1258,3.38,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-1347,3.05,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-1473,2.75,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-1211,3.93,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,17000
+MTR-1361,1.87,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-1273,3.4,Samarinda Utara,Sungai Pinang,0,reguler,standard,0,17000
+MTR-1270,3.56,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,17000
+MTR-1284,3.49,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,17000
+MTR-1726,4.0,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,17000
+MTR-1182,2.74,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,15000
+MTR-1145,2.23,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-1114,1.62,Sambutan,Sambutan,0,reguler,standard,0,15000
+MTR-1053,3.88,Sambutan,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-1265,2.45,Samarinda Kota,Sambutan,0,reguler,standard,0,15000
+MTR-0338,2.99,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-1505,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-0103,3.41,Sungai Pinang,Samarinda Utara,0,reguler,standard,0,17000
+MTR-0812,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,0,15000
+MTR-1273,3.4,Samarinda Utara,Sungai Pinang,0,reguler,standard,0,17000
+MTR-0591,3.28,Sambutan,Sambutan,0,reguler,standard,0,17000
+MTR-1113,2.33,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-1073,3.77,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,17000
+MTR-1527,1.03,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-0223,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,0,15000
+MTR-0163,1.88,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-0089,3.39,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,17000
+MTR-1183,3.07,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-1484,3.6,Sambutan,Samarinda Kota,0,reguler,standard,0,17000
+MTR-1558,3.6,Sambutan,Samarinda Kota,0,reguler,standard,0,17000
+MTR-1696,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,0,15000
+MTR-1834,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,0,15000
+MTR-1584,1.97,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-1639,3.41,Sungai Pinang,Samarinda Utara,0,reguler,standard,0,17000
+MTR-0531,1.74,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-1503,3.34,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,17000
+MTR-1194,3.18,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,17000
+MTR-1558,3.6,Sambutan,Samarinda Kota,0,reguler,standard,0,17000
+MTR-0483,3.84,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-0249,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,0,15000
+MTR-0823,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,0,15000
+MTR-1558,3.6,Sambutan,Samarinda Kota,0,reguler,standard,0,17000
+MTR-0666,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-0495,2.33,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-0344,3.91,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,17000
+MTR-1058,1.92,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-1273,3.4,Samarinda Utara,Sungai Pinang,0,reguler,standard,0,17000
+MTR-1270,3.56,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,17000
+MTR-1994,3.08,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-0525,3.88,Sambutan,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-1580,2.37,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-1655,1.53,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-1113,2.33,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-0223,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,0,15000
+MTR-1381,3.57,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-0276,2.78,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-1426,3.84,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,17000
+MTR-1878,1.74,Samarinda Kota,Samarinda Kota,0,reguler,standard,0,15000
+MTR-0423,1.74,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-0165,1.64,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-0187,3.41,Sungai Pinang,Samarinda Utara,0,reguler,standard,0,17000
+MTR-0259,3.39,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,17000
+MTR-0147,2.35,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-1937,3.56,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,17000
+MTR-0289,1.0,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,15000
+MTR-0907,2.27,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-0481,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-0920,2.97,Samarinda Ilir,Sambutan,0,reguler,standard,0,15000
+MTR-1278,2.45,Samarinda Kota,Sambutan,0,reguler,standard,0,15000
+MTR-0083,2.38,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-1817,3.4,Samarinda Utara,Sungai Pinang,0,reguler,standard,0,17000
+MTR-1061,2.99,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,15000
+MTR-1626,2.49,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,15000
+MTR-1962,3.93,Samarinda Kota,Samarinda Kota,0,reguler,standard,0,17000
+MTR-1907,3.38,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,17000
+MTR-1994,3.08,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-0665,2.23,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-0907,2.27,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-1327,2.83,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,15000
+MTR-1986,0.86,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-0760,3.22,Sambutan,Sambutan,0,reguler,standard,0,17000
+MTR-1070,2.32,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-1367,2.26,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-1793,1.37,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-0499,1.2,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,15000
+MTR-1473,2.75,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-0702,3.41,Sungai Pinang,Samarinda Utara,0,reguler,standard,0,17000
+MTR-1116,3.62,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-0955,3.2,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,17000
+MTR-0841,1.42,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-0957,3.64,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,17000
+MTR-0481,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-0665,2.23,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-0819,2.58,Samarinda Kota,Samarinda Kota,0,reguler,standard,0,15000
+MTR-0460,3.04,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,17000
+MTR-0666,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-0320,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,0,15000
+MTR-1190,3.75,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-0020,2.98,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,15000
+MTR-0585,3.54,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,17000
+MTR-0060,3.82,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-0524,3.33,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,17000
+MTR-1062,2.35,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-1183,3.07,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-0921,1.35,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-1281,3.39,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-1260,3.12,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,17000
+MTR-1703,3.55,Sambutan,Sambutan,0,reguler,standard,0,17000
+MTR-1172,3.41,Sungai Pinang,Samarinda Utara,0,reguler,standard,0,17000
+MTR-0611,2.45,Samarinda Kota,Sambutan,0,reguler,standard,0,15000
+MTR-0803,2.18,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,15000
+MTR-1756,2.58,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-0896,2.35,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-1145,2.23,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-1403,3.23,Samarinda Kota,Samarinda Kota,0,reguler,standard,0,17000
+MTR-0249,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,0,15000
+MTR-1554,0.82,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-0090,3.41,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-0965,2.74,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-1190,3.75,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-0735,3.79,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,17000
+MTR-1256,1.87,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-0531,1.74,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-1473,2.75,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-0921,1.35,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-1095,1.17,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-1793,1.37,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-1020,3.2,Sambutan,Sambutan,0,reguler,standard,0,17000
+MTR-1149,3.39,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-1992,2.45,Samarinda Kota,Sambutan,0,reguler,standard,0,15000
+MTR-1342,3.53,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,17000
+MTR-0052,3.39,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-1893,2.83,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-0530,1.84,Sambutan,Sambutan,0,reguler,standard,0,15000
+MTR-0770,2.08,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-0164,3.79,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,17000
+MTR-0462,2.6,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-0187,3.41,Sungai Pinang,Samarinda Utara,0,reguler,standard,0,17000
+MTR-1070,2.32,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-0776,1.36,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-0292,3.78,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-0998,3.41,Sungai Pinang,Samarinda Utara,0,reguler,standard,0,17000
+MTR-0705,2.18,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,15000
+MTR-0708,3.6,Sambutan,Samarinda Kota,0,reguler,standard,0,17000
+MTR-0872,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,0,15000
+MTR-0745,2.22,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-0663,3.76,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-1926,1.49,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-0024,3.21,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,17000
+MTR-1511,3.99,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,17000
+MTR-0898,2.58,Sambutan,Sambutan,0,reguler,standard,0,15000
+MTR-1726,4.0,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,17000
+MTR-1400,0.96,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-1205,2.97,Samarinda Ilir,Sambutan,0,reguler,standard,0,15000
+MTR-1893,2.83,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-0920,2.97,Samarinda Ilir,Sambutan,0,reguler,standard,0,15000
+MTR-0288,2.35,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-0817,2.04,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-0585,3.54,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,17000
+MTR-1281,3.39,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-1599,2.37,Sambutan,Sambutan,0,reguler,standard,0,15000
+MTR-1858,2.68,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-1729,3.39,Samarinda Kota,Samarinda Kota,0,reguler,standard,0,17000
+MTR-0415,3.59,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,17000
+MTR-1913,2.58,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-1917,2.14,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-1637,1.37,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-0344,3.91,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,17000
+MTR-0682,2.35,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-0151,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-1824,3.88,Sambutan,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-1792,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-0257,3.2,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,17000
+MTR-0921,1.35,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-0060,3.82,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-0147,2.35,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-1962,3.93,Samarinda Kota,Samarinda Kota,0,reguler,standard,0,17000
+MTR-1696,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,0,15000
+MTR-0029,3.47,Samarinda Kota,Samarinda Kota,0,reguler,standard,0,17000
+MTR-1886,2.67,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,15000
+MTR-1129,3.16,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,17000
+MTR-0921,1.35,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-0169,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,0,15000
+MTR-1139,3.68,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,17000
+MTR-1112,3.53,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,17000
+MTR-1992,2.45,Samarinda Kota,Sambutan,0,reguler,standard,0,15000
+MTR-1293,3.46,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,17000
+MTR-1867,2.09,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-1541,3.18,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-1085,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-1058,1.92,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-1884,2.08,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-1867,2.09,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-0186,3.05,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,17000
+MTR-1815,2.35,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-1047,3.4,Samarinda Utara,Sungai Pinang,0,reguler,standard,0,17000
+MTR-0960,3.18,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,17000
+MTR-1243,2.22,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-1672,3.6,Sambutan,Samarinda Kota,0,reguler,standard,0,17000
+MTR-1238,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,0,15000
+MTR-1503,3.34,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,17000
+MTR-0965,2.74,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-1748,3.41,Sungai Pinang,Samarinda Utara,0,reguler,standard,0,17000
+MTR-0621,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,0,15000
+MTR-1377,2.99,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,15000
+MTR-1346,2.97,Samarinda Ilir,Sambutan,0,reguler,standard,0,15000
+MTR-0151,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-1098,1.74,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,15000
+MTR-0681,2.97,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-0977,1.73,Samarinda Kota,Samarinda Kota,0,reguler,standard,0,15000
+MTR-0201,2.97,Samarinda Ilir,Sambutan,0,reguler,standard,0,15000
+MTR-1258,3.38,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-0528,3.93,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,17000
+MTR-0865,3.75,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,17000
+MTR-1100,2.95,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-0209,3.14,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,17000
+MTR-1913,2.58,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-0832,3.41,Sungai Pinang,Samarinda Utara,0,reguler,standard,0,17000
+MTR-0937,2.81,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-0544,3.47,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-0537,3.31,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,17000
+MTR-0930,2.53,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-0974,2.97,Samarinda Ilir,Sambutan,0,reguler,standard,0,15000
+MTR-1920,1.74,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,15000
+MTR-1861,2.58,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-1741,3.88,Sambutan,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-1361,1.87,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-1699,3.4,Samarinda Utara,Sungai Pinang,0,reguler,standard,0,17000
+MTR-1843,2.78,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-1918,2.12,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,15000
+MTR-1884,2.08,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-1461,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-1749,3.33,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,17000
+MTR-1484,3.6,Sambutan,Samarinda Kota,0,reguler,standard,0,17000
+MTR-1098,1.74,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,15000
+MTR-0803,2.18,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,15000
+MTR-0990,2.74,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-0483,3.84,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-1615,3.79,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,17000
+MTR-1655,1.53,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-0460,3.04,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,17000
+MTR-1999,3.39,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-1089,3.06,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-0066,3.4,Samarinda Utara,Sungai Pinang,0,reguler,standard,0,17000
+MTR-0148,1.37,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-0131,1.35,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,15000
+MTR-1860,3.97,Sambutan,Sambutan,0,reguler,standard,0,17000
+MTR-1600,1.45,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,15000
+MTR-0325,1.26,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-1589,3.6,Sambutan,Samarinda Kota,0,reguler,standard,0,17000
+MTR-0019,1.98,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-1690,2.45,Samarinda Kota,Sambutan,0,reguler,standard,0,15000
+MTR-0745,2.22,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-1281,3.39,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-1631,1.87,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-1756,2.58,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-0978,2.08,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-1711,1.55,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-0665,2.23,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-1140,3.62,Samarinda Kota,Samarinda Kota,0,reguler,standard,0,17000
+MTR-0038,3.88,Sambutan,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-0448,3.18,Sambutan,Sambutan,0,reguler,standard,0,17000
+MTR-1748,3.41,Sungai Pinang,Samarinda Utara,0,reguler,standard,0,17000
+MTR-0499,1.2,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,15000
+MTR-1711,1.55,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-1408,3.88,Sambutan,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-0685,3.4,Samarinda Utara,Sungai Pinang,0,reguler,standard,0,17000
+MTR-0401,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-0525,3.88,Sambutan,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-0964,1.93,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-1463,1.53,Sambutan,Sambutan,0,reguler,standard,0,15000
+MTR-0763,3.47,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,17000
+MTR-1259,3.15,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,17000
+MTR-1746,2.36,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-1678,2.26,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-0871,3.6,Sambutan,Samarinda Kota,0,reguler,standard,0,17000
+MTR-1979,3.28,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,17000
+MTR-1658,3.81,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-0276,2.78,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-0691,3.59,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,17000
+MTR-1908,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,0,15000
+MTR-1600,1.45,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,15000
+MTR-0762,2.54,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-1875,3.73,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-0173,2.94,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-0344,3.91,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,17000
+MTR-0391,1.15,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-1860,3.97,Sambutan,Sambutan,0,reguler,standard,0,17000
+MTR-0248,3.47,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,17000
+MTR-0585,3.54,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,17000
+MTR-1686,0.96,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,15000
+MTR-1870,1.53,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-1140,3.62,Samarinda Kota,Samarinda Kota,0,reguler,standard,0,17000
+MTR-1447,1.65,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-1689,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,0,15000
+MTR-1367,2.26,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-1977,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,0,15000
+MTR-0992,3.41,Sungai Pinang,Samarinda Utara,0,reguler,standard,0,17000
+MTR-1190,3.75,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-0538,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,0,15000
+MTR-1092,2.13,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-1169,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-0054,1.2,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-0932,3.6,Sambutan,Samarinda Kota,0,reguler,standard,0,17000
+MTR-1362,3.6,Sambutan,Samarinda Kota,0,reguler,standard,0,17000
+MTR-1281,3.39,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-1834,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,0,15000
+MTR-0163,1.88,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-1134,2.73,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-1599,2.37,Sambutan,Sambutan,0,reguler,standard,0,15000
+MTR-0346,3.22,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-1262,4.0,Samarinda Kota,Samarinda Kota,0,reguler,standard,0,17000
+MTR-0457,3.88,Sambutan,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-1696,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,0,15000
+MTR-0524,3.33,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,17000
+MTR-1812,3.44,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,17000
+MTR-1073,3.77,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,17000
+MTR-1358,2.12,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-1713,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,0,15000
+MTR-0794,1.64,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-0124,1.39,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-1390,1.88,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,15000
+MTR-0800,3.59,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-0483,3.84,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-1639,3.41,Sungai Pinang,Samarinda Utara,0,reguler,standard,0,17000
+MTR-1427,2.98,Sambutan,Sambutan,0,reguler,standard,0,15000
+MTR-0306,3.01,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-1750,3.41,Sungai Pinang,Samarinda Utara,0,reguler,standard,0,17000
+MTR-1393,2.96,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,15000
+MTR-0624,3.16,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,17000
+MTR-0173,2.94,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-1730,3.41,Sungai Pinang,Samarinda Utara,0,reguler,standard,0,17000
+MTR-1032,3.41,Sungai Pinang,Samarinda Utara,0,reguler,standard,0,17000
+MTR-1129,3.16,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,17000
+MTR-0029,3.47,Samarinda Kota,Samarinda Kota,0,reguler,standard,0,17000
+MTR-1112,3.53,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,17000
+MTR-0067,2.23,Samarinda Kota,Samarinda Kota,0,reguler,standard,0,15000
+MTR-0594,2.63,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-1128,2.94,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-1651,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-1287,2.19,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-0296,3.88,Sambutan,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-0648,3.61,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,17000
+MTR-1395,2.78,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-0148,1.37,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-0031,2.87,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-1815,2.35,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-0337,2.45,Samarinda Kota,Sambutan,0,reguler,standard,0,15000
+MTR-1479,2.87,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-0669,3.59,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-0572,2.18,Samarinda Kota,Samarinda Kota,0,reguler,standard,0,15000
+MTR-1554,0.82,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-1893,2.83,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-1904,1.64,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-0928,3.87,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,17000
+MTR-0433,3.86,Sambutan,Sambutan,0,reguler,standard,0,17000
+MTR-1729,3.39,Samarinda Kota,Samarinda Kota,0,reguler,standard,0,17000
+MTR-1849,1.92,Samarinda Kota,Samarinda Kota,0,reguler,standard,0,15000
+MTR-0921,1.35,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-0755,2.31,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-0401,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-1073,3.77,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,17000
+MTR-0960,3.18,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,17000
+MTR-1361,1.87,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-0060,3.82,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-1732,1.74,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,15000
+MTR-0201,2.97,Samarinda Ilir,Sambutan,0,reguler,standard,0,15000
+MTR-1638,2.43,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,15000
+MTR-0182,3.22,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,17000
+MTR-1456,2.84,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-1586,3.4,Samarinda Utara,Sungai Pinang,0,reguler,standard,0,17000
+MTR-1767,1.9,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,15000
+MTR-1461,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-1730,3.41,Sungai Pinang,Samarinda Utara,0,reguler,standard,0,17000
+MTR-0947,3.6,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,17000
+MTR-1890,3.41,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,17000
+MTR-1977,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,0,15000
+MTR-1516,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,0,15000
+MTR-0284,3.57,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,17000
+MTR-1183,3.07,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-0691,3.59,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,17000
+MTR-1922,2.45,Samarinda Kota,Sambutan,0,reguler,standard,0,15000
+MTR-0360,3.59,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,17000
+MTR-1819,2.57,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-1584,1.97,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-1258,3.38,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-1745,3.56,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-0481,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-0391,1.15,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-0921,1.35,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-1516,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,0,15000
+MTR-1829,2.93,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-1960,2.17,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-1233,3.73,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,17000
+MTR-0137,2.45,Samarinda Kota,Sambutan,0,reguler,standard,0,15000
+MTR-0702,3.41,Sungai Pinang,Samarinda Utara,0,reguler,standard,0,17000
+MTR-0481,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-0012,2.37,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-1346,2.97,Samarinda Ilir,Sambutan,0,reguler,standard,0,15000
+MTR-1130,2.58,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-1648,3.52,Samarinda Kota,Samarinda Kota,0,reguler,standard,0,17000
+MTR-0814,3.16,Sambutan,Sambutan,0,reguler,standard,0,17000
+MTR-1388,2.83,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-0052,3.39,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-1362,3.6,Sambutan,Samarinda Kota,0,reguler,standard,0,17000
+MTR-1408,3.88,Sambutan,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-0454,2.88,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-1020,3.2,Sambutan,Sambutan,0,reguler,standard,0,17000
+MTR-1570,3.39,Samarinda Kota,Samarinda Kota,0,reguler,standard,0,17000
+MTR-1894,2.12,Samarinda Kota,Samarinda Kota,0,reguler,standard,0,15000
+MTR-0897,1.12,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-1254,1.53,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-1062,2.35,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-1590,3.88,Sambutan,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-1486,3.18,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,17000
+MTR-1112,3.53,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,17000
+MTR-1926,1.49,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-0394,3.77,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,17000
+MTR-1026,2.78,Sambutan,Sambutan,0,reguler,standard,0,15000
+MTR-0154,2.79,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-1750,3.41,Sungai Pinang,Samarinda Utara,0,reguler,standard,0,17000
+MTR-1618,1.62,Samarinda Kota,Samarinda Kota,0,reguler,standard,0,15000
+MTR-1748,3.41,Sungai Pinang,Samarinda Utara,0,reguler,standard,0,17000
+MTR-1408,3.88,Sambutan,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-0687,2.91,Sambutan,Sambutan,0,reguler,standard,0,15000
+MTR-0715,3.47,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,17000
+MTR-0146,3.41,Sungai Pinang,Samarinda Utara,0,reguler,standard,0,17000
+MTR-1223,1.47,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-0090,3.41,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-0790,3.33,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,17000
+MTR-0881,3.77,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,17000
+MTR-0512,3.18,Samarinda Kota,Samarinda Kota,0,reguler,standard,0,17000
+MTR-0024,3.21,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,17000
+MTR-1461,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-1209,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-1631,1.87,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-0907,2.27,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-0730,2.47,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-0182,3.22,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,17000
+MTR-1779,2.36,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-1422,1.98,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-0118,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-1468,3.75,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,17000
+MTR-1116,3.62,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-0284,3.57,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,17000
+MTR-0905,3.45,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-0703,3.9,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,17000
+MTR-0267,2.36,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-1877,1.44,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-1346,2.97,Samarinda Ilir,Sambutan,0,reguler,standard,0,15000
+MTR-1021,2.22,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-1099,1.9,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-0081,3.81,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,17000
+MTR-0154,2.79,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-0344,3.91,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,17000
+MTR-0525,3.88,Sambutan,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-1711,1.55,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-1907,3.38,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,17000
+MTR-0367,2.52,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-1265,2.45,Samarinda Kota,Sambutan,0,reguler,standard,0,15000
+MTR-0113,1.31,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-0496,3.96,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,17000
+MTR-1194,3.18,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,17000
+MTR-1347,3.05,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-1361,1.87,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-0820,1.77,Samarinda Kota,Samarinda Kota,0,reguler,standard,0,15000
+MTR-1139,3.68,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,17000
+MTR-0738,1.61,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-1732,1.74,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,15000
+MTR-0070,2.15,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-0038,3.88,Sambutan,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-0378,2.0,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-1711,1.55,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-0624,3.16,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,17000
+MTR-0865,3.75,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,17000
+MTR-0223,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,0,15000
+MTR-0081,3.81,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,17000
+MTR-1801,2.08,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-0408,2.77,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-0910,3.52,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,17000
+MTR-1878,1.74,Samarinda Kota,Samarinda Kota,0,reguler,standard,0,15000
+MTR-1241,1.33,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,15000
+MTR-1904,1.64,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-0735,3.79,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,17000
+MTR-1281,3.39,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-0312,2.83,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-0853,2.97,Samarinda Ilir,Sambutan,0,reguler,standard,0,15000
+MTR-0026,1.65,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-1860,3.97,Sambutan,Sambutan,0,reguler,standard,0,17000
+MTR-1183,3.07,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-1749,3.33,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,17000
+MTR-1567,1.93,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-0537,3.31,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,17000
+MTR-1116,3.62,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-0685,3.4,Samarinda Utara,Sungai Pinang,0,reguler,standard,0,17000
+MTR-1792,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-1058,1.92,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-1114,1.62,Sambutan,Sambutan,0,reguler,standard,0,15000
+MTR-1600,1.45,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,15000
+MTR-0544,3.47,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-1032,3.41,Sungai Pinang,Samarinda Utara,0,reguler,standard,0,17000
+MTR-0879,1.24,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-0902,3.82,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,17000
+MTR-0977,1.73,Samarinda Kota,Samarinda Kota,0,reguler,standard,0,15000
+MTR-1719,3.77,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,17000
+MTR-1792,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-0534,1.56,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-0193,2.78,Samarinda Utara,Samarinda Utara,0,reguler,standard,0,15000
+MTR-1347,3.05,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,0,17000
+MTR-1904,1.64,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-1128,2.94,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-0881,3.77,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,17000
+MTR-1551,3.4,Samarinda Utara,Sungai Pinang,0,reguler,standard,0,17000
+MTR-1325,2.97,Samarinda Ilir,Sambutan,0,reguler,standard,0,15000
+MTR-0263,2.58,Sambutan,Sambutan,0,reguler,standard,0,15000
+MTR-1329,2.13,Sambutan,Sambutan,0,reguler,standard,0,15000
+MTR-1105,1.35,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-0581,2.15,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,15000
+MTR-1278,2.45,Samarinda Kota,Sambutan,0,reguler,standard,0,15000
+MTR-0662,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-1030,3.63,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,17000
+MTR-1858,2.68,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-1112,3.53,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,17000
+MTR-0202,3.81,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,17000
+MTR-0858,3.06,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-1293,3.46,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,17000
+MTR-0459,1.39,Sungai Pinang,Sungai Pinang,0,reguler,standard,0,15000
+MTR-1522,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,0,15000
+MTR-0299,3.86,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,0,17000
+MTR-0231,1.93,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-1089,3.06,Palaran,Palaran,0,reguler,standard,0,17000
+MTR-0348,3.64,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,0,17000
+MTR-1527,1.03,Palaran,Palaran,0,reguler,standard,0,15000
+MTR-0741,1.97,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-0250,1.47,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,0,15000
+MTR-1954,1.65,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,0,15000
+MTR-0135,6.44,Samarinda Ulu,Sungai Kunjang,0,reguler,standard,0,23000
+MTR-0453,3.18,Palaran,Palaran,0,reguler,standard,1,23000
+MTR-0640,3.48,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,1,22000
+MTR-1969,5.97,Samarinda Ulu,Samarinda Kota,0,reguler,standard,0,21000
+MTR-1018,3.44,Samarinda Seberang,Samarinda Seberang,1,reguler,standard,0,22000
+MTR-1681,2.82,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,0,20000
+MTR-0135,6.44,Samarinda Ulu,Sungai Kunjang,0,reguler,standard,0,23000
+MTR-1868,3.45,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,0,22000
+MTR-1628,1.77,Samarinda Seberang,Samarinda Seberang,1,reguler,standard,0,20000
+MTR-0359,6.91,Samarinda Ulu,Samarinda Ilir,0,reguler,standard,0,23000
+MTR-0319,3.4,Samarinda Utara,Sungai Pinang,1,reguler,standard,0,22000
+MTR-0971,1.9,Sambutan,Sambutan,0,reguler,standard,1,20000
+MTR-0393,3.4,Samarinda Utara,Sungai Pinang,1,reguler,standard,0,22000
+MTR-1071,3.22,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,1,22000
+MTR-1267,3.61,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,23000
+MTR-1561,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-0380,2.48,Samarinda Kota,Samarinda Kota,0,urgent,standard,0,20000
+MTR-1213,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-1676,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-1514,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-1791,3.79,Samarinda Utara,Samarinda Utara,1,reguler,standard,0,22000
+MTR-0493,3.48,Palaran,Palaran,1,reguler,standard,0,22000
+MTR-0818,3.34,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,0,22000
+MTR-1176,2.15,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,0,20000
+MTR-0354,2.77,Samarinda Ulu,Samarinda Ulu,0,urgent,standard,0,23000
+MTR-0453,3.18,Palaran,Palaran,0,reguler,standard,1,23000
+MTR-0436,3.18,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,23000
+MTR-1123,6.44,Samarinda Ulu,Sungai Kunjang,0,reguler,standard,0,23000
+MTR-0576,2.38,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,23000
+MTR-1451,6.44,Samarinda Ulu,Sungai Kunjang,0,reguler,standard,0,23000
+MTR-1501,6.91,Samarinda Ulu,Samarinda Ilir,0,reguler,standard,0,23000
+MTR-0393,3.4,Samarinda Utara,Sungai Pinang,1,reguler,standard,0,22000
+MTR-1948,3.88,Sambutan,Samarinda Ilir,1,reguler,standard,0,22000
+MTR-1681,2.82,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,0,20000
+MTR-0925,3.4,Samarinda Utara,Sungai Pinang,1,reguler,standard,0,22000
+MTR-0455,5.97,Samarinda Ulu,Samarinda Kota,0,reguler,standard,0,21000
+MTR-1326,5.89,Samarinda Ilir,Sungai Pinang,0,reguler,standard,0,21000
+MTR-0944,0.95,Sungai Pinang,Sungai Pinang,0,reguler,standard,1,23000
+MTR-0667,5.97,Samarinda Ulu,Samarinda Kota,0,reguler,standard,0,21000
+MTR-0737,3.97,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,1,23000
+MTR-1261,0.94,Samarinda Kota,Samarinda Ilir,0,urgent,standard,0,21000
+MTR-1518,3.62,Samarinda Ulu,Samarinda Ulu,1,reguler,standard,0,22000
+MTR-1418,5.89,Samarinda Ilir,Sungai Pinang,0,reguler,standard,0,21000
+MTR-0868,6.44,Samarinda Ulu,Sungai Kunjang,0,reguler,standard,0,23000
+MTR-1844,0.93,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,1,21000
+MTR-0152,3.41,Sungai Pinang,Samarinda Utara,1,reguler,standard,0,22000
+MTR-1001,3.04,Samarinda Ulu,Samarinda Ulu,1,reguler,standard,0,22000
+MTR-0713,2.97,Samarinda Ilir,Sambutan,0,reguler,heavy,0,22000
+MTR-1771,2.68,Sungai Pinang,Sungai Pinang,1,reguler,standard,0,20000
+MTR-1383,2.34,Sambutan,Sambutan,0,reguler,standard,1,21000
+MTR-0316,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-1799,2.65,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,1,22000
+MTR-1738,2.97,Samarinda Ilir,Sambutan,1,reguler,standard,0,20000
+MTR-0377,2.35,Loa Janan Ilir,Loa Janan Ilir,0,reguler,heavy,0,20000
+MTR-0686,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-1782,3.86,Samarinda Utara,Samarinda Utara,1,reguler,standard,0,22000
+MTR-1620,6.06,Samarinda Ilir,Samarinda Ulu,0,reguler,standard,0,23000
+MTR-0453,3.18,Palaran,Palaran,0,reguler,standard,1,23000
+MTR-1628,1.77,Samarinda Seberang,Samarinda Seberang,1,reguler,standard,0,20000
+MTR-1832,0.94,Samarinda Ilir,Samarinda Kota,0,urgent,standard,0,23000
+MTR-0436,3.18,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,23000
+MTR-1051,1.31,Samarinda Utara,Samarinda Utara,0,reguler,standard,1,22000
+MTR-1239,2.74,Sungai Kunjang,Sungai Kunjang,1,reguler,standard,0,20000
+MTR-1653,3.64,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,0,22000
+MTR-1261,0.94,Samarinda Kota,Samarinda Ilir,0,urgent,standard,0,21000
+MTR-1965,2.65,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,1,23000
+MTR-0929,3.88,Sambutan,Samarinda Ilir,0,urgent,standard,0,23000
+MTR-1832,0.94,Samarinda Ilir,Samarinda Kota,0,urgent,standard,0,23000
+MTR-0354,2.77,Samarinda Ulu,Samarinda Ulu,0,urgent,standard,0,23000
+MTR-1724,3.83,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,22000
+MTR-0047,5.89,Samarinda Ilir,Sungai Pinang,0,reguler,standard,0,21000
+MTR-0822,6.91,Samarinda Ulu,Samarinda Ilir,0,reguler,standard,0,23000
+MTR-1031,2.45,Samarinda Kota,Sambutan,0,reguler,standard,1,20000
+MTR-1250,6.06,Samarinda Ilir,Samarinda Ulu,0,reguler,standard,0,23000
+MTR-0860,6.91,Samarinda Ulu,Samarinda Ilir,0,reguler,standard,0,23000
+MTR-0357,3.4,Samarinda Utara,Sungai Pinang,1,reguler,standard,0,22000
+MTR-1764,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-0892,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-0152,3.41,Sungai Pinang,Samarinda Utara,1,reguler,standard,0,22000
+MTR-1967,1.84,Sungai Pinang,Sungai Pinang,0,urgent,standard,0,21000
+MTR-1197,5.97,Samarinda Ulu,Samarinda Kota,0,reguler,standard,0,21000
+MTR-1842,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,1,20000
+MTR-1724,3.83,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,22000
+MTR-0352,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-1948,3.88,Sambutan,Samarinda Ilir,1,reguler,standard,0,22000
+MTR-0927,2.23,Samarinda Kota,Samarinda Kota,1,reguler,standard,0,20000
+MTR-1531,1.15,Palaran,Palaran,1,reguler,standard,0,20000
+MTR-0696,3.88,Sambutan,Samarinda Ilir,0,reguler,heavy,0,22000
+MTR-1944,1.35,Sambutan,Sambutan,0,reguler,standard,1,21000
+MTR-1769,3.41,Sungai Pinang,Samarinda Utara,1,reguler,standard,0,22000
+MTR-1253,1.56,Palaran,Palaran,1,reguler,standard,0,20000
+MTR-1081,3.88,Sambutan,Samarinda Ilir,1,reguler,standard,0,22000
+MTR-1226,2.6,Sungai Kunjang,Sungai Kunjang,1,reguler,standard,0,20000
+MTR-0007,2.12,Samarinda Ilir,Samarinda Ilir,0,urgent,standard,0,22000
+MTR-0868,6.44,Samarinda Ulu,Sungai Kunjang,0,reguler,standard,0,23000
+MTR-1839,1.62,Samarinda Ulu,Samarinda Ulu,0,reguler,heavy,0,22000
+MTR-0482,3.16,Palaran,Palaran,0,reguler,heavy,0,22000
+MTR-0393,3.4,Samarinda Utara,Sungai Pinang,1,reguler,standard,0,22000
+MTR-1597,5.89,Samarinda Ilir,Sungai Pinang,0,reguler,standard,0,21000
+MTR-1950,3.77,Samarinda Ilir,Samarinda Ilir,1,reguler,standard,0,22000
+MTR-1738,2.97,Samarinda Ilir,Sambutan,1,reguler,standard,0,20000
+MTR-1856,2.31,Sambutan,Sambutan,1,reguler,standard,0,20000
+MTR-0889,3.79,Sambutan,Sambutan,0,urgent,standard,0,23000
+MTR-0822,6.91,Samarinda Ulu,Samarinda Ilir,0,reguler,standard,0,23000
+MTR-1158,6.16,Sungai Pinang,Samarinda Kota,0,reguler,standard,0,23000
+MTR-0795,3.77,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,23000
+MTR-1764,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-1842,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,1,20000
+MTR-1640,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-0950,3.31,Samarinda Utara,Samarinda Utara,1,reguler,standard,0,22000
+MTR-0058,1.97,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,22000
+MTR-0590,2.13,Palaran,Palaran,0,reguler,standard,1,23000
+MTR-1842,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,1,20000
+MTR-1653,3.64,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,0,22000
+MTR-1392,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,heavy,0,21000
+MTR-0063,3.88,Sambutan,Samarinda Ilir,1,reguler,standard,0,22000
+MTR-1015,0.88,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,1,23000
+MTR-1236,6.44,Samarinda Ulu,Sungai Kunjang,0,reguler,standard,0,23000
+MTR-0077,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-0542,3.53,Sungai Pinang,Sungai Pinang,1,reguler,standard,0,22000
+MTR-0497,2.76,Sungai Kunjang,Sungai Kunjang,1,reguler,standard,0,20000
+MTR-1811,6.44,Samarinda Ulu,Sungai Kunjang,0,reguler,standard,0,23000
+MTR-0634,3.6,Sambutan,Samarinda Kota,0,reguler,standard,1,22000
+MTR-0751,3.24,Sambutan,Sambutan,1,reguler,standard,0,22000
+MTR-1176,2.15,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,0,20000
+MTR-0461,1.12,Samarinda Seberang,Samarinda Seberang,1,reguler,standard,0,20000
+MTR-1769,3.41,Sungai Pinang,Samarinda Utara,1,reguler,standard,0,22000
+MTR-0916,2.27,Samarinda Kota,Samarinda Kota,1,reguler,standard,0,20000
+MTR-0352,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-0195,3.57,Palaran,Palaran,0,urgent,standard,0,23000
+MTR-0377,2.35,Loa Janan Ilir,Loa Janan Ilir,0,reguler,heavy,0,20000
+MTR-0407,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,1,22000
+MTR-1842,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,1,20000
+MTR-0436,3.18,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,23000
+MTR-1978,5.97,Samarinda Ulu,Samarinda Kota,0,reguler,standard,0,21000
+MTR-0718,1.42,Palaran,Palaran,0,reguler,standard,1,20000
+MTR-0001,0.94,Samarinda Ilir,Samarinda Kota,1,reguler,standard,0,20000
+MTR-0598,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-1556,3.12,Palaran,Palaran,0,urgent,standard,0,23000
+MTR-0769,6.06,Samarinda Ilir,Samarinda Ulu,0,reguler,standard,0,23000
+MTR-1784,5.89,Samarinda Ilir,Sungai Pinang,0,reguler,standard,0,21000
+MTR-0807,3.4,Samarinda Utara,Sungai Pinang,1,reguler,standard,0,22000
+MTR-1978,5.97,Samarinda Ulu,Samarinda Kota,0,reguler,standard,0,21000
+MTR-1508,0.94,Samarinda Ilir,Samarinda Kota,0,urgent,standard,0,20000
+MTR-1226,2.6,Sungai Kunjang,Sungai Kunjang,1,reguler,standard,0,20000
+MTR-0971,1.9,Sambutan,Sambutan,0,reguler,standard,1,20000
+MTR-0542,3.53,Sungai Pinang,Sungai Pinang,1,reguler,standard,0,22000
+MTR-0058,1.97,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,22000
+MTR-0598,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-0478,0.93,Samarinda Seberang,Samarinda Seberang,0,reguler,heavy,0,22000
+MTR-1086,2.37,Samarinda Ilir,Samarinda Ilir,0,urgent,standard,0,20000
+MTR-0950,3.31,Samarinda Utara,Samarinda Utara,1,reguler,standard,0,22000
+MTR-1531,1.15,Palaran,Palaran,1,reguler,standard,0,20000
+MTR-1086,2.37,Samarinda Ilir,Samarinda Ilir,0,urgent,standard,0,20000
+MTR-0482,3.16,Palaran,Palaran,0,reguler,heavy,0,22000
+MTR-1086,2.37,Samarinda Ilir,Samarinda Ilir,0,urgent,standard,0,20000
+MTR-0152,3.41,Sungai Pinang,Samarinda Utara,1,reguler,standard,0,22000
+MTR-0497,2.76,Sungai Kunjang,Sungai Kunjang,1,reguler,standard,0,20000
+MTR-1086,2.37,Samarinda Ilir,Samarinda Ilir,0,urgent,standard,0,20000
+MTR-0713,2.97,Samarinda Ilir,Sambutan,0,reguler,heavy,0,22000
+MTR-1912,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-0136,3.88,Sambutan,Samarinda Ilir,1,reguler,standard,0,22000
+MTR-1771,2.68,Sungai Pinang,Sungai Pinang,1,reguler,standard,0,20000
+MTR-1288,0.94,Samarinda Ilir,Samarinda Kota,0,urgent,standard,0,22000
+MTR-1978,5.97,Samarinda Ulu,Samarinda Kota,0,reguler,standard,0,21000
+MTR-0366,6.91,Samarinda Ulu,Samarinda Ilir,0,reguler,standard,0,23000
+MTR-1912,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-1261,0.94,Samarinda Kota,Samarinda Ilir,0,urgent,standard,0,21000
+MTR-1226,2.6,Sungai Kunjang,Sungai Kunjang,1,reguler,standard,0,20000
+MTR-1738,2.97,Samarinda Ilir,Sambutan,1,reguler,standard,0,20000
+MTR-0542,3.53,Sungai Pinang,Sungai Pinang,1,reguler,standard,0,22000
+MTR-0769,6.06,Samarinda Ilir,Samarinda Ulu,0,reguler,standard,0,23000
+MTR-0940,3.0,Samarinda Ilir,Samarinda Ilir,0,urgent,standard,0,20000
+MTR-1320,2.93,Samarinda Ulu,Samarinda Ulu,0,urgent,standard,0,21000
+MTR-0970,3.04,Sungai Pinang,Sungai Pinang,0,urgent,standard,0,22000
+MTR-0399,3.6,Sambutan,Samarinda Kota,1,reguler,standard,0,22000
+MTR-1856,2.31,Sambutan,Sambutan,1,reguler,standard,0,20000
+MTR-1965,2.65,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,1,23000
+MTR-0310,6.91,Samarinda Ulu,Samarinda Ilir,0,reguler,standard,0,23000
+MTR-0769,6.06,Samarinda Ilir,Samarinda Ulu,0,reguler,standard,0,23000
+MTR-0714,5.97,Samarinda Ulu,Samarinda Kota,0,reguler,standard,0,21000
+MTR-1836,1.47,Palaran,Palaran,1,reguler,standard,0,20000
+MTR-1374,2.96,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,23000
+MTR-0927,2.23,Samarinda Kota,Samarinda Kota,1,reguler,standard,0,20000
+MTR-1235,3.88,Sambutan,Samarinda Ilir,0,reguler,standard,1,22000
+MTR-0497,2.76,Sungai Kunjang,Sungai Kunjang,1,reguler,standard,0,20000
+MTR-1556,3.12,Palaran,Palaran,0,urgent,standard,0,23000
+MTR-0376,6.16,Sungai Pinang,Samarinda Kota,0,reguler,standard,0,23000
+MTR-1832,0.94,Samarinda Ilir,Samarinda Kota,0,urgent,standard,0,23000
+MTR-1027,1.74,Sambutan,Sambutan,0,reguler,heavy,0,22000
+MTR-0376,6.16,Sungai Pinang,Samarinda Kota,0,reguler,standard,0,23000
+MTR-0356,2.65,Samarinda Seberang,Samarinda Seberang,1,reguler,standard,0,20000
+MTR-0407,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,1,22000
+MTR-0262,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-0860,6.91,Samarinda Ulu,Samarinda Ilir,0,reguler,standard,0,23000
+MTR-1295,3.23,Samarinda Ulu,Samarinda Ulu,0,urgent,standard,0,23000
+MTR-0854,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-1081,3.88,Sambutan,Samarinda Ilir,1,reguler,standard,0,22000
+MTR-0997,2.48,Samarinda Utara,Samarinda Utara,1,reguler,standard,0,20000
+MTR-1832,0.94,Samarinda Ilir,Samarinda Kota,0,urgent,standard,0,23000
+MTR-1836,1.47,Palaran,Palaran,1,reguler,standard,0,20000
+MTR-1375,2.97,Samarinda Ilir,Sambutan,0,reguler,standard,1,22000
+MTR-0471,6.91,Samarinda Ulu,Samarinda Ilir,0,reguler,standard,0,23000
+MTR-0713,2.97,Samarinda Ilir,Sambutan,0,reguler,heavy,0,22000
+MTR-0842,1.91,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,0,20000
+MTR-1996,3.04,Palaran,Palaran,1,reguler,standard,0,22000
+MTR-0963,1.35,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,0,20000
+MTR-0542,3.53,Sungai Pinang,Sungai Pinang,1,reguler,standard,0,22000
+MTR-1250,6.06,Samarinda Ilir,Samarinda Ulu,0,reguler,standard,0,23000
+MTR-0598,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-1081,3.88,Sambutan,Samarinda Ilir,1,reguler,standard,0,22000
+MTR-1027,1.74,Sambutan,Sambutan,0,reguler,heavy,0,22000
+MTR-1239,2.74,Sungai Kunjang,Sungai Kunjang,1,reguler,standard,0,20000
+MTR-0393,3.4,Samarinda Utara,Sungai Pinang,1,reguler,standard,0,22000
+MTR-0971,1.9,Sambutan,Sambutan,0,reguler,standard,1,20000
+MTR-1771,2.68,Sungai Pinang,Sungai Pinang,1,reguler,standard,0,20000
+MTR-0237,3.23,Samarinda Seberang,Samarinda Seberang,1,reguler,standard,0,22000
+MTR-1213,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-0001,0.94,Samarinda Ilir,Samarinda Kota,1,reguler,standard,0,20000
+MTR-1490,3.4,Samarinda Utara,Sungai Pinang,0,urgent,standard,0,23000
+MTR-1086,2.37,Samarinda Ilir,Samarinda Ilir,0,urgent,standard,0,20000
+MTR-1874,3.73,Sambutan,Sambutan,0,urgent,standard,0,22000
+MTR-0842,1.91,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,0,20000
+MTR-1839,1.62,Samarinda Ulu,Samarinda Ulu,0,reguler,heavy,0,22000
+MTR-1375,2.97,Samarinda Ilir,Sambutan,0,reguler,standard,1,22000
+MTR-1081,3.88,Sambutan,Samarinda Ilir,1,reguler,standard,0,22000
+MTR-0912,3.2,Sungai Kunjang,Sungai Kunjang,1,reguler,standard,0,22000
+MTR-1747,3.73,Palaran,Palaran,0,reguler,standard,1,23000
+MTR-1967,1.84,Sungai Pinang,Sungai Pinang,0,urgent,standard,0,21000
+MTR-1239,2.74,Sungai Kunjang,Sungai Kunjang,1,reguler,standard,0,20000
+MTR-1175,3.67,Sambutan,Sambutan,0,urgent,standard,0,22000
+MTR-1213,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-1847,1.74,Palaran,Palaran,0,urgent,standard,0,22000
+MTR-0380,2.48,Samarinda Kota,Samarinda Kota,0,urgent,standard,0,20000
+MTR-1948,3.88,Sambutan,Samarinda Ilir,1,reguler,standard,0,22000
+MTR-1956,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-0407,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,1,22000
+MTR-0696,3.88,Sambutan,Samarinda Ilir,0,reguler,heavy,0,22000
+MTR-1592,3.06,Palaran,Palaran,0,urgent,standard,0,22000
+MTR-1676,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-0353,5.97,Samarinda Ulu,Samarinda Kota,0,reguler,standard,0,21000
+MTR-0653,1.97,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,22000
+MTR-1240,5.89,Samarinda Ilir,Sungai Pinang,0,reguler,standard,0,21000
+MTR-1274,3.44,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,0,22000
+MTR-0576,2.38,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,23000
+MTR-1418,5.89,Samarinda Ilir,Sungai Pinang,0,reguler,standard,0,21000
+MTR-1349,3.14,Sambutan,Sambutan,1,reguler,standard,0,22000
+MTR-1636,6.44,Samarinda Ulu,Sungai Kunjang,0,reguler,standard,0,23000
+MTR-0380,2.48,Samarinda Kota,Samarinda Kota,0,urgent,standard,0,20000
+MTR-1374,2.96,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,23000
+MTR-1027,1.74,Sambutan,Sambutan,0,reguler,heavy,0,22000
+MTR-1539,3.37,Samarinda Ulu,Samarinda Ulu,1,reguler,standard,0,22000
+MTR-0868,6.44,Samarinda Ulu,Sungai Kunjang,0,reguler,standard,0,23000
+MTR-1561,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-0493,3.48,Palaran,Palaran,1,reguler,standard,0,22000
+MTR-1547,3.38,Sungai Kunjang,Sungai Kunjang,0,urgent,standard,0,22000
+MTR-1226,2.6,Sungai Kunjang,Sungai Kunjang,1,reguler,standard,0,20000
+MTR-0136,3.88,Sambutan,Samarinda Ilir,1,reguler,standard,0,22000
+MTR-0653,1.97,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,22000
+MTR-0850,2.67,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,23000
+MTR-0139,1.0,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,0,20000
+MTR-1081,3.88,Sambutan,Samarinda Ilir,1,reguler,standard,0,22000
+MTR-0598,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-0963,1.35,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,0,20000
+MTR-1965,2.65,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,1,23000
+MTR-0196,2.23,Sungai Pinang,Sungai Pinang,1,reguler,standard,0,20000
+MTR-1384,6.16,Sungai Pinang,Samarinda Kota,0,reguler,standard,0,23000
+MTR-1081,3.88,Sambutan,Samarinda Ilir,1,reguler,standard,0,22000
+MTR-0354,2.77,Samarinda Ulu,Samarinda Ulu,0,urgent,standard,0,23000
+MTR-0001,0.94,Samarinda Ilir,Samarinda Kota,1,reguler,standard,0,20000
+MTR-1799,2.65,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,1,22000
+MTR-1514,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-1213,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-0270,1.61,Sungai Pinang,Sungai Pinang,0,urgent,standard,0,23000
+MTR-0407,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,1,22000
+MTR-0132,5.97,Samarinda Ulu,Samarinda Kota,0,reguler,standard,0,21000
+MTR-1052,3.86,Sungai Pinang,Sungai Pinang,1,reguler,standard,0,22000
+MTR-1771,2.68,Sungai Pinang,Sungai Pinang,1,reguler,standard,0,20000
+MTR-1788,2.42,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,23000
+MTR-0358,2.13,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,1,23000
+MTR-1965,2.65,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,1,23000
+MTR-0599,3.88,Sungai Pinang,Sungai Pinang,0,reguler,standard,1,23000
+MTR-0854,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-0592,2.6,Sungai Kunjang,Sungai Kunjang,1,reguler,standard,0,20000
+MTR-1291,3.5,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,23000
+MTR-1952,2.96,Samarinda Utara,Samarinda Utara,0,reguler,standard,1,20000
+MTR-1874,3.73,Sambutan,Sambutan,0,urgent,standard,0,22000
+MTR-1523,6.06,Samarinda Ilir,Samarinda Ulu,0,reguler,standard,0,23000
+MTR-1592,3.06,Palaran,Palaran,0,urgent,standard,0,22000
+MTR-0262,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-1176,2.15,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,0,20000
+MTR-0940,3.0,Samarinda Ilir,Samarinda Ilir,0,urgent,standard,0,20000
+MTR-1094,2.01,Samarinda Seberang,Samarinda Seberang,0,reguler,heavy,0,22000
+MTR-0077,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-1236,6.44,Samarinda Ulu,Sungai Kunjang,0,reguler,standard,0,23000
+MTR-1649,3.09,Samarinda Kota,Samarinda Kota,0,urgent,standard,0,22000
+MTR-1345,1.53,Samarinda Ilir,Samarinda Ilir,1,reguler,standard,0,20000
+MTR-1418,5.89,Samarinda Ilir,Sungai Pinang,0,reguler,standard,0,21000
+MTR-0670,2.83,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,0,20000
+MTR-1392,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,heavy,0,21000
+MTR-1518,3.62,Samarinda Ulu,Samarinda Ulu,1,reguler,standard,0,22000
+MTR-1628,1.77,Samarinda Seberang,Samarinda Seberang,1,reguler,standard,0,20000
+MTR-0576,2.38,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,23000
+MTR-0912,3.2,Sungai Kunjang,Sungai Kunjang,1,reguler,standard,0,22000
+MTR-0339,6.16,Sungai Pinang,Samarinda Kota,0,reguler,standard,0,23000
+MTR-1764,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-0436,3.18,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,23000
+MTR-0612,2.47,Sungai Kunjang,Sungai Kunjang,0,urgent,standard,0,20000
+MTR-1071,3.22,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,1,22000
+MTR-1788,2.42,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,23000
+MTR-0478,0.93,Samarinda Seberang,Samarinda Seberang,0,reguler,heavy,0,22000
+MTR-1176,2.15,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,0,20000
+MTR-0453,3.18,Palaran,Palaran,0,reguler,standard,1,23000
+MTR-1771,2.68,Sungai Pinang,Sungai Pinang,1,reguler,standard,0,20000
+MTR-0482,3.16,Palaran,Palaran,0,reguler,heavy,0,22000
+MTR-1418,5.89,Samarinda Ilir,Sungai Pinang,0,reguler,standard,0,21000
+MTR-1261,0.94,Samarinda Kota,Samarinda Ilir,0,urgent,standard,0,21000
+MTR-0471,6.91,Samarinda Ulu,Samarinda Ilir,0,reguler,standard,0,23000
+MTR-0195,3.57,Palaran,Palaran,0,urgent,standard,0,23000
+MTR-1950,3.77,Samarinda Ilir,Samarinda Ilir,1,reguler,standard,0,22000
+MTR-0135,6.44,Samarinda Ulu,Sungai Kunjang,0,reguler,standard,0,23000
+MTR-0451,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,1,23000
+MTR-0783,0.94,Samarinda Ilir,Samarinda Kota,0,urgent,standard,0,22000
+MTR-0775,1.45,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,23000
+MTR-1836,1.47,Palaran,Palaran,1,reguler,standard,0,20000
+MTR-1212,3.4,Samarinda Utara,Sungai Pinang,1,reguler,standard,0,22000
+MTR-1235,3.88,Sambutan,Samarinda Ilir,0,reguler,standard,1,22000
+MTR-1383,2.34,Sambutan,Sambutan,0,reguler,standard,1,21000
+MTR-0653,1.97,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,22000
+MTR-1027,1.74,Sambutan,Sambutan,0,reguler,heavy,0,22000
+MTR-0208,1.71,Sungai Pinang,Sungai Pinang,0,urgent,standard,0,20000
+MTR-0237,3.23,Samarinda Seberang,Samarinda Seberang,1,reguler,standard,0,22000
+MTR-1232,2.31,Sungai Pinang,Sungai Pinang,0,urgent,standard,0,22000
+MTR-1518,3.62,Samarinda Ulu,Samarinda Ulu,1,reguler,standard,0,22000
+MTR-1788,2.42,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,23000
+MTR-0072,6.06,Samarinda Ilir,Samarinda Ulu,0,reguler,standard,0,23000
+MTR-1714,2.16,Samarinda Utara,Samarinda Utara,0,urgent,standard,0,21000
+MTR-0477,0.94,Samarinda Kota,Samarinda Ilir,0,urgent,standard,0,22000
+MTR-0592,2.6,Sungai Kunjang,Sungai Kunjang,1,reguler,standard,0,20000
+MTR-0860,6.91,Samarinda Ulu,Samarinda Ilir,0,reguler,standard,0,23000
+MTR-1788,2.42,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,23000
+MTR-1868,3.45,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,0,22000
+MTR-1940,2.28,Palaran,Palaran,0,urgent,standard,0,23000
+MTR-0484,6.44,Samarinda Ulu,Sungai Kunjang,0,reguler,standard,0,23000
+MTR-0058,1.97,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,22000
+MTR-0366,6.91,Samarinda Ulu,Samarinda Ilir,0,reguler,standard,0,23000
+MTR-1102,3.63,Sungai Pinang,Sungai Pinang,1,reguler,standard,0,22000
+MTR-1944,1.35,Sambutan,Sambutan,0,reguler,standard,1,21000
+MTR-1326,5.89,Samarinda Ilir,Sungai Pinang,0,reguler,standard,0,21000
+MTR-1653,3.64,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,0,22000
+MTR-0185,2.36,Samarinda Utara,Samarinda Utara,1,reguler,standard,0,20000
+MTR-1018,3.44,Samarinda Seberang,Samarinda Seberang,1,reguler,standard,0,22000
+MTR-1561,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-1981,1.42,Samarinda Ulu,Samarinda Ulu,0,urgent,standard,0,20000
+MTR-0502,0.94,Samarinda Ilir,Samarinda Kota,0,urgent,standard,0,21000
+MTR-0940,3.0,Samarinda Ilir,Samarinda Ilir,0,urgent,standard,0,20000
+MTR-0999,2.47,Samarinda Ulu,Samarinda Ulu,0,urgent,standard,0,20000
+MTR-1148,3.16,Samarinda Kota,Samarinda Kota,0,reguler,heavy,0,23000
+MTR-1836,1.47,Palaran,Palaran,1,reguler,standard,0,20000
+MTR-0634,3.6,Sambutan,Samarinda Kota,0,reguler,standard,1,22000
+MTR-0742,3.41,Sungai Pinang,Samarinda Utara,0,urgent,standard,0,23000
+MTR-0136,3.88,Sambutan,Samarinda Ilir,1,reguler,standard,0,22000
+MTR-1981,1.42,Samarinda Ulu,Samarinda Ulu,0,urgent,standard,0,20000
+MTR-0775,1.45,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,23000
+MTR-0555,6.91,Samarinda Ulu,Samarinda Ilir,0,reguler,standard,0,23000
+MTR-0353,5.97,Samarinda Ulu,Samarinda Kota,0,reguler,standard,0,21000
+MTR-0333,2.97,Samarinda Ilir,Sambutan,0,urgent,standard,0,21000
+MTR-1738,2.97,Samarinda Ilir,Sambutan,1,reguler,standard,0,20000
+MTR-0262,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-0319,3.4,Samarinda Utara,Sungai Pinang,1,reguler,standard,0,22000
+MTR-0842,1.91,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,0,20000
+MTR-0590,2.13,Palaran,Palaran,0,reguler,standard,1,23000
+MTR-1252,2.54,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,22000
+MTR-1544,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-1929,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-1523,6.06,Samarinda Ilir,Samarinda Ulu,0,reguler,standard,0,23000
+MTR-0319,3.4,Samarinda Utara,Sungai Pinang,1,reguler,standard,0,22000
+MTR-0478,0.93,Samarinda Seberang,Samarinda Seberang,0,reguler,heavy,0,22000
+MTR-1052,3.86,Sungai Pinang,Sungai Pinang,1,reguler,standard,0,22000
+MTR-1544,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-1027,1.74,Sambutan,Sambutan,0,reguler,heavy,0,22000
+MTR-0058,1.97,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,22000
+MTR-1597,5.89,Samarinda Ilir,Sungai Pinang,0,reguler,standard,0,21000
+MTR-1539,3.37,Samarinda Ulu,Samarinda Ulu,1,reguler,standard,0,22000
+MTR-1532,3.4,Samarinda Utara,Sungai Pinang,1,reguler,standard,0,22000
+MTR-1965,2.65,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,1,23000
+MTR-0940,3.0,Samarinda Ilir,Samarinda Ilir,0,urgent,standard,0,20000
+MTR-1267,3.61,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,23000
+MTR-0542,3.53,Sungai Pinang,Sungai Pinang,1,reguler,standard,0,22000
+MTR-0971,1.9,Sambutan,Sambutan,0,reguler,standard,1,20000
+MTR-0084,3.39,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,0,22000
+MTR-1967,1.84,Sungai Pinang,Sungai Pinang,0,urgent,standard,0,21000
+MTR-0696,3.88,Sambutan,Samarinda Ilir,0,reguler,heavy,0,22000
+MTR-0795,3.77,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,23000
+MTR-0482,3.16,Palaran,Palaran,0,reguler,heavy,0,22000
+MTR-1531,1.15,Palaran,Palaran,1,reguler,standard,0,20000
+MTR-1031,2.45,Samarinda Kota,Sambutan,0,reguler,standard,1,20000
+MTR-1534,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-0290,6.06,Samarinda Ilir,Samarinda Ulu,0,reguler,standard,0,23000
+MTR-0377,2.35,Loa Janan Ilir,Loa Janan Ilir,0,reguler,heavy,0,20000
+MTR-0410,3.78,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,22000
+MTR-1384,6.16,Sungai Pinang,Samarinda Kota,0,reguler,standard,0,23000
+MTR-1514,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-0667,5.97,Samarinda Ulu,Samarinda Kota,0,reguler,standard,0,21000
+MTR-0868,6.44,Samarinda Ulu,Sungai Kunjang,0,reguler,standard,0,23000
+MTR-1628,1.77,Samarinda Seberang,Samarinda Seberang,1,reguler,standard,0,20000
+MTR-0100,2.45,Samarinda Kota,Sambutan,1,reguler,standard,0,20000
+MTR-1418,5.89,Samarinda Ilir,Sungai Pinang,0,reguler,standard,0,21000
+MTR-1859,3.22,Samarinda Ilir,Samarinda Ilir,1,reguler,standard,0,22000
+MTR-0100,2.45,Samarinda Kota,Sambutan,1,reguler,standard,0,20000
+MTR-1840,1.85,Samarinda Utara,Samarinda Utara,0,reguler,heavy,0,20000
+MTR-0444,1.53,Palaran,Palaran,1,reguler,standard,0,20000
+MTR-0451,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,1,23000
+MTR-0599,3.88,Sungai Pinang,Sungai Pinang,0,reguler,standard,1,23000
+MTR-1490,3.4,Samarinda Utara,Sungai Pinang,0,urgent,standard,0,23000
+MTR-0929,3.88,Sambutan,Samarinda Ilir,0,urgent,standard,0,23000
+MTR-0380,2.48,Samarinda Kota,Samarinda Kota,0,urgent,standard,0,20000
+MTR-0908,5.97,Samarinda Ulu,Samarinda Kota,0,reguler,standard,0,21000
+MTR-1376,3.61,Samarinda Utara,Samarinda Utara,1,reguler,standard,0,22000
+MTR-1561,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-1839,1.62,Samarinda Ulu,Samarinda Ulu,0,reguler,heavy,0,22000
+MTR-0958,0.94,Samarinda Kota,Samarinda Ilir,1,reguler,standard,0,20000
+MTR-1081,3.88,Sambutan,Samarinda Ilir,1,reguler,standard,0,22000
+MTR-1236,6.44,Samarinda Ulu,Sungai Kunjang,0,reguler,standard,0,23000
+MTR-0058,1.97,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,22000
+MTR-0971,1.9,Sambutan,Sambutan,0,reguler,standard,1,20000
+MTR-0854,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-0436,3.18,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,23000
+MTR-1288,0.94,Samarinda Ilir,Samarinda Kota,0,urgent,standard,0,22000
+MTR-0963,1.35,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,0,20000
+MTR-1531,1.15,Palaran,Palaran,1,reguler,standard,0,20000
+MTR-1768,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-0077,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-0477,0.94,Samarinda Kota,Samarinda Ilir,0,urgent,standard,0,22000
+MTR-0929,3.88,Sambutan,Samarinda Ilir,0,urgent,standard,0,23000
+MTR-1952,2.96,Samarinda Utara,Samarinda Utara,0,reguler,standard,1,20000
+MTR-1769,3.41,Sungai Pinang,Samarinda Utara,1,reguler,standard,0,22000
+MTR-0487,3.28,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,0,22000
+MTR-0929,3.88,Sambutan,Samarinda Ilir,0,urgent,standard,0,23000
+MTR-0497,2.76,Sungai Kunjang,Sungai Kunjang,1,reguler,standard,0,20000
+MTR-1643,2.91,Palaran,Palaran,1,reguler,standard,0,20000
+MTR-0958,0.94,Samarinda Kota,Samarinda Ilir,1,reguler,standard,0,20000
+MTR-0319,3.4,Samarinda Utara,Sungai Pinang,1,reguler,standard,0,22000
+MTR-0598,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-0999,2.47,Samarinda Ulu,Samarinda Ulu,0,urgent,standard,0,20000
+MTR-0737,3.97,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,1,23000
+MTR-1844,0.93,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,1,21000
+MTR-1052,3.86,Sungai Pinang,Sungai Pinang,1,reguler,standard,0,22000
+MTR-0950,3.31,Samarinda Utara,Samarinda Utara,1,reguler,standard,0,22000
+MTR-1836,1.47,Palaran,Palaran,1,reguler,standard,0,20000
+MTR-1981,1.42,Samarinda Ulu,Samarinda Ulu,0,urgent,standard,0,20000
+MTR-1081,3.88,Sambutan,Samarinda Ilir,1,reguler,standard,0,22000
+MTR-1216,1.45,Samarinda Kota,Samarinda Kota,1,reguler,standard,0,20000
+MTR-1261,0.94,Samarinda Kota,Samarinda Ilir,0,urgent,standard,0,21000
+MTR-0854,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-1836,1.47,Palaran,Palaran,1,reguler,standard,0,20000
+MTR-1356,3.31,Sungai Pinang,Sungai Pinang,1,reguler,standard,0,22000
+MTR-0262,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-0430,6.44,Samarinda Ulu,Sungai Kunjang,0,reguler,standard,0,23000
+MTR-0196,2.23,Sungai Pinang,Sungai Pinang,1,reguler,standard,0,20000
+MTR-1158,6.16,Sungai Pinang,Samarinda Kota,0,reguler,standard,0,23000
+MTR-0339,6.16,Sungai Pinang,Samarinda Kota,0,reguler,standard,0,23000
+MTR-1052,3.86,Sungai Pinang,Sungai Pinang,1,reguler,standard,0,22000
+MTR-1868,3.45,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,0,22000
+MTR-0255,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,1,21000
+MTR-1967,1.84,Sungai Pinang,Sungai Pinang,0,urgent,standard,0,21000
+MTR-1628,1.77,Samarinda Seberang,Samarinda Seberang,1,reguler,standard,0,20000
+MTR-0548,3.41,Sungai Pinang,Samarinda Utara,1,reguler,standard,0,22000
+MTR-0236,1.87,Samarinda Seberang,Samarinda Seberang,1,reguler,standard,0,20000
+MTR-0987,6.16,Sungai Pinang,Samarinda Kota,0,reguler,standard,0,23000
+MTR-0484,6.44,Samarinda Ulu,Sungai Kunjang,0,reguler,standard,0,23000
+MTR-0999,2.47,Samarinda Ulu,Samarinda Ulu,0,urgent,standard,0,20000
+MTR-1250,6.06,Samarinda Ilir,Samarinda Ulu,0,reguler,standard,0,23000
+MTR-0315,1.55,Sambutan,Sambutan,0,reguler,heavy,0,23000
+MTR-1514,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-1274,3.44,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,0,22000
+MTR-0586,3.6,Sambutan,Samarinda Kota,1,reguler,standard,0,22000
+MTR-0358,2.13,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,1,23000
+MTR-0668,5.89,Samarinda Ilir,Sungai Pinang,0,reguler,standard,0,21000
+MTR-1534,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-1176,2.15,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,0,20000
+MTR-1868,3.45,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,0,22000
+MTR-1747,3.73,Palaran,Palaran,0,reguler,standard,1,23000
+MTR-1950,3.77,Samarinda Ilir,Samarinda Ilir,1,reguler,standard,0,22000
+MTR-1015,0.88,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,1,23000
+MTR-0807,3.4,Samarinda Utara,Sungai Pinang,1,reguler,standard,0,22000
+MTR-0357,3.4,Samarinda Utara,Sungai Pinang,1,reguler,standard,0,22000
+MTR-0208,1.71,Sungai Pinang,Sungai Pinang,0,urgent,standard,0,20000
+MTR-0929,3.88,Sambutan,Samarinda Ilir,0,urgent,standard,0,23000
+MTR-0332,3.0,Samarinda Utara,Samarinda Utara,1,reguler,standard,0,20000
+MTR-0122,1.3,Sambutan,Sambutan,0,urgent,standard,0,22000
+MTR-1832,0.94,Samarinda Ilir,Samarinda Kota,0,urgent,standard,0,23000
+MTR-1232,2.31,Sungai Pinang,Sungai Pinang,0,urgent,standard,0,22000
+MTR-1664,3.54,Samarinda Ulu,Samarinda Ulu,1,reguler,standard,0,22000
+MTR-0925,3.4,Samarinda Utara,Sungai Pinang,1,reguler,standard,0,22000
+MTR-0562,3.7,Sungai Kunjang,Sungai Kunjang,0,urgent,standard,0,23000
+MTR-1782,3.86,Samarinda Utara,Samarinda Utara,1,reguler,standard,0,22000
+MTR-1643,2.91,Palaran,Palaran,1,reguler,standard,0,20000
+MTR-0262,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-0366,6.91,Samarinda Ulu,Samarinda Ilir,0,reguler,standard,0,23000
+MTR-1649,3.09,Samarinda Kota,Samarinda Kota,0,urgent,standard,0,22000
+MTR-0668,5.89,Samarinda Ilir,Sungai Pinang,0,reguler,standard,0,21000
+MTR-0667,5.97,Samarinda Ulu,Samarinda Kota,0,reguler,standard,0,21000
+MTR-0136,3.88,Sambutan,Samarinda Ilir,1,reguler,standard,0,22000
+MTR-0366,6.91,Samarinda Ulu,Samarinda Ilir,0,reguler,standard,0,23000
+MTR-1788,2.42,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,23000
+MTR-0376,6.16,Sungai Pinang,Samarinda Kota,0,reguler,standard,0,23000
+MTR-1940,2.28,Palaran,Palaran,0,urgent,standard,0,23000
+MTR-0436,3.18,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,23000
+MTR-1799,2.65,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,1,22000
+MTR-1714,2.16,Samarinda Utara,Samarinda Utara,0,urgent,standard,0,21000
+MTR-0916,2.27,Samarinda Kota,Samarinda Kota,1,reguler,standard,0,20000
+MTR-1788,2.42,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,23000
+MTR-0377,2.35,Loa Janan Ilir,Loa Janan Ilir,0,reguler,heavy,0,20000
+MTR-1649,3.09,Samarinda Kota,Samarinda Kota,0,urgent,standard,0,22000
+MTR-0542,3.53,Sungai Pinang,Sungai Pinang,1,reguler,standard,0,22000
+MTR-1649,3.09,Samarinda Kota,Samarinda Kota,0,urgent,standard,0,22000
+MTR-1923,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-1563,3.24,Sungai Kunjang,Sungai Kunjang,0,urgent,standard,0,22000
+MTR-1051,1.31,Samarinda Utara,Samarinda Utara,0,reguler,standard,1,22000
+MTR-1320,2.93,Samarinda Ulu,Samarinda Ulu,0,urgent,standard,0,21000
+MTR-1832,0.94,Samarinda Ilir,Samarinda Kota,0,urgent,standard,0,23000
+MTR-0072,6.06,Samarinda Ilir,Samarinda Ulu,0,reguler,standard,0,23000
+MTR-1376,3.61,Samarinda Utara,Samarinda Utara,1,reguler,standard,0,22000
+MTR-1839,1.62,Samarinda Ulu,Samarinda Ulu,0,reguler,heavy,0,22000
+MTR-1027,1.74,Sambutan,Sambutan,0,reguler,heavy,0,22000
+MTR-1345,1.53,Samarinda Ilir,Samarinda Ilir,1,reguler,standard,0,20000
+MTR-0775,1.45,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,23000
+MTR-0598,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-0944,0.95,Sungai Pinang,Sungai Pinang,0,reguler,standard,1,23000
+MTR-1392,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,heavy,0,21000
+MTR-1940,2.28,Palaran,Palaran,0,urgent,standard,0,23000
+MTR-1771,2.68,Sungai Pinang,Sungai Pinang,1,reguler,standard,0,20000
+MTR-1556,3.12,Palaran,Palaran,0,urgent,standard,0,23000
+MTR-1836,1.47,Palaran,Palaran,1,reguler,standard,0,20000
+MTR-0410,3.78,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,22000
+MTR-1288,0.94,Samarinda Ilir,Samarinda Kota,0,urgent,standard,0,22000
+MTR-0185,2.36,Samarinda Utara,Samarinda Utara,1,reguler,standard,0,20000
+MTR-1656,3.24,Samarinda Seberang,Samarinda Seberang,1,reguler,standard,0,22000
+MTR-1067,3.45,Sungai Kunjang,Sungai Kunjang,1,reguler,standard,0,22000
+MTR-1868,3.45,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,0,22000
+MTR-1376,3.61,Samarinda Utara,Samarinda Utara,1,reguler,standard,0,22000
+MTR-0100,2.45,Samarinda Kota,Sambutan,1,reguler,standard,0,20000
+MTR-0357,3.4,Samarinda Utara,Sungai Pinang,1,reguler,standard,0,22000
+MTR-0339,6.16,Sungai Pinang,Samarinda Kota,0,reguler,standard,0,23000
+MTR-0084,3.39,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,0,22000
+MTR-0352,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-0136,3.88,Sambutan,Samarinda Ilir,1,reguler,standard,0,22000
+MTR-1724,3.83,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,22000
+MTR-0859,2.8,Sungai Kunjang,Sungai Kunjang,0,reguler,heavy,0,22000
+MTR-1561,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-0208,1.71,Sungai Pinang,Sungai Pinang,0,urgent,standard,0,20000
+MTR-0927,2.23,Samarinda Kota,Samarinda Kota,1,reguler,standard,0,20000
+MTR-0839,5.97,Samarinda Ulu,Samarinda Kota,0,reguler,standard,0,21000
+MTR-0136,3.88,Sambutan,Samarinda Ilir,1,reguler,standard,0,22000
+MTR-0714,5.97,Samarinda Ulu,Samarinda Kota,0,reguler,standard,0,21000
+MTR-0850,2.67,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,23000
+MTR-0868,6.44,Samarinda Ulu,Sungai Kunjang,0,reguler,standard,0,23000
+MTR-1514,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-1264,6.44,Samarinda Ulu,Sungai Kunjang,0,reguler,standard,0,23000
+MTR-0270,1.61,Sungai Pinang,Sungai Pinang,0,urgent,standard,0,23000
+MTR-0215,1.92,Palaran,Palaran,1,reguler,standard,0,20000
+MTR-1929,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-0667,5.97,Samarinda Ulu,Samarinda Kota,0,reguler,standard,0,21000
+MTR-0700,3.88,Sambutan,Samarinda Ilir,0,reguler,standard,1,23000
+MTR-1950,3.77,Samarinda Ilir,Samarinda Ilir,1,reguler,standard,0,22000
+MTR-0174,3.41,Sungai Pinang,Samarinda Utara,0,urgent,standard,0,22000
+MTR-1031,2.45,Samarinda Kota,Sambutan,0,reguler,standard,1,20000
+MTR-0987,6.16,Sungai Pinang,Samarinda Kota,0,reguler,standard,0,23000
+MTR-1288,0.94,Samarinda Ilir,Samarinda Kota,0,urgent,standard,0,22000
+MTR-0484,6.44,Samarinda Ulu,Sungai Kunjang,0,reguler,standard,0,23000
+MTR-0958,0.94,Samarinda Kota,Samarinda Ilir,1,reguler,standard,0,20000
+MTR-1295,3.23,Samarinda Ulu,Samarinda Ulu,0,urgent,standard,0,23000
+MTR-1764,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-0929,3.88,Sambutan,Samarinda Ilir,0,urgent,standard,0,23000
+MTR-0958,0.94,Samarinda Kota,Samarinda Ilir,1,reguler,standard,0,20000
+MTR-0310,6.91,Samarinda Ulu,Samarinda Ilir,0,reguler,standard,0,23000
+MTR-0444,1.53,Palaran,Palaran,1,reguler,standard,0,20000
+MTR-1081,3.88,Sambutan,Samarinda Ilir,1,reguler,standard,0,22000
+MTR-0139,1.0,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,0,20000
+MTR-0215,1.92,Palaran,Palaran,1,reguler,standard,0,20000
+MTR-0255,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,1,21000
+MTR-1556,3.12,Palaran,Palaran,0,urgent,standard,0,23000
+MTR-1252,2.54,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,22000
+MTR-1261,0.94,Samarinda Kota,Samarinda Ilir,0,urgent,standard,0,21000
+MTR-0807,3.4,Samarinda Utara,Sungai Pinang,1,reguler,standard,0,22000
+MTR-1782,3.86,Samarinda Utara,Samarinda Utara,1,reguler,standard,0,22000
+MTR-1674,3.41,Sungai Pinang,Samarinda Utara,1,reguler,standard,0,22000
+MTR-0208,1.71,Sungai Pinang,Sungai Pinang,0,urgent,standard,0,20000
+MTR-0159,6.06,Samarinda Ilir,Samarinda Ulu,0,reguler,standard,0,23000
+MTR-0470,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-1940,2.28,Palaran,Palaran,0,urgent,standard,0,23000
+MTR-0576,2.38,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,23000
+MTR-1649,3.09,Samarinda Kota,Samarinda Kota,0,urgent,standard,0,22000
+MTR-1841,3.52,Samarinda Ilir,Samarinda Ilir,1,reguler,standard,0,22000
+MTR-0316,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-0362,6.91,Samarinda Ulu,Samarinda Ilir,0,reguler,standard,0,23000
+MTR-1384,6.16,Sungai Pinang,Samarinda Kota,0,reguler,standard,0,23000
+MTR-1969,5.97,Samarinda Ulu,Samarinda Kota,0,reguler,standard,0,21000
+MTR-0262,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-1148,3.16,Samarinda Kota,Samarinda Kota,0,reguler,heavy,0,23000
+MTR-1544,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-0686,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-1102,3.63,Sungai Pinang,Sungai Pinang,1,reguler,standard,0,22000
+MTR-1556,3.12,Palaran,Palaran,0,urgent,standard,0,23000
+MTR-1531,1.15,Palaran,Palaran,1,reguler,standard,0,20000
+MTR-1771,2.68,Sungai Pinang,Sungai Pinang,1,reguler,standard,0,20000
+MTR-1791,3.79,Samarinda Utara,Samarinda Utara,1,reguler,standard,0,22000
+MTR-0590,2.13,Palaran,Palaran,0,reguler,standard,1,23000
+MTR-0700,3.88,Sambutan,Samarinda Ilir,0,reguler,standard,1,23000
+MTR-1375,2.97,Samarinda Ilir,Sambutan,0,reguler,standard,1,22000
+MTR-1856,2.31,Sambutan,Sambutan,1,reguler,standard,0,20000
+MTR-0889,3.79,Sambutan,Sambutan,0,urgent,standard,0,23000
+MTR-0072,6.06,Samarinda Ilir,Samarinda Ulu,0,reguler,standard,0,23000
+MTR-0751,3.24,Sambutan,Sambutan,1,reguler,standard,0,22000
+MTR-1490,3.4,Samarinda Utara,Sungai Pinang,0,urgent,standard,0,23000
+MTR-0135,6.44,Samarinda Ulu,Sungai Kunjang,0,reguler,standard,0,23000
+MTR-1561,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-1832,0.94,Samarinda Ilir,Samarinda Kota,0,urgent,standard,0,23000
+MTR-1636,6.44,Samarinda Ulu,Sungai Kunjang,0,reguler,standard,0,23000
+MTR-0310,6.91,Samarinda Ulu,Samarinda Ilir,0,reguler,standard,0,23000
+MTR-0908,5.97,Samarinda Ulu,Samarinda Kota,0,reguler,standard,0,21000
+MTR-0869,2.13,Palaran,Palaran,1,reguler,standard,0,20000
+MTR-0405,3.76,Sambutan,Sambutan,1,reguler,standard,0,22000
+MTR-0940,3.0,Samarinda Ilir,Samarinda Ilir,0,urgent,standard,0,20000
+MTR-1383,2.34,Sambutan,Sambutan,0,reguler,standard,1,21000
+MTR-0576,2.38,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,23000
+MTR-0152,3.41,Sungai Pinang,Samarinda Utara,1,reguler,standard,0,22000
+MTR-0255,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,1,21000
+MTR-0931,6.91,Samarinda Ulu,Samarinda Ilir,0,reguler,standard,0,23000
+MTR-0970,3.04,Sungai Pinang,Sungai Pinang,0,urgent,standard,0,22000
+MTR-1952,2.96,Samarinda Utara,Samarinda Utara,0,reguler,standard,1,20000
+MTR-1981,1.42,Samarinda Ulu,Samarinda Ulu,0,urgent,standard,0,20000
+MTR-0362,6.91,Samarinda Ulu,Samarinda Ilir,0,reguler,standard,0,23000
+MTR-0783,0.94,Samarinda Ilir,Samarinda Kota,0,urgent,standard,0,22000
+MTR-1261,0.94,Samarinda Kota,Samarinda Ilir,0,urgent,standard,0,21000
+MTR-1841,3.52,Samarinda Ilir,Samarinda Ilir,1,reguler,standard,0,22000
+MTR-0366,6.91,Samarinda Ulu,Samarinda Ilir,0,reguler,standard,0,23000
+MTR-0236,1.87,Samarinda Seberang,Samarinda Seberang,1,reguler,standard,0,20000
+MTR-0290,6.06,Samarinda Ilir,Samarinda Ulu,0,reguler,standard,0,23000
+MTR-0714,5.97,Samarinda Ulu,Samarinda Kota,0,reguler,standard,0,21000
+MTR-0326,1.22,Samarinda Ilir,Samarinda Ilir,1,reguler,standard,0,20000
+MTR-0908,5.97,Samarinda Ulu,Samarinda Kota,0,reguler,standard,0,21000
+MTR-0854,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-1768,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-1384,6.16,Sungai Pinang,Samarinda Kota,0,reguler,standard,0,23000
+MTR-1067,3.45,Sungai Kunjang,Sungai Kunjang,1,reguler,standard,0,22000
+MTR-0970,3.04,Sungai Pinang,Sungai Pinang,0,urgent,standard,0,22000
+MTR-1956,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-1956,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-1291,3.5,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,23000
+MTR-1859,3.22,Samarinda Ilir,Samarinda Ilir,1,reguler,standard,0,22000
+MTR-0542,3.53,Sungai Pinang,Sungai Pinang,1,reguler,standard,0,22000
+MTR-1966,6.06,Samarinda Ilir,Samarinda Ulu,0,reguler,standard,0,23000
+MTR-1868,3.45,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,0,22000
+MTR-0576,2.38,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,23000
+MTR-0380,2.48,Samarinda Kota,Samarinda Kota,0,urgent,standard,0,20000
+MTR-1950,3.77,Samarinda Ilir,Samarinda Ilir,1,reguler,standard,0,22000
+MTR-1518,3.62,Samarinda Ulu,Samarinda Ulu,1,reguler,standard,0,22000
+MTR-1176,2.15,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,0,20000
+MTR-1676,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-1940,2.28,Palaran,Palaran,0,urgent,standard,0,23000
+MTR-0255,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,1,21000
+MTR-0598,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-0410,3.78,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,22000
+MTR-0850,2.67,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,23000
+MTR-0362,6.91,Samarinda Ulu,Samarinda Ilir,0,reguler,standard,0,23000
+MTR-0470,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-1738,2.97,Samarinda Ilir,Sambutan,1,reguler,standard,0,20000
+MTR-1943,5.97,Samarinda Ulu,Samarinda Kota,0,reguler,standard,0,21000
+MTR-0908,5.97,Samarinda Ulu,Samarinda Kota,0,reguler,standard,0,21000
+MTR-0775,1.45,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,23000
+MTR-0718,1.42,Palaran,Palaran,0,reguler,standard,1,20000
+MTR-0007,2.12,Samarinda Ilir,Samarinda Ilir,0,urgent,standard,0,22000
+MTR-0484,6.44,Samarinda Ulu,Sungai Kunjang,0,reguler,standard,0,23000
+MTR-1498,6.16,Sungai Pinang,Samarinda Kota,0,reguler,standard,0,23000
+MTR-0640,3.48,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,1,22000
+MTR-1944,1.35,Sambutan,Sambutan,0,reguler,standard,1,21000
+MTR-1966,6.06,Samarinda Ilir,Samarinda Ulu,0,reguler,standard,0,23000
+MTR-1094,2.01,Samarinda Seberang,Samarinda Seberang,0,reguler,heavy,0,22000
+MTR-1597,5.89,Samarinda Ilir,Sungai Pinang,0,reguler,standard,0,21000
+MTR-1067,3.45,Sungai Kunjang,Sungai Kunjang,1,reguler,standard,0,22000
+MTR-1086,2.37,Samarinda Ilir,Samarinda Ilir,0,urgent,standard,0,20000
+MTR-1514,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-0478,0.93,Samarinda Seberang,Samarinda Seberang,0,reguler,heavy,0,22000
+MTR-0889,3.79,Sambutan,Sambutan,0,urgent,standard,0,23000
+MTR-0592,2.6,Sungai Kunjang,Sungai Kunjang,1,reguler,standard,0,20000
+MTR-1498,6.16,Sungai Pinang,Samarinda Kota,0,reguler,standard,0,23000
+MTR-0007,2.12,Samarinda Ilir,Samarinda Ilir,0,urgent,standard,0,22000
+MTR-0944,0.95,Sungai Pinang,Sungai Pinang,0,reguler,standard,1,23000
+MTR-0352,6.65,Samarinda Kota,Sungai Pinang,0,reguler,standard,0,23000
+MTR-0470,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,0,21000
+MTR-1253,1.56,Palaran,Palaran,1,reguler,standard,0,20000
+MTR-1467,8.8,Sungai Pinang,Sambutan,0,reguler,standard,0,27000
+MTR-0421,7.38,Samarinda Ulu,Sambutan,0,reguler,standard,0,25000
+MTR-0251,6.16,Sungai Pinang,Samarinda Kota,1,reguler,standard,0,28000
+MTR-0873,5.39,Sungai Pinang,Samarinda Ilir,0,urgent,standard,0,26000
+MTR-1048,3.05,Palaran,Palaran,2,reguler,standard,0,27000
+MTR-0610,3.88,Sambutan,Samarinda Ilir,0,reguler,standard,1,27000
+MTR-1467,8.8,Sungai Pinang,Sambutan,0,reguler,standard,0,27000
+MTR-1998,2.57,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,1,25000
+MTR-0945,8.23,Sungai Kunjang,Samarinda Ulu,0,reguler,standard,0,27000
+MTR-0442,3.79,Loa Janan Ilir,Loa Janan Ilir,0,reguler,heavy,0,28000
+MTR-0503,3.28,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,1,27000
+MTR-0679,0.94,Samarinda Ilir,Samarinda Kota,1,urgent,standard,0,27000
+MTR-0406,3.81,Loa Janan Ilir,Loa Janan Ilir,0,reguler,heavy,0,29000
+MTR-1319,1.18,Sungai Pinang,Sungai Pinang,0,reguler,heavy,0,26000
+MTR-1715,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,heavy,0,29000
+MTR-1853,3.39,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,26000
+MTR-0295,8.21,Samarinda Seberang,Sungai Kunjang,0,reguler,standard,0,27000
+MTR-1186,8.75,Samarinda Ilir,Samarinda Utara,0,reguler,standard,0,27000
+MTR-0554,3.47,Sungai Kunjang,Sungai Kunjang,0,reguler,heavy,0,24000
+MTR-0428,7.38,Samarinda Ulu,Sambutan,0,reguler,standard,0,25000
+MTR-0087,3.59,Samarinda Utara,Samarinda Utara,0,reguler,heavy,0,27000
+MTR-0710,2.93,Samarinda Ulu,Samarinda Ulu,0,reguler,heavy,0,26000
+MTR-0680,1.58,Samarinda Ulu,Samarinda Ulu,0,reguler,heavy,0,25000
+MTR-0596,3.6,Sambutan,Samarinda Kota,0,reguler,standard,1,27000
+MTR-1491,2.85,Samarinda Ilir,Samarinda Ilir,0,urgent,standard,0,25000
+MTR-0488,3.38,Samarinda Ulu,Samarinda Ulu,0,urgent,standard,0,24000
+MTR-0785,7.38,Samarinda Ulu,Sambutan,0,reguler,standard,0,25000
+MTR-1442,3.0,Sungai Pinang,Sungai Pinang,0,urgent,standard,0,24000
+MTR-0421,7.38,Samarinda Ulu,Sambutan,0,reguler,standard,0,25000
+MTR-0225,3.42,Samarinda Utara,Samarinda Utara,0,urgent,standard,0,25000
+MTR-0331,1.72,Samarinda Kota,Samarinda Kota,0,reguler,standard,1,24000
+MTR-1509,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,1,28000
+MTR-0027,2.57,Samarinda Ulu,Samarinda Ulu,0,urgent,standard,0,24000
+MTR-1372,9.87,Samarinda Kota,Sungai Kunjang,0,reguler,standard,0,29000
+MTR-0406,3.81,Loa Janan Ilir,Loa Janan Ilir,0,reguler,heavy,0,29000
+MTR-1808,3.88,Sambutan,Samarinda Ilir,1,urgent,standard,0,27000
+MTR-0948,8.21,Samarinda Seberang,Sungai Kunjang,0,reguler,standard,0,27000
+MTR-0610,3.88,Sambutan,Samarinda Ilir,0,reguler,standard,1,27000
+MTR-0274,6.91,Samarinda Ulu,Samarinda Ilir,1,reguler,standard,0,28000
+MTR-1781,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,heavy,0,27000
+MTR-1916,3.4,Samarinda Utara,Sungai Pinang,0,urgent,standard,0,24000
+MTR-0371,7.38,Samarinda Ulu,Sambutan,0,reguler,standard,0,25000
+MTR-0753,6.91,Samarinda Ulu,Samarinda Ilir,0,urgent,standard,0,28000
+MTR-0381,3.39,Sungai Pinang,Sungai Pinang,2,reguler,standard,0,27000
+MTR-1443,2.14,Samarinda Ulu,Samarinda Ulu,2,reguler,standard,0,25000
+MTR-1277,3.61,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,1,27000
+MTR-0637,5.97,Samarinda Ulu,Samarinda Kota,0,reguler,heavy,0,29000
+MTR-0073,2.87,Palaran,Palaran,0,reguler,standard,1,25000
+MTR-1515,2.14,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,1,27000
+MTR-0330,3.79,Samarinda Ulu,Samarinda Ulu,0,reguler,heavy,0,26000
+MTR-1717,2.9,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,24000
+MTR-1460,3.88,Sambutan,Samarinda Ilir,0,urgent,standard,0,27000
+MTR-0535,1.42,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,24000
+MTR-0516,2.38,Sungai Kunjang,Sungai Kunjang,1,urgent,standard,0,25000
+MTR-0856,3.6,Sambutan,Samarinda Kota,0,urgent,standard,0,24000
+MTR-0294,5.89,Samarinda Ilir,Sungai Pinang,0,reguler,standard,1,27000
+MTR-1117,3.21,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,1,27000
+MTR-0515,1.58,Samarinda Seberang,Samarinda Seberang,2,reguler,standard,0,25000
+MTR-0155,3.0,Palaran,Palaran,0,urgent,standard,0,25000
+MTR-1770,9.22,Sungai Pinang,Samarinda Ulu,0,reguler,standard,0,29000
+MTR-1150,2.97,Samarinda Ulu,Samarinda Ulu,0,reguler,heavy,0,24000
+MTR-1857,6.44,Samarinda Ulu,Sungai Kunjang,0,reguler,heavy,0,29000
+MTR-1537,8.23,Sungai Kunjang,Samarinda Ulu,0,reguler,standard,0,27000
+MTR-1543,9.49,Samarinda Utara,Samarinda Kota,0,reguler,standard,0,29000
+MTR-0421,7.38,Samarinda Ulu,Sambutan,0,reguler,standard,0,25000
+MTR-0945,8.23,Sungai Kunjang,Samarinda Ulu,0,reguler,standard,0,27000
+MTR-1222,2.73,Samarinda Ulu,Samarinda Ulu,2,reguler,standard,0,25000
+MTR-0225,3.42,Samarinda Utara,Samarinda Utara,0,urgent,standard,0,25000
+MTR-0553,9.44,Sungai Kunjang,Samarinda Seberang,0,reguler,standard,0,29000
+MTR-1517,1.44,Samarinda Kota,Samarinda Kota,0,reguler,heavy,0,24000
+MTR-0085,3.77,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,25000
+MTR-0422,8.21,Samarinda Seberang,Sungai Kunjang,0,reguler,standard,0,27000
+MTR-1277,3.61,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,1,27000
+MTR-1174,5.89,Samarinda Ilir,Sungai Pinang,0,urgent,standard,0,26000
+MTR-1159,3.65,Sungai Pinang,Sungai Pinang,0,reguler,heavy,0,26000
+MTR-1222,2.73,Samarinda Ulu,Samarinda Ulu,2,reguler,standard,0,25000
+MTR-1442,3.0,Sungai Pinang,Sungai Pinang,0,urgent,standard,0,24000
+MTR-0328,1.42,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,25000
+MTR-0956,6.44,Samarinda Ulu,Sungai Kunjang,0,urgent,standard,0,28000
+MTR-0975,8.23,Sungai Kunjang,Samarinda Ulu,0,reguler,standard,0,27000
+MTR-1942,8.75,Samarinda Ilir,Samarinda Utara,0,reguler,standard,0,27000
+MTR-0565,3.79,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,27000
+MTR-0427,9.49,Samarinda Utara,Samarinda Kota,0,reguler,standard,0,29000
+MTR-0752,9.38,Samarinda Seberang,Sambutan,0,reguler,standard,0,29000
+MTR-0425,8.21,Samarinda Seberang,Sungai Kunjang,0,reguler,standard,0,27000
+MTR-0969,3.2,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,24000
+MTR-0748,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,1,25000
+MTR-1717,2.9,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,24000
+MTR-1993,2.09,Palaran,Palaran,0,reguler,heavy,1,25000
+MTR-1796,2.45,Samarinda Kota,Sambutan,2,reguler,standard,0,25000
+MTR-0117,9.87,Samarinda Kota,Sungai Kunjang,0,reguler,standard,0,29000
+MTR-0698,9.44,Sungai Kunjang,Samarinda Seberang,0,reguler,standard,0,29000
+MTR-0328,1.42,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,25000
+MTR-1133,8.21,Samarinda Seberang,Sungai Kunjang,0,reguler,standard,0,27000
+MTR-0948,8.21,Samarinda Seberang,Sungai Kunjang,0,reguler,standard,0,27000
+MTR-1807,6.16,Sungai Pinang,Samarinda Kota,0,urgent,standard,0,28000
+MTR-0144,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,1,25000
+MTR-0588,3.46,Palaran,Palaran,0,reguler,standard,1,25000
+MTR-0658,9.73,Samarinda Seberang,Samarinda Kota,0,reguler,standard,0,29000
+MTR-1096,7.38,Samarinda Ulu,Sambutan,0,reguler,standard,0,25000
+MTR-0724,8.73,Samarinda Utara,Samarinda Ilir,0,reguler,standard,0,27000
+MTR-1286,6.16,Sungai Pinang,Samarinda Kota,0,urgent,standard,0,29000
+MTR-1439,7.38,Samarinda Ulu,Sambutan,0,reguler,standard,0,25000
+MTR-0726,10.0,Sungai Kunjang,Samarinda Kota,0,reguler,standard,0,29000
+MTR-0370,3.32,Samarinda Kota,Samarinda Kota,0,reguler,standard,1,26000
+MTR-1515,2.14,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,1,27000
+MTR-1280,3.41,Sungai Pinang,Samarinda Utara,0,reguler,heavy,0,29000
+MTR-1720,7.7,Samarinda Kota,Samarinda Ulu,0,reguler,standard,0,25000
+MTR-0406,3.81,Loa Janan Ilir,Loa Janan Ilir,0,reguler,heavy,0,29000
+MTR-0834,3.3,Sungai Kunjang,Sungai Kunjang,0,urgent,standard,0,24000
+MTR-0796,1.65,Sungai Pinang,Sungai Pinang,0,reguler,heavy,0,25000
+MTR-0155,3.0,Palaran,Palaran,0,urgent,standard,0,25000
+MTR-0395,1.18,Samarinda Seberang,Samarinda Seberang,0,reguler,heavy,0,26000
+MTR-0156,8.73,Samarinda Utara,Samarinda Ilir,0,reguler,standard,0,27000
+MTR-1718,3.56,Samarinda Ulu,Samarinda Ulu,2,reguler,standard,0,27000
+MTR-0975,8.23,Sungai Kunjang,Samarinda Ulu,0,reguler,standard,0,27000
+MTR-1587,8.73,Samarinda Utara,Samarinda Ilir,0,reguler,standard,0,27000
+MTR-1269,2.28,Loa Janan Ilir,Loa Janan Ilir,2,reguler,standard,0,25000
+MTR-0969,3.2,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,24000
+MTR-0698,9.44,Sungai Kunjang,Samarinda Seberang,0,reguler,standard,0,29000
+MTR-0810,1.94,Samarinda Ulu,Samarinda Ulu,2,reguler,standard,0,25000
+MTR-1838,2.75,Sungai Pinang,Sungai Pinang,2,reguler,standard,0,25000
+MTR-0968,6.16,Sungai Pinang,Samarinda Kota,1,reguler,standard,0,28000
+MTR-1410,1.03,Sungai Kunjang,Sungai Kunjang,0,urgent,standard,0,25000
+MTR-0698,9.44,Sungai Kunjang,Samarinda Seberang,0,reguler,standard,0,29000
+MTR-0422,8.21,Samarinda Seberang,Sungai Kunjang,0,reguler,standard,0,27000
+MTR-1201,3.47,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,24000
+MTR-0419,3.87,Sungai Kunjang,Sungai Kunjang,0,urgent,standard,0,24000
+MTR-1013,3.33,Sungai Pinang,Sungai Pinang,2,reguler,standard,0,27000
+MTR-1050,5.89,Samarinda Ilir,Sungai Pinang,1,reguler,standard,0,26000
+MTR-1734,2.97,Samarinda Ilir,Sambutan,0,urgent,standard,0,25000
+MTR-1464,3.41,Sungai Pinang,Samarinda Utara,0,reguler,standard,1,25000
+MTR-0614,2.94,Palaran,Palaran,2,reguler,standard,0,25000
+MTR-0546,1.84,Sungai Kunjang,Sungai Kunjang,0,urgent,standard,0,24000
+MTR-1353,3.41,Sungai Pinang,Samarinda Utara,0,reguler,heavy,0,28000
+MTR-1033,1.9,Palaran,Palaran,1,reguler,heavy,0,27000
+MTR-1973,9.38,Samarinda Seberang,Sambutan,0,reguler,standard,0,29000
+MTR-0785,7.38,Samarinda Ulu,Sambutan,0,reguler,standard,0,25000
+MTR-1813,9.38,Samarinda Seberang,Sambutan,0,reguler,standard,0,29000
+MTR-1096,7.38,Samarinda Ulu,Sambutan,0,reguler,standard,0,25000
+MTR-1680,3.77,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,1,27000
+MTR-1033,1.9,Palaran,Palaran,1,reguler,heavy,0,27000
+MTR-1133,8.21,Samarinda Seberang,Sungai Kunjang,0,reguler,standard,0,27000
+MTR-1397,1.88,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,25000
+MTR-1770,9.22,Sungai Pinang,Samarinda Ulu,0,reguler,standard,0,29000
+MTR-1343,7.7,Samarinda Kota,Samarinda Ulu,0,reguler,standard,0,25000
+MTR-1548,9.44,Sungai Kunjang,Samarinda Seberang,0,reguler,standard,0,29000
+MTR-0698,9.44,Sungai Kunjang,Samarinda Seberang,0,reguler,standard,0,29000
+MTR-0225,3.42,Samarinda Utara,Samarinda Utara,0,urgent,standard,0,25000
+MTR-1735,1.83,Samarinda Ulu,Samarinda Ulu,0,urgent,standard,0,24000
+MTR-0156,8.73,Samarinda Utara,Samarinda Ilir,0,reguler,standard,0,27000
+MTR-0673,8.72,Sambutan,Sungai Pinang,0,reguler,standard,0,27000
+MTR-0441,8.27,Samarinda Ulu,Samarinda Seberang,0,reguler,standard,0,27000
+MTR-0291,1.74,Samarinda Kota,Samarinda Kota,2,reguler,standard,0,25000
+MTR-0205,1.32,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,1,26000
+MTR-0704,2.85,Palaran,Palaran,1,reguler,standard,1,28000
+MTR-0606,8.23,Sungai Kunjang,Samarinda Ulu,0,reguler,standard,0,27000
+MTR-0540,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,1,24000
+MTR-0886,8.75,Samarinda Ilir,Samarinda Utara,0,reguler,standard,0,27000
+MTR-1735,1.83,Samarinda Ulu,Samarinda Ulu,0,urgent,standard,0,24000
+MTR-1808,3.88,Sambutan,Samarinda Ilir,1,urgent,standard,0,27000
+MTR-0520,9.34,Sambutan,Samarinda Ulu,0,reguler,standard,0,29000
+MTR-0726,10.0,Sungai Kunjang,Samarinda Kota,0,reguler,standard,0,29000
+MTR-0679,0.94,Samarinda Ilir,Samarinda Kota,1,urgent,standard,0,27000
+MTR-0994,2.95,Samarinda Ilir,Samarinda Ilir,0,urgent,standard,0,25000
+MTR-1464,3.41,Sungai Pinang,Samarinda Utara,0,reguler,standard,1,25000
+MTR-0968,6.16,Sungai Pinang,Samarinda Kota,1,reguler,standard,0,28000
+MTR-0291,1.74,Samarinda Kota,Samarinda Kota,2,reguler,standard,0,25000
+MTR-1963,3.88,Sambutan,Samarinda Ilir,0,urgent,standard,0,24000
+MTR-1733,1.12,Sambutan,Sambutan,0,urgent,standard,1,27000
+MTR-0540,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,1,24000
+MTR-1838,2.75,Sungai Pinang,Sungai Pinang,2,reguler,standard,0,25000
+MTR-0144,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,1,25000
+MTR-0809,2.73,Loa Janan Ilir,Loa Janan Ilir,2,reguler,standard,0,25000
+MTR-1733,1.12,Sambutan,Sambutan,0,urgent,standard,1,27000
+MTR-1720,7.7,Samarinda Kota,Samarinda Ulu,0,reguler,standard,0,25000
+MTR-1733,1.12,Sambutan,Sambutan,0,urgent,standard,1,27000
+MTR-1717,2.9,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,24000
+MTR-0614,2.94,Palaran,Palaran,2,reguler,standard,0,25000
+MTR-1733,1.12,Sambutan,Sambutan,0,urgent,standard,1,27000
+MTR-0535,1.42,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,24000
+MTR-1654,8.72,Sambutan,Sungai Pinang,0,reguler,standard,0,27000
+MTR-1871,9.25,Samarinda Seberang,Samarinda Ulu,0,reguler,standard,0,29000
+MTR-0516,2.38,Sungai Kunjang,Sungai Kunjang,1,urgent,standard,0,25000
+MTR-1313,3.42,Palaran,Palaran,0,urgent,standard,0,26000
+MTR-1735,1.83,Samarinda Ulu,Samarinda Ulu,0,urgent,standard,0,24000
+MTR-1941,8.75,Samarinda Ilir,Samarinda Utara,0,reguler,standard,0,27000
+MTR-1654,8.72,Sambutan,Sungai Pinang,0,reguler,standard,0,27000
+MTR-1277,3.61,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,1,27000
+MTR-0726,10.0,Sungai Kunjang,Samarinda Kota,0,reguler,standard,0,29000
+MTR-0155,3.0,Palaran,Palaran,0,urgent,standard,0,25000
+MTR-1464,3.41,Sungai Pinang,Samarinda Utara,0,reguler,standard,1,25000
+MTR-0704,2.85,Palaran,Palaran,1,reguler,standard,1,28000
+MTR-1188,3.18,Sungai Kunjang,Sungai Kunjang,0,urgent,standard,0,27000
+MTR-1995,8.73,Samarinda Utara,Samarinda Ilir,0,reguler,standard,0,27000
+MTR-0638,0.94,Samarinda Ilir,Samarinda Kota,0,urgent,standard,0,24000
+MTR-0830,3.44,Palaran,Palaran,0,reguler,standard,1,26000
+MTR-0395,1.18,Samarinda Seberang,Samarinda Seberang,0,reguler,heavy,0,26000
+MTR-0295,8.21,Samarinda Seberang,Sungai Kunjang,0,reguler,standard,0,27000
+MTR-1174,5.89,Samarinda Ilir,Sungai Pinang,0,urgent,standard,0,26000
+MTR-1601,6.91,Samarinda Ulu,Samarinda Ilir,1,reguler,standard,0,28000
+MTR-0704,2.85,Palaran,Palaran,1,reguler,standard,1,28000
+MTR-0659,3.24,Sungai Kunjang,Sungai Kunjang,1,reguler,heavy,0,27000
+MTR-1581,8.23,Sungai Kunjang,Samarinda Ulu,0,reguler,standard,0,27000
+MTR-0049,8.75,Samarinda Ilir,Samarinda Utara,0,reguler,standard,0,27000
+MTR-1807,6.16,Sungai Pinang,Samarinda Kota,0,urgent,standard,0,28000
+MTR-0649,9.25,Samarinda Seberang,Samarinda Ulu,0,reguler,standard,0,29000
+MTR-0614,2.94,Palaran,Palaran,2,reguler,standard,0,25000
+MTR-0205,1.32,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,1,26000
+MTR-1153,2.37,Samarinda Kota,Samarinda Kota,0,urgent,standard,0,25000
+MTR-1222,2.73,Samarinda Ulu,Samarinda Ulu,2,reguler,standard,0,25000
+MTR-0798,3.28,Samarinda Kota,Samarinda Kota,0,reguler,standard,1,27000
+MTR-1153,2.37,Samarinda Kota,Samarinda Kota,0,urgent,standard,0,25000
+MTR-1629,9.49,Samarinda Utara,Samarinda Kota,0,reguler,standard,0,29000
+MTR-1330,9.44,Sungai Kunjang,Samarinda Seberang,0,reguler,standard,0,29000
+MTR-1548,9.44,Sungai Kunjang,Samarinda Seberang,0,reguler,standard,0,29000
+MTR-0285,9.22,Sungai Pinang,Samarinda Ulu,0,reguler,standard,0,29000
+MTR-0752,9.38,Samarinda Seberang,Sambutan,0,reguler,standard,0,29000
+MTR-1459,8.23,Sungai Kunjang,Samarinda Ulu,0,reguler,standard,0,27000
+MTR-0491,3.04,Sambutan,Sambutan,0,urgent,standard,0,26000
+MTR-0693,9.56,Sambutan,Samarinda Seberang,0,reguler,standard,0,29000
+MTR-1439,7.38,Samarinda Ulu,Sambutan,0,reguler,standard,0,25000
+MTR-0567,1.97,Samarinda Utara,Samarinda Utara,0,reguler,heavy,0,24000
+MTR-1222,2.73,Samarinda Ulu,Samarinda Ulu,2,reguler,standard,0,25000
+MTR-1581,8.23,Sungai Kunjang,Samarinda Ulu,0,reguler,standard,0,27000
+MTR-0627,5.97,Samarinda Ulu,Samarinda Kota,0,reguler,standard,1,26000
+MTR-1316,2.9,Samarinda Utara,Samarinda Utara,2,reguler,standard,0,25000
+MTR-0535,1.42,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,24000
+MTR-1543,9.49,Samarinda Utara,Samarinda Kota,0,reguler,standard,0,29000
+MTR-1003,3.73,Palaran,Palaran,0,reguler,heavy,0,29000
+MTR-0069,2.95,Samarinda Utara,Samarinda Utara,1,reguler,standard,1,26000
+MTR-0887,9.44,Sungai Kunjang,Samarinda Seberang,0,reguler,standard,0,29000
+MTR-1464,3.41,Sungai Pinang,Samarinda Utara,0,reguler,standard,1,25000
+MTR-0427,9.49,Samarinda Utara,Samarinda Kota,0,reguler,standard,0,29000
+MTR-0291,1.74,Samarinda Kota,Samarinda Kota,2,reguler,standard,0,25000
+MTR-1439,7.38,Samarinda Ulu,Sambutan,0,reguler,standard,0,25000
+MTR-0798,3.28,Samarinda Kota,Samarinda Kota,0,reguler,standard,1,27000
+MTR-1543,9.49,Samarinda Utara,Samarinda Kota,0,reguler,standard,0,29000
+MTR-0085,3.77,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,25000
+MTR-0406,3.81,Loa Janan Ilir,Loa Janan Ilir,0,reguler,heavy,0,29000
+MTR-0679,0.94,Samarinda Ilir,Samarinda Kota,1,urgent,standard,0,27000
+MTR-0516,2.38,Sungai Kunjang,Sungai Kunjang,1,urgent,standard,0,25000
+MTR-1785,1.15,Palaran,Palaran,0,reguler,heavy,0,24000
+MTR-0428,7.38,Samarinda Ulu,Sambutan,0,reguler,standard,0,25000
+MTR-0441,8.27,Samarinda Ulu,Samarinda Seberang,0,reguler,standard,0,27000
+MTR-0759,3.97,Samarinda Utara,Samarinda Utara,0,urgent,standard,0,24000
+MTR-1733,1.12,Sambutan,Sambutan,0,urgent,standard,1,27000
+MTR-1195,8.75,Samarinda Ilir,Samarinda Utara,0,reguler,standard,0,27000
+MTR-1003,3.73,Palaran,Palaran,0,reguler,heavy,0,29000
+MTR-1280,3.41,Sungai Pinang,Samarinda Utara,0,reguler,heavy,0,29000
+MTR-0627,5.97,Samarinda Ulu,Samarinda Kota,0,reguler,standard,1,26000
+MTR-1439,7.38,Samarinda Ulu,Sambutan,0,reguler,standard,0,25000
+MTR-1144,8.23,Sungai Kunjang,Samarinda Ulu,0,reguler,standard,0,27000
+MTR-0091,9.68,Samarinda Seberang,Loa Janan Ilir,0,reguler,standard,0,29000
+MTR-1117,3.21,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,1,27000
+MTR-1993,2.09,Palaran,Palaran,0,reguler,heavy,1,25000
+MTR-0085,3.77,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,25000
+MTR-1728,3.28,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,26000
+MTR-0428,7.38,Samarinda Ulu,Sambutan,0,reguler,standard,0,25000
+MTR-0985,3.69,Samarinda Seberang,Samarinda Seberang,0,reguler,standard,1,24000
+MTR-1796,2.45,Samarinda Kota,Sambutan,2,reguler,standard,0,25000
+MTR-0554,3.47,Sungai Kunjang,Sungai Kunjang,0,reguler,heavy,0,24000
+MTR-1543,9.49,Samarinda Utara,Samarinda Kota,0,reguler,standard,0,29000
+MTR-0948,8.21,Samarinda Seberang,Sungai Kunjang,0,reguler,standard,0,27000
+MTR-0260,8.72,Sambutan,Sungai Pinang,0,reguler,standard,0,27000
+MTR-1548,9.44,Sungai Kunjang,Samarinda Seberang,0,reguler,standard,0,29000
+MTR-0588,3.46,Palaran,Palaran,0,reguler,standard,1,25000
+MTR-1970,2.18,Samarinda Kota,Samarinda Kota,1,urgent,standard,0,25000
+MTR-0710,2.93,Samarinda Ulu,Samarinda Ulu,0,reguler,heavy,0,26000
+MTR-0880,3.77,Samarinda Kota,Samarinda Kota,0,reguler,heavy,0,29000
+MTR-0364,0.94,Samarinda Ilir,Samarinda Kota,2,reguler,standard,0,25000
+MTR-0895,3.32,Samarinda Ilir,Samarinda Ilir,0,reguler,standard,1,25000
+MTR-0527,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,heavy,0,24000
+MTR-1509,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,1,28000
+MTR-0073,2.87,Palaran,Palaran,0,reguler,standard,1,25000
+MTR-0156,8.73,Samarinda Utara,Samarinda Ilir,0,reguler,standard,0,27000
+MTR-0411,1.91,Samarinda Ulu,Samarinda Ulu,0,reguler,heavy,0,27000
+MTR-1613,3.47,Samarinda Ilir,Samarinda Ilir,0,reguler,heavy,0,28000
+MTR-0554,3.47,Sungai Kunjang,Sungai Kunjang,0,reguler,heavy,0,24000
+MTR-1343,7.7,Samarinda Kota,Samarinda Ulu,0,reguler,standard,0,25000
+MTR-0049,8.75,Samarinda Ilir,Samarinda Utara,0,reguler,standard,0,27000
+MTR-1033,1.9,Palaran,Palaran,1,reguler,heavy,0,27000
+MTR-0951,2.96,Palaran,Palaran,0,urgent,heavy,0,26000
+MTR-1543,9.49,Samarinda Utara,Samarinda Kota,0,reguler,standard,0,29000
+MTR-0798,3.28,Samarinda Kota,Samarinda Kota,0,reguler,standard,1,27000
+MTR-0652,7.7,Samarinda Kota,Samarinda Ulu,0,reguler,standard,0,25000
+MTR-1515,2.14,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,1,27000
+MTR-1186,8.75,Samarinda Ilir,Samarinda Utara,0,reguler,standard,0,27000
+MTR-1491,2.85,Samarinda Ilir,Samarinda Ilir,0,urgent,standard,0,25000
+MTR-1707,3.88,Sambutan,Samarinda Ilir,0,reguler,standard,1,25000
+MTR-0726,10.0,Sungai Kunjang,Samarinda Kota,0,reguler,standard,0,29000
+MTR-1871,9.25,Samarinda Seberang,Samarinda Ulu,0,reguler,standard,0,29000
+MTR-0364,0.94,Samarinda Ilir,Samarinda Kota,2,reguler,standard,0,25000
+MTR-0108,8.72,Sambutan,Sungai Pinang,0,reguler,standard,0,27000
+MTR-0922,9.49,Samarinda Utara,Samarinda Kota,0,reguler,standard,0,29000
+MTR-1439,7.38,Samarinda Ulu,Sambutan,0,reguler,standard,0,25000
+MTR-0291,1.74,Samarinda Kota,Samarinda Kota,2,reguler,standard,0,25000
+MTR-0887,9.44,Sungai Kunjang,Samarinda Seberang,0,reguler,standard,0,29000
+MTR-1174,5.89,Samarinda Ilir,Sungai Pinang,0,urgent,standard,0,26000
+MTR-0168,9.44,Sungai Kunjang,Samarinda Seberang,0,reguler,standard,0,29000
+MTR-1429,3.49,Palaran,Palaran,0,urgent,standard,0,27000
+MTR-0743,9.68,Samarinda Seberang,Loa Janan Ilir,0,reguler,standard,0,29000
+MTR-1439,7.38,Samarinda Ulu,Sambutan,0,reguler,standard,0,25000
+MTR-1442,3.0,Sungai Pinang,Sungai Pinang,0,urgent,standard,0,24000
+MTR-0441,8.27,Samarinda Ulu,Samarinda Seberang,0,reguler,standard,0,27000
+MTR-0515,1.58,Samarinda Seberang,Samarinda Seberang,2,reguler,standard,0,25000
+MTR-0680,1.58,Samarinda Ulu,Samarinda Ulu,0,reguler,heavy,0,25000
+MTR-0428,7.38,Samarinda Ulu,Sambutan,0,reguler,standard,0,25000
+MTR-0469,8.27,Samarinda Ulu,Samarinda Seberang,0,reguler,standard,0,27000
+MTR-1548,9.44,Sungai Kunjang,Samarinda Seberang,0,reguler,standard,0,29000
+MTR-1783,1.24,Samarinda Seberang,Samarinda Seberang,2,reguler,standard,0,25000
+MTR-1192,3.4,Samarinda Utara,Sungai Pinang,0,reguler,heavy,0,27000
+MTR-0559,9.44,Sungai Kunjang,Samarinda Seberang,0,reguler,standard,0,29000
+MTR-0516,2.38,Sungai Kunjang,Sungai Kunjang,1,urgent,standard,0,25000
+MTR-1529,1.92,Sungai Kunjang,Sungai Kunjang,0,reguler,heavy,0,24000
+MTR-1905,8.27,Samarinda Ulu,Samarinda Seberang,0,reguler,standard,0,27000
+MTR-1174,5.89,Samarinda Ilir,Sungai Pinang,0,urgent,standard,0,26000
+MTR-0529,8.75,Samarinda Ilir,Samarinda Utara,0,reguler,standard,0,27000
+MTR-1897,1.14,Sambutan,Sambutan,0,reguler,heavy,0,28000
+MTR-0491,3.04,Sambutan,Sambutan,0,urgent,standard,0,26000
+MTR-1621,8.72,Sambutan,Sungai Pinang,0,reguler,standard,0,27000
+MTR-1424,0.94,Samarinda Ilir,Samarinda Kota,0,urgent,standard,0,25000
+MTR-1583,1.33,Sungai Pinang,Sungai Pinang,2,reguler,standard,0,25000
+MTR-1195,8.75,Samarinda Ilir,Samarinda Utara,0,reguler,standard,0,27000
+MTR-0254,9.38,Samarinda Seberang,Sambutan,0,reguler,standard,0,29000
+MTR-1121,3.56,Palaran,Palaran,0,reguler,heavy,0,27000
+MTR-1970,2.18,Samarinda Kota,Samarinda Kota,1,urgent,standard,0,25000
+MTR-0285,9.22,Sungai Pinang,Samarinda Ulu,0,reguler,standard,0,29000
+MTR-0785,7.38,Samarinda Ulu,Sambutan,0,reguler,standard,0,25000
+MTR-1188,3.18,Sungai Kunjang,Sungai Kunjang,0,urgent,standard,0,27000
+MTR-1351,8.73,Samarinda Utara,Samarinda Ilir,0,reguler,standard,0,27000
+MTR-1214,9.34,Sambutan,Samarinda Ulu,0,reguler,standard,0,29000
+MTR-1734,2.97,Samarinda Ilir,Sambutan,0,urgent,standard,0,25000
+MTR-0371,7.38,Samarinda Ulu,Sambutan,0,reguler,standard,0,25000
+MTR-1661,2.18,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,24000
+MTR-1050,5.89,Samarinda Ilir,Sungai Pinang,1,reguler,standard,0,26000
+MTR-1065,2.83,Samarinda Ilir,Samarinda Ilir,1,urgent,standard,0,25000
+MTR-0761,9.22,Sungai Pinang,Samarinda Ulu,0,reguler,standard,0,29000
+MTR-0073,2.87,Palaran,Palaran,0,reguler,standard,1,25000
+MTR-1024,2.38,Samarinda Utara,Samarinda Utara,0,reguler,standard,1,25000
+MTR-1201,3.47,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,24000
+MTR-0637,5.97,Samarinda Ulu,Samarinda Kota,0,reguler,heavy,0,29000
+MTR-1897,1.14,Sambutan,Sambutan,0,reguler,heavy,0,28000
+MTR-0945,8.23,Sungai Kunjang,Samarinda Ulu,0,reguler,standard,0,27000
+MTR-1509,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,1,28000
+MTR-1144,8.23,Sungai Kunjang,Samarinda Ulu,0,reguler,standard,0,27000
+MTR-0914,10.0,Sungai Kunjang,Samarinda Kota,0,reguler,standard,0,29000
+MTR-0969,3.2,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,24000
+MTR-0225,3.42,Samarinda Utara,Samarinda Utara,0,urgent,standard,0,25000
+MTR-1754,7.38,Samarinda Ulu,Sambutan,0,reguler,standard,0,25000
+MTR-1319,1.18,Sungai Pinang,Sungai Pinang,0,reguler,heavy,0,26000
+MTR-0087,3.59,Samarinda Utara,Samarinda Utara,0,reguler,heavy,0,27000
+MTR-1529,1.92,Sungai Kunjang,Sungai Kunjang,0,reguler,heavy,0,24000
+MTR-1761,9.56,Sambutan,Samarinda Seberang,0,reguler,standard,0,29000
+MTR-1963,3.88,Sambutan,Samarinda Ilir,0,urgent,standard,0,24000
+MTR-0785,7.38,Samarinda Ulu,Sambutan,0,reguler,standard,0,25000
+MTR-0421,7.38,Samarinda Ulu,Sambutan,0,reguler,standard,0,25000
+MTR-0516,2.38,Sungai Kunjang,Sungai Kunjang,1,urgent,standard,0,25000
+MTR-1720,7.7,Samarinda Kota,Samarinda Ulu,0,reguler,standard,0,25000
+MTR-0073,2.87,Palaran,Palaran,0,reguler,standard,1,25000
+MTR-1277,3.61,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,1,27000
+MTR-1316,2.9,Samarinda Utara,Samarinda Utara,2,reguler,standard,0,25000
+MTR-1397,1.88,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,25000
+MTR-0796,1.65,Sungai Pinang,Sungai Pinang,0,reguler,heavy,0,25000
+MTR-1467,8.8,Sungai Pinang,Sambutan,0,reguler,standard,0,27000
+MTR-1888,9.56,Sambutan,Samarinda Seberang,0,reguler,standard,0,29000
+MTR-0543,3.39,Sungai Pinang,Sungai Pinang,0,urgent,standard,0,25000
+MTR-1446,3.2,Sambutan,Sambutan,0,urgent,standard,0,25000
+MTR-0727,9.68,Samarinda Seberang,Loa Janan Ilir,0,reguler,standard,0,29000
+MTR-1330,9.44,Sungai Kunjang,Samarinda Seberang,0,reguler,standard,0,29000
+MTR-1581,8.23,Sungai Kunjang,Samarinda Ulu,0,reguler,standard,0,27000
+MTR-1955,3.56,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,1,24000
+MTR-0649,9.25,Samarinda Seberang,Samarinda Ulu,0,reguler,standard,0,29000
+MTR-0856,3.6,Sambutan,Samarinda Kota,0,urgent,standard,0,24000
+MTR-0364,0.94,Samarinda Ilir,Samarinda Kota,2,reguler,standard,0,25000
+MTR-0798,3.28,Samarinda Kota,Samarinda Kota,0,reguler,standard,1,27000
+MTR-0740,8.72,Sambutan,Sungai Pinang,0,reguler,standard,0,27000
+MTR-1785,1.15,Palaran,Palaran,0,reguler,heavy,0,24000
+MTR-1985,8.8,Sungai Pinang,Sambutan,0,reguler,standard,0,27000
+MTR-1106,2.24,Samarinda Utara,Samarinda Utara,2,reguler,standard,0,25000
+MTR-0637,5.97,Samarinda Ulu,Samarinda Kota,0,reguler,heavy,0,29000
+MTR-1529,1.92,Sungai Kunjang,Sungai Kunjang,0,reguler,heavy,0,24000
+MTR-1692,3.46,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,1,27000
+MTR-0877,3.21,Samarinda Kota,Samarinda Kota,1,reguler,standard,1,27000
+MTR-0540,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,standard,1,24000
+MTR-0396,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,heavy,0,28000
+MTR-1621,8.72,Sambutan,Sungai Pinang,0,reguler,standard,0,27000
+MTR-0752,9.38,Samarinda Seberang,Sambutan,0,reguler,standard,0,29000
+MTR-1529,1.92,Sungai Kunjang,Sungai Kunjang,0,reguler,heavy,0,24000
+MTR-1998,2.57,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,1,25000
+MTR-0111,9.51,Samarinda Kota,Samarinda Utara,0,reguler,standard,0,29000
+MTR-0349,6.06,Samarinda Ilir,Samarinda Ulu,0,reguler,standard,1,29000
+MTR-0846,9.38,Samarinda Seberang,Sambutan,0,reguler,standard,0,29000
+MTR-0968,6.16,Sungai Pinang,Samarinda Kota,1,reguler,standard,0,28000
+MTR-1941,8.75,Samarinda Ilir,Samarinda Utara,0,reguler,standard,0,27000
+MTR-1777,9.49,Samarinda Utara,Samarinda Kota,0,reguler,standard,0,29000
+MTR-0658,9.73,Samarinda Seberang,Samarinda Kota,0,reguler,standard,0,29000
+MTR-1916,3.4,Samarinda Utara,Sungai Pinang,0,urgent,standard,0,24000
+MTR-0422,8.21,Samarinda Seberang,Sungai Kunjang,0,reguler,standard,0,27000
+MTR-1872,3.56,Samarinda Utara,Samarinda Utara,1,urgent,standard,0,29000
+MTR-1048,3.05,Palaran,Palaran,2,reguler,standard,0,27000
+MTR-1186,8.75,Samarinda Ilir,Samarinda Utara,0,reguler,standard,0,27000
+MTR-0513,2.31,Loa Janan Ilir,Loa Janan Ilir,1,urgent,standard,0,29000
+MTR-0176,2.24,Samarinda Ulu,Samarinda Ulu,1,reguler,heavy,0,27000
+MTR-1188,3.18,Sungai Kunjang,Sungai Kunjang,0,urgent,standard,0,27000
+MTR-1039,9.44,Sungai Kunjang,Samarinda Seberang,0,reguler,standard,0,29000
+MTR-0075,8.8,Sungai Pinang,Sambutan,0,reguler,standard,0,27000
+MTR-1581,8.23,Sungai Kunjang,Samarinda Ulu,0,reguler,standard,0,27000
+MTR-1353,3.41,Sungai Pinang,Samarinda Utara,0,reguler,heavy,0,28000
+MTR-1805,3.64,Samarinda Utara,Samarinda Utara,0,urgent,standard,0,25000
+MTR-1708,5.89,Samarinda Ilir,Sungai Pinang,1,reguler,standard,0,26000
+MTR-1871,9.25,Samarinda Seberang,Samarinda Ulu,0,reguler,standard,0,29000
+MTR-0513,2.31,Loa Janan Ilir,Loa Janan Ilir,1,urgent,standard,0,29000
+MTR-1446,3.2,Sambutan,Sambutan,0,urgent,standard,0,25000
+MTR-0079,3.14,Sambutan,Sambutan,0,urgent,standard,0,26000
+MTR-0880,3.77,Samarinda Kota,Samarinda Kota,0,reguler,heavy,0,29000
+MTR-0568,3.4,Samarinda Utara,Sungai Pinang,0,urgent,standard,0,27000
+MTR-0155,3.0,Palaran,Palaran,0,urgent,standard,0,25000
+MTR-0285,9.22,Sungai Pinang,Samarinda Ulu,0,reguler,standard,0,29000
+MTR-0503,3.28,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,1,27000
+MTR-1796,2.45,Samarinda Kota,Sambutan,2,reguler,standard,0,25000
+MTR-1003,3.73,Palaran,Palaran,0,reguler,heavy,0,29000
+MTR-1410,1.03,Sungai Kunjang,Sungai Kunjang,0,urgent,standard,0,25000
+MTR-0804,3.18,Sungai Kunjang,Sungai Kunjang,2,reguler,standard,0,27000
+MTR-1723,3.47,Palaran,Palaran,0,urgent,standard,0,25000
+MTR-1691,6.91,Samarinda Ulu,Samarinda Ilir,1,reguler,standard,0,28000
+MTR-1121,3.56,Palaran,Palaran,0,reguler,heavy,0,27000
+MTR-0503,3.28,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,1,27000
+MTR-0846,9.38,Samarinda Seberang,Sambutan,0,reguler,standard,0,29000
+MTR-1963,3.88,Sambutan,Samarinda Ilir,0,urgent,standard,0,24000
+MTR-0559,9.44,Sungai Kunjang,Samarinda Seberang,0,reguler,standard,0,29000
+MTR-1723,3.47,Palaran,Palaran,0,urgent,standard,0,25000
+MTR-0798,3.28,Samarinda Kota,Samarinda Kota,0,reguler,standard,1,27000
+MTR-0968,6.16,Sungai Pinang,Samarinda Kota,1,reguler,standard,0,28000
+MTR-0834,3.3,Sungai Kunjang,Sungai Kunjang,0,urgent,standard,0,24000
+MTR-0652,7.7,Samarinda Kota,Samarinda Ulu,0,reguler,standard,0,25000
+MTR-1445,9.38,Samarinda Seberang,Sambutan,0,reguler,standard,0,29000
+MTR-1174,5.89,Samarinda Ilir,Sungai Pinang,0,urgent,standard,0,26000
+MTR-1188,3.18,Sungai Kunjang,Sungai Kunjang,0,urgent,standard,0,27000
+MTR-1853,3.39,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,26000
+MTR-1464,3.41,Sungai Pinang,Samarinda Utara,0,reguler,standard,1,25000
+MTR-0679,0.94,Samarinda Ilir,Samarinda Kota,1,urgent,standard,0,27000
+MTR-0272,1.61,Samarinda Kota,Samarinda Kota,0,reguler,heavy,0,25000
+MTR-1993,2.09,Palaran,Palaran,0,reguler,heavy,1,25000
+MTR-0588,3.46,Palaran,Palaran,0,reguler,standard,1,25000
+MTR-1269,2.28,Loa Janan Ilir,Loa Janan Ilir,2,reguler,standard,0,25000
+MTR-1720,7.7,Samarinda Kota,Samarinda Ulu,0,reguler,standard,0,25000
+MTR-0144,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,1,25000
+MTR-0565,3.79,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,27000
+MTR-0654,2.53,Samarinda Kota,Samarinda Kota,0,reguler,heavy,0,28000
+MTR-1041,9.51,Samarinda Kota,Samarinda Utara,0,reguler,standard,0,29000
+MTR-1770,9.22,Sungai Pinang,Samarinda Ulu,0,reguler,standard,0,29000
+MTR-1708,5.89,Samarinda Ilir,Sungai Pinang,1,reguler,standard,0,26000
+MTR-1700,2.67,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,1,24000
+MTR-0743,9.68,Samarinda Seberang,Loa Janan Ilir,0,reguler,standard,0,29000
+MTR-0168,9.44,Sungai Kunjang,Samarinda Seberang,0,reguler,standard,0,29000
+MTR-0680,1.58,Samarinda Ulu,Samarinda Ulu,0,reguler,heavy,0,25000
+MTR-0381,3.39,Sungai Pinang,Sungai Pinang,2,reguler,standard,0,27000
+MTR-1515,2.14,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,1,27000
+MTR-0945,8.23,Sungai Kunjang,Samarinda Ulu,0,reguler,standard,0,27000
+MTR-0138,10.0,Sungai Kunjang,Samarinda Kota,0,reguler,standard,0,29000
+MTR-0073,2.87,Palaran,Palaran,0,reguler,standard,1,25000
+MTR-1090,9.38,Samarinda Seberang,Sambutan,0,reguler,standard,0,29000
+MTR-0138,10.0,Sungai Kunjang,Samarinda Kota,0,reguler,standard,0,29000
+MTR-1596,8.73,Samarinda Utara,Samarinda Ilir,0,reguler,standard,0,27000
+MTR-0140,7.38,Samarinda Ulu,Sambutan,0,reguler,standard,0,25000
+MTR-1888,9.56,Sambutan,Samarinda Seberang,0,reguler,standard,0,29000
+MTR-0087,3.59,Samarinda Utara,Samarinda Utara,0,reguler,heavy,0,27000
+MTR-0529,8.75,Samarinda Ilir,Samarinda Utara,0,reguler,standard,0,27000
+MTR-0759,3.97,Samarinda Utara,Samarinda Utara,0,urgent,standard,0,24000
+MTR-1159,3.65,Sungai Pinang,Sungai Pinang,0,reguler,heavy,0,26000
+MTR-0554,3.47,Sungai Kunjang,Sungai Kunjang,0,reguler,heavy,0,24000
+MTR-0506,8.73,Samarinda Utara,Samarinda Ilir,0,reguler,standard,0,27000
+MTR-1697,9.68,Samarinda Seberang,Loa Janan Ilir,0,reguler,standard,0,29000
+MTR-1186,8.75,Samarinda Ilir,Samarinda Utara,0,reguler,standard,0,27000
+MTR-1280,3.41,Sungai Pinang,Samarinda Utara,0,reguler,heavy,0,29000
+MTR-0615,2.26,Sungai Pinang,Sungai Pinang,2,reguler,standard,0,25000
+MTR-1439,7.38,Samarinda Ulu,Sambutan,0,reguler,standard,0,25000
+MTR-1050,5.89,Samarinda Ilir,Sungai Pinang,1,reguler,standard,0,26000
+MTR-0968,6.16,Sungai Pinang,Samarinda Kota,1,reguler,standard,0,28000
+MTR-0679,0.94,Samarinda Ilir,Samarinda Kota,1,urgent,standard,0,27000
+MTR-0491,3.04,Sambutan,Sambutan,0,urgent,standard,0,26000
+MTR-0225,3.42,Samarinda Utara,Samarinda Utara,0,urgent,standard,0,25000
+MTR-1313,3.42,Palaran,Palaran,0,urgent,standard,0,26000
+MTR-0887,9.44,Sungai Kunjang,Samarinda Seberang,0,reguler,standard,0,29000
+MTR-0144,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,1,25000
+MTR-1103,7.7,Samarinda Kota,Samarinda Ulu,0,reguler,standard,0,25000
+MTR-1734,2.97,Samarinda Ilir,Sambutan,0,urgent,standard,0,25000
+MTR-0396,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,heavy,0,28000
+MTR-1159,3.65,Sungai Pinang,Sungai Pinang,0,reguler,heavy,0,26000
+MTR-1343,7.7,Samarinda Kota,Samarinda Ulu,0,reguler,standard,0,25000
+MTR-1583,1.33,Sungai Pinang,Sungai Pinang,2,reguler,standard,0,25000
+MTR-1096,7.38,Samarinda Ulu,Sambutan,0,reguler,standard,0,25000
+MTR-0383,9.49,Samarinda Utara,Samarinda Kota,0,reguler,standard,0,29000
+MTR-1159,3.65,Sungai Pinang,Sungai Pinang,0,reguler,heavy,0,26000
+MTR-0614,2.94,Palaran,Palaran,2,reguler,standard,0,25000
+MTR-0183,7.38,Samarinda Ulu,Sambutan,0,reguler,standard,0,25000
+MTR-0615,2.26,Sungai Pinang,Sungai Pinang,2,reguler,standard,0,25000
+MTR-0503,3.28,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,1,27000
+MTR-0291,1.74,Samarinda Kota,Samarinda Kota,2,reguler,standard,0,25000
+MTR-1039,9.44,Sungai Kunjang,Samarinda Seberang,0,reguler,standard,0,29000
+MTR-1443,2.14,Samarinda Ulu,Samarinda Ulu,2,reguler,standard,0,25000
+MTR-1033,1.9,Palaran,Palaran,1,reguler,heavy,0,27000
+MTR-0330,3.79,Samarinda Ulu,Samarinda Ulu,0,reguler,heavy,0,26000
+MTR-0559,9.44,Sungai Kunjang,Samarinda Seberang,0,reguler,standard,0,29000
+MTR-1838,2.75,Sungai Pinang,Sungai Pinang,2,reguler,standard,0,25000
+MTR-1581,8.23,Sungai Kunjang,Samarinda Ulu,0,reguler,standard,0,27000
+MTR-0513,2.31,Loa Janan Ilir,Loa Janan Ilir,1,urgent,standard,0,29000
+MTR-1439,7.38,Samarinda Ulu,Sambutan,0,reguler,standard,0,25000
+MTR-0837,3.58,Palaran,Palaran,0,urgent,standard,0,25000
+MTR-1277,3.61,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,1,27000
+MTR-0491,3.04,Sambutan,Sambutan,0,urgent,standard,0,26000
+MTR-1581,8.23,Sungai Kunjang,Samarinda Ulu,0,reguler,standard,0,27000
+MTR-0900,1.17,Palaran,Palaran,0,reguler,heavy,0,28000
+MTR-0285,9.22,Sungai Pinang,Samarinda Ulu,0,reguler,standard,0,29000
+MTR-1934,3.41,Sungai Pinang,Samarinda Utara,0,urgent,standard,0,26000
+MTR-1429,3.49,Palaran,Palaran,0,urgent,standard,0,27000
+MTR-1587,8.73,Samarinda Utara,Samarinda Ilir,0,reguler,standard,0,27000
+MTR-0914,10.0,Sungai Kunjang,Samarinda Kota,0,reguler,standard,0,29000
+MTR-0559,9.44,Sungai Kunjang,Samarinda Seberang,0,reguler,standard,0,29000
+MTR-1998,2.57,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,1,25000
+MTR-1946,3.91,Sungai Pinang,Sungai Pinang,0,reguler,standard,1,26000
+MTR-1993,2.09,Palaran,Palaran,0,reguler,heavy,1,25000
+MTR-0945,8.23,Sungai Kunjang,Samarinda Ulu,0,reguler,standard,0,27000
+MTR-1161,2.45,Samarinda Kota,Sambutan,0,reguler,standard,1,24000
+MTR-0005,9.73,Samarinda Seberang,Samarinda Kota,0,reguler,standard,0,29000
+MTR-0919,9.44,Sungai Kunjang,Samarinda Seberang,0,reguler,standard,0,29000
+MTR-0349,6.06,Samarinda Ilir,Samarinda Ulu,0,reguler,standard,1,29000
+MTR-1039,9.44,Sungai Kunjang,Samarinda Seberang,0,reguler,standard,0,29000
+MTR-0427,9.49,Samarinda Utara,Samarinda Kota,0,reguler,standard,0,29000
+MTR-1921,8.27,Samarinda Ulu,Samarinda Seberang,0,reguler,standard,0,27000
+MTR-0680,1.58,Samarinda Ulu,Samarinda Ulu,0,reguler,heavy,0,25000
+MTR-0527,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,heavy,0,24000
+MTR-0661,3.49,Samarinda Utara,Samarinda Utara,2,reguler,standard,0,27000
+MTR-1905,8.27,Samarinda Ulu,Samarinda Seberang,0,reguler,standard,0,27000
+MTR-0656,2.73,Samarinda Ilir,Samarinda Ilir,0,urgent,standard,0,24000
+MTR-0654,2.53,Samarinda Kota,Samarinda Kota,0,reguler,heavy,0,28000
+MTR-0785,7.38,Samarinda Ulu,Sambutan,0,reguler,standard,0,25000
+MTR-0156,8.73,Samarinda Utara,Samarinda Ilir,0,reguler,standard,0,27000
+MTR-1998,2.57,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,1,25000
+MTR-0091,9.68,Samarinda Seberang,Loa Janan Ilir,0,reguler,standard,0,29000
+MTR-0796,1.65,Sungai Pinang,Sungai Pinang,0,reguler,heavy,0,25000
+MTR-1013,3.33,Sungai Pinang,Sungai Pinang,2,reguler,standard,0,27000
+MTR-0886,8.75,Samarinda Ilir,Samarinda Utara,0,reguler,standard,0,27000
+MTR-0425,8.21,Samarinda Seberang,Sungai Kunjang,0,reguler,standard,0,27000
+MTR-0740,8.72,Sambutan,Sungai Pinang,0,reguler,standard,0,27000
+MTR-1159,3.65,Sungai Pinang,Sungai Pinang,0,reguler,heavy,0,26000
+MTR-1942,8.75,Samarinda Ilir,Samarinda Utara,0,reguler,standard,0,27000
+MTR-0557,2.3,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,1,25000
+MTR-1208,8.8,Sungai Pinang,Sambutan,0,reguler,standard,0,27000
+MTR-0678,9.68,Samarinda Seberang,Loa Janan Ilir,0,reguler,standard,0,29000
+MTR-1222,2.73,Samarinda Ulu,Samarinda Ulu,2,reguler,standard,0,25000
+MTR-1106,2.24,Samarinda Utara,Samarinda Utara,2,reguler,standard,0,25000
+MTR-1594,8.73,Samarinda Utara,Samarinda Ilir,0,reguler,standard,0,27000
+MTR-0274,6.91,Samarinda Ulu,Samarinda Ilir,1,reguler,standard,0,28000
+MTR-1080,3.31,Sungai Pinang,Sungai Pinang,0,reguler,standard,1,24000
+MTR-1857,6.44,Samarinda Ulu,Sungai Kunjang,0,reguler,heavy,0,29000
+MTR-0183,7.38,Samarinda Ulu,Sambutan,0,reguler,standard,0,25000
+MTR-0285,9.22,Sungai Pinang,Samarinda Ulu,0,reguler,standard,0,29000
+MTR-1941,8.75,Samarinda Ilir,Samarinda Utara,0,reguler,standard,0,27000
+MTR-1065,2.83,Samarinda Ilir,Samarinda Ilir,1,urgent,standard,0,25000
+MTR-0656,2.73,Samarinda Ilir,Samarinda Ilir,0,urgent,standard,0,24000
+MTR-0381,3.39,Sungai Pinang,Sungai Pinang,2,reguler,standard,0,27000
+MTR-1871,9.25,Samarinda Seberang,Samarinda Ulu,0,reguler,standard,0,29000
+MTR-1941,8.75,Samarinda Ilir,Samarinda Utara,0,reguler,standard,0,27000
+MTR-1529,1.92,Sungai Kunjang,Sungai Kunjang,0,reguler,heavy,0,24000
+MTR-1153,2.37,Samarinda Kota,Samarinda Kota,0,urgent,standard,0,25000
+MTR-0951,2.96,Palaran,Palaran,0,urgent,heavy,0,26000
+MTR-0111,9.51,Samarinda Kota,Samarinda Utara,0,reguler,standard,0,29000
+MTR-0225,3.42,Samarinda Utara,Samarinda Utara,0,urgent,standard,0,25000
+MTR-0515,1.58,Samarinda Seberang,Samarinda Seberang,2,reguler,standard,0,25000
+MTR-0303,2.23,Palaran,Palaran,1,urgent,standard,0,26000
+MTR-0877,3.21,Samarinda Kota,Samarinda Kota,1,reguler,standard,1,27000
+MTR-1680,3.77,Samarinda Ulu,Samarinda Ulu,0,reguler,standard,1,27000
+MTR-1529,1.92,Sungai Kunjang,Sungai Kunjang,0,reguler,heavy,0,24000
+MTR-1770,9.22,Sungai Pinang,Samarinda Ulu,0,reguler,standard,0,29000
+MTR-1065,2.83,Samarinda Ilir,Samarinda Ilir,1,urgent,standard,0,25000
+MTR-1464,3.41,Sungai Pinang,Samarinda Utara,0,reguler,standard,1,25000
+MTR-1065,2.83,Samarinda Ilir,Samarinda Ilir,1,urgent,standard,0,25000
+MTR-0951,2.96,Palaran,Palaran,0,urgent,heavy,0,26000
+MTR-0981,5.97,Samarinda Ulu,Samarinda Kota,0,reguler,heavy,0,28000
+MTR-1142,3.97,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,1,24000
+MTR-1903,2.63,Samarinda Seberang,Samarinda Seberang,2,reguler,standard,0,25000
+MTR-1517,1.44,Samarinda Kota,Samarinda Kota,0,reguler,heavy,0,24000
+MTR-1995,8.73,Samarinda Utara,Samarinda Ilir,0,reguler,standard,0,27000
+MTR-1222,2.73,Samarinda Ulu,Samarinda Ulu,2,reguler,standard,0,25000
+MTR-1692,3.46,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,1,27000
+MTR-1697,9.68,Samarinda Seberang,Loa Janan Ilir,0,reguler,standard,0,29000
+MTR-1280,3.41,Sungai Pinang,Samarinda Utara,0,reguler,heavy,0,29000
+MTR-0798,3.28,Samarinda Kota,Samarinda Kota,0,reguler,standard,1,27000
+MTR-0761,9.22,Sungai Pinang,Samarinda Ulu,0,reguler,standard,0,29000
+MTR-1446,3.2,Sambutan,Sambutan,0,urgent,standard,0,25000
+MTR-0291,1.74,Samarinda Kota,Samarinda Kota,2,reguler,standard,0,25000
+MTR-1761,9.56,Sambutan,Samarinda Seberang,0,reguler,standard,0,29000
+MTR-0753,6.91,Samarinda Ulu,Samarinda Ilir,0,urgent,standard,0,28000
+MTR-1201,3.47,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,24000
+MTR-0111,9.51,Samarinda Kota,Samarinda Utara,0,reguler,standard,0,29000
+MTR-0516,2.38,Sungai Kunjang,Sungai Kunjang,1,urgent,standard,0,25000
+MTR-0205,1.32,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,1,26000
+MTR-1581,8.23,Sungai Kunjang,Samarinda Ulu,0,reguler,standard,0,27000
+MTR-1700,2.67,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,1,24000
+MTR-1313,3.42,Palaran,Palaran,0,urgent,standard,0,26000
+MTR-1872,3.56,Samarinda Utara,Samarinda Utara,1,urgent,standard,0,29000
+MTR-0143,3.41,Sungai Pinang,Samarinda Utara,0,urgent,standard,0,27000
+MTR-1335,3.6,Sambutan,Samarinda Kota,0,urgent,standard,0,26000
+MTR-1998,2.57,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,1,25000
+MTR-1697,9.68,Samarinda Seberang,Loa Janan Ilir,0,reguler,standard,0,29000
+MTR-0138,10.0,Sungai Kunjang,Samarinda Kota,0,reguler,standard,0,29000
+MTR-0425,8.21,Samarinda Seberang,Sungai Kunjang,0,reguler,standard,0,27000
+MTR-0914,10.0,Sungai Kunjang,Samarinda Kota,0,reguler,standard,0,29000
+MTR-0371,7.38,Samarinda Ulu,Sambutan,0,reguler,standard,0,25000
+MTR-0272,1.61,Samarinda Kota,Samarinda Kota,0,reguler,heavy,0,25000
+MTR-1133,8.21,Samarinda Seberang,Sungai Kunjang,0,reguler,standard,0,27000
+MTR-1871,9.25,Samarinda Seberang,Samarinda Ulu,0,reguler,standard,0,29000
+MTR-0328,1.42,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,25000
+MTR-0181,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,heavy,0,28000
+MTR-1186,8.75,Samarinda Ilir,Samarinda Utara,0,reguler,standard,0,27000
+MTR-0740,8.72,Sambutan,Sungai Pinang,0,reguler,standard,0,27000
+MTR-1807,6.16,Sungai Pinang,Samarinda Kota,0,urgent,standard,0,28000
+MTR-1017,3.04,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,25000
+MTR-1871,9.25,Samarinda Seberang,Samarinda Ulu,0,reguler,standard,0,29000
+MTR-0659,3.24,Sungai Kunjang,Sungai Kunjang,1,reguler,heavy,0,27000
+MTR-0108,8.72,Sambutan,Sungai Pinang,0,reguler,standard,0,27000
+MTR-1515,2.14,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,1,27000
+MTR-0680,1.58,Samarinda Ulu,Samarinda Ulu,0,reguler,heavy,0,25000
+MTR-0508,9.38,Samarinda Seberang,Sambutan,0,reguler,standard,0,29000
+MTR-0469,8.27,Samarinda Ulu,Samarinda Seberang,0,reguler,standard,0,27000
+MTR-1822,8.72,Sambutan,Sungai Pinang,0,reguler,standard,0,27000
+MTR-0981,5.97,Samarinda Ulu,Samarinda Kota,0,reguler,heavy,0,28000
+MTR-1691,6.91,Samarinda Ulu,Samarinda Ilir,1,reguler,standard,0,28000
+MTR-0303,2.23,Palaran,Palaran,1,urgent,standard,0,26000
+MTR-1343,7.7,Samarinda Kota,Samarinda Ulu,0,reguler,standard,0,25000
+MTR-0381,3.39,Sungai Pinang,Sungai Pinang,2,reguler,standard,0,27000
+MTR-1789,8.73,Samarinda Utara,Samarinda Ilir,0,reguler,standard,0,27000
+MTR-0796,1.65,Sungai Pinang,Sungai Pinang,0,reguler,heavy,0,25000
+MTR-0847,6.91,Samarinda Ulu,Samarinda Ilir,1,reguler,standard,0,28000
+MTR-1796,2.45,Samarinda Kota,Sambutan,2,reguler,standard,0,25000
+MTR-0565,3.79,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,27000
+MTR-0919,9.44,Sungai Kunjang,Samarinda Seberang,0,reguler,standard,0,29000
+MTR-1313,3.42,Palaran,Palaran,0,urgent,standard,0,26000
+MTR-0349,6.06,Samarinda Ilir,Samarinda Ulu,0,reguler,standard,1,29000
+MTR-0615,2.26,Sungai Pinang,Sungai Pinang,2,reguler,standard,0,25000
+MTR-1459,8.23,Sungai Kunjang,Samarinda Ulu,0,reguler,standard,0,27000
+MTR-0786,1.58,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,25000
+MTR-0969,3.2,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,0,24000
+MTR-1159,3.65,Sungai Pinang,Sungai Pinang,0,reguler,heavy,0,26000
+MTR-0994,2.95,Samarinda Ilir,Samarinda Ilir,0,urgent,standard,0,25000
+MTR-0156,8.73,Samarinda Utara,Samarinda Ilir,0,reguler,standard,0,27000
+MTR-0615,2.26,Sungai Pinang,Sungai Pinang,2,reguler,standard,0,25000
+MTR-1601,6.91,Samarinda Ulu,Samarinda Ilir,1,reguler,standard,0,28000
+MTR-0140,7.38,Samarinda Ulu,Sambutan,0,reguler,standard,0,25000
+MTR-1439,7.38,Samarinda Ulu,Sambutan,0,reguler,standard,0,25000
+MTR-0727,9.68,Samarinda Seberang,Loa Janan Ilir,0,reguler,standard,0,29000
+MTR-0922,9.49,Samarinda Utara,Samarinda Kota,0,reguler,standard,0,29000
+MTR-1822,8.72,Sambutan,Sungai Pinang,0,reguler,standard,0,27000
+MTR-1946,3.91,Sungai Pinang,Sungai Pinang,0,reguler,standard,1,26000
+MTR-0205,1.32,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,1,26000
+MTR-0804,3.18,Sungai Kunjang,Sungai Kunjang,2,reguler,standard,0,27000
+MTR-1277,3.61,Loa Janan Ilir,Loa Janan Ilir,0,reguler,standard,1,27000
+MTR-0886,8.75,Samarinda Ilir,Samarinda Utara,0,reguler,standard,0,27000
+MTR-1857,6.44,Samarinda Ulu,Sungai Kunjang,0,reguler,heavy,0,29000
+MTR-0158,1.87,Loa Janan Ilir,Loa Janan Ilir,1,urgent,standard,0,27000
+MTR-0740,8.72,Sambutan,Sungai Pinang,0,reguler,standard,0,27000
+MTR-0177,8.8,Sungai Pinang,Sambutan,0,reguler,standard,0,27000
+MTR-1743,8.23,Sungai Kunjang,Samarinda Ulu,0,reguler,standard,0,27000
+MTR-0111,9.51,Samarinda Kota,Samarinda Utara,0,reguler,standard,0,29000
+MTR-1509,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,standard,1,28000
+MTR-1065,2.83,Samarinda Ilir,Samarinda Ilir,1,urgent,standard,0,25000
+MTR-0870,9.68,Samarinda Seberang,Loa Janan Ilir,0,reguler,standard,0,29000
+MTR-0294,5.89,Samarinda Ilir,Sungai Pinang,0,reguler,standard,1,27000
+MTR-1897,1.14,Sambutan,Sambutan,0,reguler,heavy,0,28000
+MTR-1178,3.39,Sungai Pinang,Sungai Pinang,0,urgent,standard,0,25000
+MTR-0743,9.68,Samarinda Seberang,Loa Janan Ilir,0,reguler,standard,0,29000
+MTR-0873,5.39,Sungai Pinang,Samarinda Ilir,0,urgent,standard,0,26000
+MTR-0285,9.22,Sungai Pinang,Samarinda Ulu,0,reguler,standard,0,29000
+MTR-0075,8.8,Sungai Pinang,Sambutan,0,reguler,standard,0,27000
+MTR-1723,3.47,Palaran,Palaran,0,urgent,standard,0,25000
+MTR-1150,2.97,Samarinda Ulu,Samarinda Ulu,0,reguler,heavy,0,24000
+MTR-1777,9.49,Samarinda Utara,Samarinda Kota,0,reguler,standard,0,29000
+MTR-0205,1.32,Loa Janan Ilir,Loa Janan Ilir,1,reguler,standard,1,26000
+MTR-1214,9.34,Sambutan,Samarinda Ulu,0,reguler,standard,0,29000
+MTR-0144,0.94,Samarinda Ilir,Samarinda Kota,0,reguler,standard,1,25000
+MTR-0516,2.38,Sungai Kunjang,Sungai Kunjang,1,urgent,standard,0,25000
+MTR-0596,3.6,Sambutan,Samarinda Kota,0,reguler,standard,1,27000
+MTR-1410,1.03,Sungai Kunjang,Sungai Kunjang,0,urgent,standard,0,25000
+MTR-1789,8.73,Samarinda Utara,Samarinda Ilir,0,reguler,standard,0,27000
+MTR-1661,2.18,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,0,24000
+MTR-0627,5.97,Samarinda Ulu,Samarinda Kota,0,reguler,standard,1,26000
+MTR-0395,1.18,Samarinda Seberang,Samarinda Seberang,0,reguler,heavy,0,26000
+MTR-0981,5.97,Samarinda Ulu,Samarinda Kota,0,reguler,heavy,0,28000
+MTR-1718,3.56,Samarinda Ulu,Samarinda Ulu,2,reguler,standard,0,27000
+MTR-1692,3.46,Sungai Kunjang,Sungai Kunjang,0,reguler,standard,1,27000
+MTR-1973,9.38,Samarinda Seberang,Sambutan,0,reguler,standard,0,29000
+MTR-0746,3.01,Sungai Kunjang,Sungai Kunjang,1,reguler,standard,1,30000
+MTR-1189,17.71,Loa Janan Ilir,Sambutan,1,reguler,standard,0,50000
+MTR-0635,13.15,Samarinda Ulu,Samarinda Utara,0,reguler,standard,0,37000
+MTR-1428,10.0,Sungai Kunjang,Samarinda Kota,0,urgent,standard,0,35000
+MTR-1444,10.23,Loa Janan Ilir,Samarinda Seberang,0,reguler,standard,0,31000
+MTR-1336,11.6,Sambutan,Samarinda Utara,0,reguler,standard,0,33000
+MTR-0746,3.01,Sungai Kunjang,Sungai Kunjang,1,reguler,standard,1,30000
+MTR-1125,3.88,Sambutan,Samarinda Ilir,0,reguler,heavy,0,34000
+MTR-0153,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,heavy,0,40000
+MTR-0650,15.81,Loa Janan Ilir,Samarinda Ulu,1,reguler,standard,0,46000
+MTR-0824,9.25,Samarinda Seberang,Samarinda Ulu,1,reguler,standard,0,34000
+MTR-0389,16.29,Loa Janan Ilir,Samarinda Kota,0,reguler,standard,0,43000
+MTR-1452,3.2,Samarinda Seberang,Samarinda Seberang,0,reguler,heavy,0,33000
+MTR-1820,12.56,Samarinda Utara,Samarinda Ulu,0,reguler,standard,0,35000
+MTR-1083,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,heavy,0,35000
+MTR-0982,17.53,Sambutan,Loa Janan Ilir,0,reguler,standard,0,45000
+MTR-0946,8.72,Sambutan,Sungai Pinang,1,reguler,standard,0,32000
+MTR-1828,10.94,Sungai Kunjang,Samarinda Ilir,0,reguler,heavy,0,40000
+MTR-1152,8.72,Sambutan,Sungai Pinang,1,reguler,standard,0,32000
+MTR-0322,10.0,Sungai Kunjang,Samarinda Kota,2,reguler,standard,0,39000
+MTR-0438,10.29,Samarinda Ulu,Sungai Pinang,0,urgent,standard,0,36000
+MTR-0622,11.51,Sambutan,Sungai Kunjang,1,reguler,standard,0,38000
+MTR-1283,18.97,Sungai Kunjang,Samarinda Utara,0,reguler,standard,1,57000
+MTR-1876,10.23,Loa Janan Ilir,Samarinda Seberang,0,urgent,standard,0,37000
+MTR-1119,2.99,Palaran,Palaran,0,reguler,heavy,0,33000
+MTR-0848,3.66,Samarinda Ilir,Samarinda Ilir,0,urgent,standard,1,32000
+MTR-1189,17.71,Loa Janan Ilir,Sambutan,1,reguler,standard,0,50000
+MTR-0993,1.26,Samarinda Kota,Samarinda Kota,2,urgent,standard,0,33000
+MTR-1721,11.41,Sungai Kunjang,Sambutan,0,reguler,standard,0,33000
+MTR-0644,9.38,Samarinda Seberang,Sambutan,0,urgent,standard,0,39000
+MTR-0229,1.58,Loa Janan Ilir,Loa Janan Ilir,0,reguler,heavy,0,32000
+MTR-0578,11.51,Sambutan,Sungai Kunjang,1,reguler,standard,0,38000
+MTR-1452,3.2,Samarinda Seberang,Samarinda Seberang,0,reguler,heavy,0,33000
+MTR-1928,9.73,Samarinda Seberang,Samarinda Kota,0,reguler,heavy,0,41000
+MTR-0218,10.67,Samarinda Seberang,Samarinda Ilir,0,reguler,standard,0,31000
+MTR-1336,11.6,Sambutan,Samarinda Utara,0,reguler,standard,0,33000
+MTR-1972,3.28,Samarinda Utara,Samarinda Utara,1,urgent,standard,0,32000
+MTR-0343,11.28,Loa Janan Ilir,Sungai Kunjang,0,reguler,standard,0,33000
+MTR-0833,11.51,Sambutan,Sungai Kunjang,0,reguler,standard,0,33000
+MTR-1736,9.25,Samarinda Seberang,Samarinda Ulu,0,reguler,heavy,1,43000
+MTR-0519,8.23,Sungai Kunjang,Samarinda Ulu,0,urgent,heavy,0,53000
+MTR-0472,17.53,Sambutan,Loa Janan Ilir,0,reguler,standard,0,45000
+MTR-0988,9.51,Samarinda Kota,Samarinda Utara,0,reguler,standard,1,36000
+MTR-1448,17.23,Loa Janan Ilir,Samarinda Ilir,0,reguler,standard,0,45000
+MTR-1472,9.34,Sambutan,Samarinda Ulu,0,urgent,standard,0,36000
+MTR-0789,13.72,Samarinda Ulu,Loa Janan Ilir,0,urgent,standard,0,45000
+MTR-0003,6.91,Samarinda Ulu,Samarinda Ilir,0,urgent,standard,1,40000
+MTR-0647,23.7,Loa Janan Ilir,Sungai Pinang,1,reguler,standard,0,62000
+MTR-0882,2.19,Palaran,Palaran,0,reguler,heavy,0,35000
+MTR-0517,3.12,Palaran,Palaran,0,urgent,standard,1,34000
+MTR-0816,11.43,Samarinda Ilir,Sungai Kunjang,0,reguler,standard,0,33000
+MTR-0247,10.0,Sungai Kunjang,Samarinda Kota,0,urgent,standard,0,37000
+MTR-1078,2.45,Samarinda Kota,Sambutan,0,reguler,heavy,0,35000
+MTR-0699,9.51,Samarinda Kota,Samarinda Utara,0,reguler,standard,1,34000
+MTR-1221,11.6,Sambutan,Samarinda Utara,0,reguler,heavy,0,51000
+MTR-1409,8.72,Sambutan,Sungai Pinang,1,reguler,standard,0,32000
+MTR-1902,2.97,Sungai Kunjang,Sungai Kunjang,2,reguler,heavy,0,39000
+MTR-0579,8.72,Sambutan,Sungai Pinang,1,reguler,standard,0,32000
+MTR-0688,9.49,Samarinda Utara,Samarinda Kota,0,reguler,standard,1,34000
+MTR-1623,3.4,Samarinda Utara,Sungai Pinang,0,urgent,heavy,0,36000
+MTR-1189,17.71,Loa Janan Ilir,Sambutan,1,reguler,standard,0,50000
+MTR-0153,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,heavy,0,40000
+MTR-1363,2.92,Loa Janan Ilir,Loa Janan Ilir,0,urgent,heavy,0,32000
+MTR-0993,1.26,Samarinda Kota,Samarinda Kota,2,urgent,standard,0,33000
+MTR-1266,17.45,Samarinda Ilir,Loa Janan Ilir,0,reguler,standard,0,45000
+MTR-0939,3.4,Samarinda Utara,Sungai Pinang,0,reguler,heavy,0,31000
+MTR-0373,9.44,Sungai Kunjang,Samarinda Seberang,0,urgent,standard,0,38000
+MTR-1485,11.28,Loa Janan Ilir,Sungai Kunjang,0,reguler,standard,0,33000
+MTR-0988,9.51,Samarinda Kota,Samarinda Utara,0,reguler,standard,1,36000
+MTR-1513,3.88,Samarinda Utara,Samarinda Utara,0,reguler,heavy,0,33000
+MTR-0409,9.34,Sambutan,Samarinda Ulu,0,reguler,heavy,0,36000
+MTR-1363,2.92,Loa Janan Ilir,Loa Janan Ilir,0,urgent,heavy,0,32000
+MTR-0848,3.66,Samarinda Ilir,Samarinda Ilir,0,urgent,standard,1,32000
+MTR-1737,7.38,Samarinda Ulu,Sambutan,0,reguler,heavy,0,33000
+MTR-0203,1.61,Samarinda Seberang,Samarinda Seberang,1,urgent,standard,0,30000
+MTR-0768,9.38,Samarinda Seberang,Sambutan,0,urgent,standard,1,46000
+MTR-0771,12.56,Samarinda Utara,Samarinda Ulu,0,reguler,standard,0,35000
+MTR-1722,10.0,Sungai Kunjang,Samarinda Kota,0,reguler,heavy,0,40000
+MTR-0539,3.86,Sungai Kunjang,Sungai Kunjang,0,reguler,heavy,0,32000
+MTR-1029,1.05,Sungai Kunjang,Sungai Kunjang,1,urgent,standard,0,30000
+MTR-0766,6.44,Samarinda Ulu,Sungai Kunjang,2,reguler,standard,0,33000
+MTR-1147,30.7,Samarinda Utara,Palaran,0,reguler,standard,0,71000
+MTR-1474,16.11,Sungai Kunjang,Sungai Pinang,0,reguler,standard,0,43000
+MTR-0647,23.7,Loa Janan Ilir,Sungai Pinang,1,reguler,standard,0,62000
+MTR-0450,8.8,Sungai Pinang,Sambutan,0,reguler,standard,1,32000
+MTR-1665,10.0,Sungai Kunjang,Samarinda Kota,1,reguler,standard,0,34000
+MTR-1533,20.81,Samarinda Utara,Samarinda Seberang,0,urgent,standard,0,61000
+MTR-1659,3.77,Samarinda Ulu,Samarinda Ulu,0,reguler,heavy,0,33000
+MTR-1737,7.38,Samarinda Ulu,Sambutan,0,reguler,heavy,0,33000
+MTR-1132,6.44,Samarinda Ulu,Sungai Kunjang,0,urgent,standard,0,30000
+MTR-0218,10.67,Samarinda Seberang,Samarinda Ilir,0,reguler,standard,0,31000
+MTR-1180,9.44,Sungai Kunjang,Samarinda Seberang,1,urgent,standard,0,42000
+MTR-0234,6.06,Samarinda Ilir,Samarinda Ulu,0,reguler,standard,1,31000
+MTR-1610,17.53,Sambutan,Loa Janan Ilir,0,reguler,standard,0,45000
+MTR-0595,13.72,Samarinda Ulu,Loa Janan Ilir,0,reguler,standard,0,37000
+MTR-1983,8.27,Samarinda Ulu,Samarinda Seberang,1,urgent,standard,1,44000
+MTR-1630,10.82,Sungai Kunjang,Loa Janan Ilir,0,reguler,standard,0,31000
+MTR-0655,11.41,Sungai Kunjang,Sambutan,0,reguler,standard,1,43000
+MTR-0037,12.0,Samarinda Ilir,Samarinda Seberang,0,reguler,standard,0,33000
+MTR-1633,1.15,Samarinda Kota,Samarinda Kota,2,reguler,standard,1,33000
+MTR-1704,5.39,Sungai Pinang,Samarinda Ilir,2,reguler,standard,0,31000
+MTR-0789,13.72,Samarinda Ulu,Loa Janan Ilir,0,urgent,standard,0,45000
+MTR-1487,10.44,Samarinda Kota,Samarinda Seberang,0,reguler,standard,0,31000
+MTR-1069,13.15,Samarinda Ulu,Samarinda Utara,0,reguler,standard,1,45000
+MTR-1452,3.2,Samarinda Seberang,Samarinda Seberang,0,reguler,heavy,0,33000
+MTR-0265,3.6,Sambutan,Samarinda Kota,1,urgent,standard,0,32000
+MTR-1974,3.4,Samarinda Utara,Sungai Pinang,0,reguler,heavy,0,37000
+MTR-1221,11.6,Sambutan,Samarinda Utara,0,reguler,heavy,0,51000
+MTR-1419,10.23,Loa Janan Ilir,Samarinda Seberang,0,urgent,standard,0,40000
+MTR-1906,9.44,Sungai Kunjang,Samarinda Seberang,0,urgent,standard,0,38000
+MTR-0230,6.06,Samarinda Ilir,Samarinda Ulu,0,urgent,standard,0,30000
+MTR-0768,9.38,Samarinda Seberang,Sambutan,0,urgent,standard,1,46000
+MTR-0266,3.34,Samarinda Ulu,Samarinda Ulu,0,reguler,heavy,0,31000
+MTR-1334,10.94,Sungai Kunjang,Samarinda Ilir,0,reguler,standard,0,31000
+MTR-1147,30.7,Samarinda Utara,Palaran,0,reguler,standard,0,71000
+MTR-1659,3.77,Samarinda Ulu,Samarinda Ulu,0,reguler,heavy,0,33000
+MTR-1641,10.23,Loa Janan Ilir,Samarinda Seberang,0,reguler,heavy,0,51000
+MTR-1477,2.16,Palaran,Palaran,0,reguler,heavy,0,35000
+MTR-0507,8.75,Samarinda Ilir,Samarinda Utara,0,urgent,heavy,0,49000
+MTR-1271,17.99,Samarinda Seberang,Palaran,0,urgent,standard,0,52000
+MTR-1659,3.77,Samarinda Ulu,Samarinda Ulu,0,reguler,heavy,0,33000
+MTR-1485,11.28,Loa Janan Ilir,Sungai Kunjang,0,reguler,standard,0,33000
+MTR-0684,10.23,Loa Janan Ilir,Samarinda Seberang,0,reguler,standard,0,31000
+MTR-0587,11.6,Sambutan,Samarinda Utara,0,reguler,standard,0,33000
+MTR-0845,10.67,Samarinda Seberang,Samarinda Ilir,0,reguler,standard,0,31000
+MTR-1804,17.71,Loa Janan Ilir,Sambutan,0,urgent,standard,1,58000
+MTR-1900,3.38,Samarinda Ulu,Samarinda Ulu,1,urgent,standard,0,30000
+MTR-1881,12.56,Samarinda Utara,Samarinda Ulu,0,urgent,standard,0,41000
+MTR-1354,19.64,Loa Janan Ilir,Palaran,0,reguler,standard,0,49000
+MTR-1475,6.06,Samarinda Ilir,Samarinda Ulu,1,urgent,standard,0,36000
+MTR-0088,9.34,Sambutan,Samarinda Ulu,0,urgent,heavy,0,54000
+MTR-0541,10.94,Sungai Kunjang,Samarinda Ilir,0,reguler,standard,0,31000
+MTR-1806,13.72,Samarinda Ulu,Loa Janan Ilir,0,reguler,standard,0,37000
+MTR-1119,2.99,Palaran,Palaran,0,reguler,heavy,0,33000
+MTR-1425,8.27,Samarinda Ulu,Samarinda Seberang,0,reguler,heavy,0,41000
+MTR-1983,8.27,Samarinda Ulu,Samarinda Seberang,1,urgent,standard,1,44000
+MTR-0340,8.27,Samarinda Ulu,Samarinda Seberang,0,urgent,standard,0,36000
+MTR-0541,10.94,Sungai Kunjang,Samarinda Ilir,0,reguler,standard,0,31000
+MTR-1132,6.44,Samarinda Ulu,Sungai Kunjang,0,urgent,standard,0,30000
+MTR-1219,3.64,Sungai Kunjang,Sungai Kunjang,2,reguler,standard,1,32000
+MTR-1409,8.72,Sambutan,Sungai Pinang,1,reguler,standard,0,32000
+MTR-0597,11.6,Sambutan,Samarinda Utara,0,urgent,standard,1,50000
+MTR-0959,6.91,Samarinda Ulu,Samarinda Ilir,0,reguler,standard,1,33000
+MTR-1659,3.77,Samarinda Ulu,Samarinda Ulu,0,reguler,heavy,0,33000
+MTR-0993,1.26,Samarinda Kota,Samarinda Kota,2,urgent,standard,0,33000
+MTR-1054,2.38,Samarinda Utara,Samarinda Utara,0,reguler,heavy,0,35000
+MTR-1906,9.44,Sungai Kunjang,Samarinda Seberang,0,urgent,standard,0,38000
+MTR-1949,22.16,Palaran,Samarinda Kota,1,reguler,standard,0,60000
+MTR-0784,9.25,Samarinda Seberang,Samarinda Ulu,1,reguler,heavy,0,39000
+MTR-0282,10.23,Loa Janan Ilir,Samarinda Seberang,0,reguler,standard,0,31000
+MTR-0641,6.16,Sungai Pinang,Samarinda Kota,1,reguler,standard,1,35000
+MTR-0162,10.67,Samarinda Seberang,Samarinda Ilir,0,reguler,standard,0,31000
+MTR-0551,9.44,Sungai Kunjang,Samarinda Seberang,2,reguler,standard,0,39000
+MTR-0962,0.94,Samarinda Ilir,Samarinda Kota,1,reguler,heavy,0,36000
+MTR-1054,2.38,Samarinda Utara,Samarinda Utara,0,reguler,heavy,0,35000
+MTR-1928,9.73,Samarinda Seberang,Samarinda Kota,0,reguler,heavy,0,41000
+MTR-0256,3.88,Sambutan,Samarinda Ilir,0,reguler,heavy,0,35000
+MTR-1633,1.15,Samarinda Kota,Samarinda Kota,2,reguler,standard,1,33000
+MTR-0389,16.29,Loa Janan Ilir,Samarinda Kota,0,reguler,standard,0,43000
+MTR-1881,12.56,Samarinda Utara,Samarinda Ulu,0,urgent,standard,0,41000
+MTR-0507,8.75,Samarinda Ilir,Samarinda Utara,0,urgent,heavy,0,49000
+MTR-0282,10.23,Loa Janan Ilir,Samarinda Seberang,0,reguler,standard,0,31000
+MTR-1988,2.45,Samarinda Kota,Sambutan,0,reguler,heavy,0,33000
+MTR-1303,3.02,Sungai Kunjang,Sungai Kunjang,0,reguler,heavy,0,30000
+MTR-1477,2.16,Palaran,Palaran,0,reguler,heavy,0,35000
+MTR-0234,6.06,Samarinda Ilir,Samarinda Ulu,0,reguler,standard,1,31000
+MTR-0967,3.76,Samarinda Ulu,Samarinda Ulu,0,reguler,heavy,0,37000
+MTR-1303,3.02,Sungai Kunjang,Sungai Kunjang,0,reguler,heavy,0,30000
+MTR-1069,13.15,Samarinda Ulu,Samarinda Utara,0,reguler,standard,1,45000
+MTR-1303,3.02,Sungai Kunjang,Sungai Kunjang,0,reguler,heavy,0,30000
+MTR-0647,23.7,Loa Janan Ilir,Sungai Pinang,1,reguler,standard,0,62000
+MTR-1354,19.64,Loa Janan Ilir,Palaran,0,reguler,standard,0,49000
+MTR-1303,3.02,Sungai Kunjang,Sungai Kunjang,0,reguler,heavy,0,30000
+MTR-0517,3.12,Palaran,Palaran,0,urgent,standard,1,34000
+MTR-1535,11.41,Sungai Kunjang,Sambutan,1,urgent,standard,0,43000
+MTR-0683,27.13,Palaran,Samarinda Ulu,0,reguler,standard,0,65000
+MTR-0816,11.43,Samarinda Ilir,Sungai Kunjang,0,reguler,standard,0,33000
+MTR-1810,11.41,Sungai Kunjang,Sambutan,1,reguler,standard,0,38000
+MTR-1054,2.38,Samarinda Utara,Samarinda Utara,0,reguler,heavy,0,35000
+MTR-0917,18.1,Palaran,Samarinda Seberang,0,reguler,heavy,0,58000
+MTR-1535,11.41,Sungai Kunjang,Sambutan,1,urgent,standard,0,43000
+MTR-0988,9.51,Samarinda Kota,Samarinda Utara,0,reguler,standard,1,36000
+MTR-1633,1.15,Samarinda Kota,Samarinda Kota,2,reguler,standard,1,33000
+MTR-1221,11.6,Sambutan,Samarinda Utara,0,reguler,heavy,0,51000
+MTR-1881,12.56,Samarinda Utara,Samarinda Ulu,0,urgent,standard,0,41000
+MTR-0162,10.67,Samarinda Seberang,Samarinda Ilir,0,reguler,standard,0,31000
+MTR-1798,8.23,Sungai Kunjang,Samarinda Ulu,0,reguler,standard,1,35000
+MTR-0494,1.36,Samarinda Utara,Samarinda Utara,1,urgent,standard,1,37000
+MTR-0808,2.46,Samarinda Kota,Samarinda Kota,0,reguler,heavy,0,31000
+MTR-1727,1.74,Samarinda Ulu,Samarinda Ulu,0,reguler,heavy,0,33000
+MTR-1419,10.23,Loa Janan Ilir,Samarinda Seberang,0,urgent,standard,0,40000
+MTR-0982,17.53,Sambutan,Loa Janan Ilir,0,reguler,standard,0,45000
+MTR-1513,3.88,Samarinda Utara,Samarinda Utara,0,reguler,heavy,0,33000
+MTR-0972,12.0,Samarinda Ilir,Samarinda Seberang,0,reguler,standard,0,33000
+MTR-0162,10.67,Samarinda Seberang,Samarinda Ilir,0,reguler,standard,0,31000
+MTR-0709,3.61,Palaran,Palaran,0,reguler,heavy,1,43000
+MTR-1646,9.34,Sambutan,Samarinda Ulu,0,urgent,heavy,0,45000
+MTR-1911,10.82,Sungai Kunjang,Loa Janan Ilir,0,reguler,standard,0,31000
+MTR-1180,9.44,Sungai Kunjang,Samarinda Seberang,1,urgent,standard,0,42000
+MTR-1138,22.44,Palaran,Samarinda Ilir,0,reguler,standard,0,55000
+MTR-1354,19.64,Loa Janan Ilir,Palaran,0,reguler,standard,0,49000
+MTR-0641,6.16,Sungai Pinang,Samarinda Kota,1,reguler,standard,1,35000
+MTR-1282,2.83,Samarinda Ilir,Samarinda Ilir,0,urgent,heavy,0,41000
+MTR-1363,2.92,Loa Janan Ilir,Loa Janan Ilir,0,urgent,heavy,0,32000
+MTR-0799,10.94,Sungai Kunjang,Samarinda Ilir,0,reguler,standard,0,31000
+MTR-1282,2.83,Samarinda Ilir,Samarinda Ilir,0,urgent,heavy,0,41000
+MTR-1542,16.29,Loa Janan Ilir,Samarinda Kota,0,reguler,standard,0,43000
+MTR-1945,16.11,Sungai Kunjang,Sungai Pinang,0,reguler,standard,0,43000
+MTR-0959,6.91,Samarinda Ulu,Samarinda Ilir,0,reguler,standard,1,33000
+MTR-1634,9.51,Samarinda Kota,Samarinda Utara,0,reguler,heavy,0,43000
+MTR-1029,1.05,Sungai Kunjang,Sungai Kunjang,1,urgent,standard,0,30000
+MTR-0501,10.44,Samarinda Kota,Samarinda Seberang,1,reguler,standard,0,36000
+MTR-0273,2.58,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,1,30000
+MTR-1167,8.23,Sungai Kunjang,Samarinda Ulu,0,urgent,standard,0,35000
+MTR-0037,12.0,Samarinda Ilir,Samarinda Seberang,0,reguler,standard,0,33000
+MTR-1831,8.27,Samarinda Ulu,Samarinda Seberang,1,reguler,standard,0,32000
+MTR-1363,2.92,Loa Janan Ilir,Loa Janan Ilir,0,urgent,heavy,0,32000
+MTR-1646,9.34,Sambutan,Samarinda Ulu,0,urgent,heavy,0,45000
+MTR-0772,5.89,Samarinda Ilir,Sungai Pinang,1,reguler,heavy,0,40000
+MTR-1204,2.18,Sungai Kunjang,Sungai Kunjang,0,reguler,heavy,0,31000
+MTR-0517,3.12,Palaran,Palaran,0,urgent,standard,1,34000
+MTR-1623,3.4,Samarinda Utara,Sungai Pinang,0,urgent,heavy,0,36000
+MTR-0657,20.17,Palaran,Loa Janan Ilir,1,reguler,standard,0,56000
+MTR-1046,3.96,Samarinda Ulu,Samarinda Ulu,0,urgent,heavy,1,39000
+MTR-0246,11.43,Samarinda Ilir,Sungai Kunjang,0,reguler,standard,0,33000
+MTR-1881,12.56,Samarinda Utara,Samarinda Ulu,0,urgent,standard,0,41000
+MTR-0539,3.86,Sungai Kunjang,Sungai Kunjang,0,reguler,heavy,0,32000
+MTR-0282,10.23,Loa Janan Ilir,Samarinda Seberang,0,reguler,standard,0,31000
+MTR-0037,12.0,Samarinda Ilir,Samarinda Seberang,0,reguler,standard,0,33000
+MTR-0799,10.94,Sungai Kunjang,Samarinda Ilir,0,reguler,standard,0,31000
+MTR-1623,3.4,Samarinda Utara,Sungai Pinang,0,urgent,heavy,0,36000
+MTR-0373,9.44,Sungai Kunjang,Samarinda Seberang,0,urgent,standard,0,38000
+MTR-1452,3.2,Samarinda Seberang,Samarinda Seberang,0,reguler,heavy,0,33000
+MTR-0389,16.29,Loa Janan Ilir,Samarinda Kota,0,reguler,standard,0,43000
+MTR-0816,11.43,Samarinda Ilir,Sungai Kunjang,0,reguler,standard,0,33000
+MTR-0560,9.68,Samarinda Seberang,Loa Janan Ilir,0,reguler,standard,1,35000
+MTR-1152,8.72,Sambutan,Sungai Pinang,1,reguler,standard,0,32000
+MTR-0784,9.25,Samarinda Seberang,Samarinda Ulu,1,reguler,heavy,0,39000
+MTR-1217,11.51,Sambutan,Sungai Kunjang,0,reguler,standard,1,42000
+MTR-1303,3.02,Sungai Kunjang,Sungai Kunjang,0,reguler,heavy,0,30000
+MTR-0629,3.52,Samarinda Utara,Samarinda Utara,1,reguler,heavy,0,37000
+MTR-0657,20.17,Palaran,Loa Janan Ilir,1,reguler,standard,0,56000
+MTR-1487,10.44,Samarinda Kota,Samarinda Seberang,0,reguler,standard,0,31000
+MTR-0772,5.89,Samarinda Ilir,Sungai Pinang,1,reguler,heavy,0,40000
+MTR-0037,12.0,Samarinda Ilir,Samarinda Seberang,0,reguler,standard,0,33000
+MTR-0379,11.43,Samarinda Ilir,Sungai Kunjang,0,reguler,standard,0,33000
+MTR-1797,17.45,Samarinda Ilir,Loa Janan Ilir,0,reguler,standard,0,45000
+MTR-0450,8.8,Sungai Pinang,Sambutan,0,reguler,standard,1,32000
+MTR-0373,9.44,Sungai Kunjang,Samarinda Seberang,0,urgent,standard,0,38000
+MTR-1289,10.0,Sungai Kunjang,Samarinda Kota,1,reguler,standard,0,34000
+MTR-1152,8.72,Sambutan,Sungai Pinang,1,reguler,standard,0,32000
+MTR-0479,11.6,Sambutan,Samarinda Utara,0,reguler,standard,0,33000
+MTR-1665,10.0,Sungai Kunjang,Samarinda Kota,1,reguler,standard,0,34000
+MTR-1828,10.94,Sungai Kunjang,Samarinda Ilir,0,reguler,heavy,0,40000
+MTR-1623,3.4,Samarinda Utara,Sungai Pinang,0,urgent,heavy,0,36000
+MTR-0218,10.67,Samarinda Seberang,Samarinda Ilir,0,reguler,standard,0,31000
+MTR-1528,22.44,Palaran,Samarinda Ilir,0,reguler,standard,0,55000
+MTR-0959,6.91,Samarinda Ulu,Samarinda Ilir,0,reguler,standard,1,33000
+MTR-1610,17.53,Sambutan,Loa Janan Ilir,0,reguler,standard,0,45000
+MTR-0424,17.71,Loa Janan Ilir,Sambutan,0,urgent,standard,0,52000
+MTR-0322,10.0,Sungai Kunjang,Samarinda Kota,2,reguler,standard,0,39000
+MTR-0604,13.15,Samarinda Ulu,Samarinda Utara,0,reguler,standard,0,37000
+MTR-1657,9.44,Sungai Kunjang,Samarinda Seberang,0,reguler,standard,1,39000
+MTR-1228,17.99,Samarinda Seberang,Palaran,0,reguler,standard,0,45000
+MTR-1521,26.08,Palaran,Sungai Pinang,1,urgent,standard,0,74000
+MTR-0644,9.38,Samarinda Seberang,Sambutan,0,urgent,standard,0,39000
+MTR-1472,9.34,Sambutan,Samarinda Ulu,0,urgent,standard,0,36000
+MTR-1906,9.44,Sungai Kunjang,Samarinda Seberang,0,urgent,standard,0,38000
+MTR-1406,6.16,Sungai Pinang,Samarinda Kota,2,reguler,standard,0,33000
+MTR-1818,10.29,Samarinda Ulu,Sungai Pinang,0,reguler,standard,0,31000
+MTR-1828,10.94,Sungai Kunjang,Samarinda Ilir,0,reguler,heavy,0,40000
+MTR-0597,11.6,Sambutan,Samarinda Utara,0,urgent,standard,1,50000
+MTR-1911,10.82,Sungai Kunjang,Loa Janan Ilir,0,reguler,standard,0,31000
+MTR-0541,10.94,Sungai Kunjang,Samarinda Ilir,0,reguler,standard,0,31000
+MTR-1623,3.4,Samarinda Utara,Sungai Pinang,0,urgent,heavy,0,36000
+MTR-0799,10.94,Sungai Kunjang,Samarinda Ilir,0,reguler,standard,0,31000
+MTR-0711,18.98,Samarinda Utara,Sungai Kunjang,0,urgent,standard,0,53000
+MTR-0789,13.72,Samarinda Ulu,Loa Janan Ilir,0,urgent,standard,0,45000
+MTR-0946,8.72,Sambutan,Sungai Pinang,1,reguler,standard,0,32000
+MTR-1283,18.97,Sungai Kunjang,Samarinda Utara,0,reguler,standard,1,57000
+MTR-1450,9.25,Samarinda Seberang,Samarinda Ulu,0,reguler,standard,1,37000
+MTR-1633,1.15,Samarinda Kota,Samarinda Kota,2,reguler,standard,1,33000
+MTR-0683,27.13,Palaran,Samarinda Ulu,0,reguler,standard,0,65000
+MTR-1657,9.44,Sungai Kunjang,Samarinda Seberang,0,reguler,standard,1,39000
+MTR-1549,10.23,Loa Janan Ilir,Samarinda Seberang,0,reguler,standard,0,31000
+MTR-0717,8.23,Sungai Kunjang,Samarinda Ulu,0,reguler,standard,1,36000
+MTR-0037,12.0,Samarinda Ilir,Samarinda Seberang,0,reguler,standard,0,33000
+MTR-0282,10.23,Loa Janan Ilir,Samarinda Seberang,0,reguler,standard,0,31000
+MTR-0246,11.43,Samarinda Ilir,Sungai Kunjang,0,reguler,standard,0,33000
+MTR-1513,3.88,Samarinda Utara,Samarinda Utara,0,reguler,heavy,0,33000
+MTR-0474,11.6,Sambutan,Samarinda Utara,1,reguler,heavy,0,45000
+MTR-0221,3.64,Samarinda Seberang,Samarinda Seberang,0,urgent,heavy,0,31000
+MTR-0500,8.23,Sungai Kunjang,Samarinda Ulu,0,reguler,heavy,1,41000
+MTR-0037,12.0,Samarinda Ilir,Samarinda Seberang,0,reguler,standard,0,33000
+MTR-0848,3.66,Samarinda Ilir,Samarinda Ilir,0,urgent,standard,1,32000
+MTR-0784,9.25,Samarinda Seberang,Samarinda Ulu,1,reguler,heavy,0,39000
+MTR-0699,9.51,Samarinda Kota,Samarinda Utara,0,reguler,standard,1,34000
+MTR-0438,10.29,Samarinda Ulu,Sungai Pinang,0,urgent,standard,0,36000
+MTR-1152,8.72,Sambutan,Sungai Pinang,1,reguler,standard,0,32000
+MTR-0258,10.82,Sungai Kunjang,Loa Janan Ilir,0,urgent,standard,0,41000
+MTR-0959,6.91,Samarinda Ulu,Samarinda Ilir,0,reguler,standard,1,33000
+MTR-1896,6.16,Sungai Pinang,Samarinda Kota,0,urgent,standard,0,30000
+MTR-1160,6.91,Samarinda Ulu,Samarinda Ilir,0,reguler,standard,1,31000
+MTR-1299,10.0,Sungai Kunjang,Samarinda Kota,0,urgent,heavy,0,46000
+MTR-0816,11.43,Samarinda Ilir,Sungai Kunjang,0,reguler,standard,0,33000
+MTR-0526,9.68,Samarinda Seberang,Loa Janan Ilir,2,reguler,standard,0,39000
+MTR-0733,10.29,Samarinda Ulu,Sungai Pinang,0,reguler,standard,0,31000
+MTR-1513,3.88,Samarinda Utara,Samarinda Utara,0,reguler,heavy,0,33000
+MTR-1431,1.65,Sambutan,Sambutan,2,urgent,standard,0,30000
+MTR-1245,3.28,Samarinda Utara,Samarinda Utara,0,urgent,heavy,0,35000
+MTR-0273,2.58,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,1,30000
+MTR-1683,12.14,Samarinda Utara,Sambutan,0,reguler,standard,0,35000
+MTR-0601,10.67,Samarinda Seberang,Samarinda Ilir,0,reguler,standard,0,31000
+MTR-1787,9.87,Samarinda Kota,Sungai Kunjang,0,reguler,standard,1,38000
+MTR-0629,3.52,Samarinda Utara,Samarinda Utara,1,reguler,heavy,0,37000
+MTR-1604,9.49,Samarinda Utara,Samarinda Kota,0,reguler,heavy,0,46000
+MTR-0857,9.44,Sungai Kunjang,Samarinda Seberang,0,reguler,standard,1,35000
+MTR-0424,17.71,Loa Janan Ilir,Sambutan,0,urgent,standard,0,52000
+MTR-1634,9.51,Samarinda Kota,Samarinda Utara,0,reguler,heavy,0,43000
+MTR-1119,2.99,Palaran,Palaran,0,reguler,heavy,0,33000
+MTR-1798,8.23,Sungai Kunjang,Samarinda Ulu,0,reguler,standard,1,35000
+MTR-1478,9.56,Sambutan,Samarinda Seberang,1,reguler,standard,0,34000
+MTR-0269,11.6,Sambutan,Samarinda Utara,0,reguler,standard,0,33000
+MTR-1900,3.38,Samarinda Ulu,Samarinda Ulu,1,urgent,standard,0,30000
+MTR-1804,17.71,Loa Janan Ilir,Sambutan,0,urgent,standard,1,58000
+MTR-0435,9.49,Samarinda Utara,Samarinda Kota,0,urgent,standard,1,44000
+MTR-0935,8.23,Sungai Kunjang,Samarinda Ulu,0,reguler,standard,1,35000
+MTR-1472,9.34,Sambutan,Samarinda Ulu,0,urgent,standard,0,36000
+MTR-0984,10.94,Sungai Kunjang,Samarinda Ilir,0,reguler,standard,0,31000
+MTR-0684,10.23,Loa Janan Ilir,Samarinda Seberang,0,reguler,standard,0,31000
+MTR-1448,17.23,Loa Janan Ilir,Samarinda Ilir,0,reguler,standard,0,45000
+MTR-1245,3.28,Samarinda Utara,Samarinda Utara,0,urgent,heavy,0,35000
+MTR-0153,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,heavy,0,40000
+MTR-0644,9.38,Samarinda Seberang,Sambutan,0,urgent,standard,0,39000
+MTR-0379,11.43,Samarinda Ilir,Sungai Kunjang,0,reguler,standard,0,33000
+MTR-1938,2.43,Sungai Pinang,Sungai Pinang,1,reguler,heavy,0,37000
+MTR-1147,30.7,Samarinda Utara,Palaran,0,reguler,standard,0,71000
+MTR-0993,1.26,Samarinda Kota,Samarinda Kota,2,urgent,standard,0,33000
+MTR-1059,6.06,Samarinda Ilir,Samarinda Ulu,1,urgent,standard,0,33000
+MTR-1820,12.56,Samarinda Utara,Samarinda Ulu,0,reguler,standard,0,35000
+MTR-0526,9.68,Samarinda Seberang,Loa Janan Ilir,2,reguler,standard,0,39000
+MTR-1231,3.86,Samarinda Utara,Samarinda Utara,0,reguler,heavy,0,36000
+MTR-1988,2.45,Samarinda Kota,Sambutan,0,reguler,heavy,0,33000
+MTR-1119,2.99,Palaran,Palaran,0,reguler,heavy,0,33000
+MTR-1189,17.71,Loa Janan Ilir,Sambutan,1,reguler,standard,0,50000
+MTR-0816,11.43,Samarinda Ilir,Sungai Kunjang,0,reguler,standard,0,33000
+MTR-1069,13.15,Samarinda Ulu,Samarinda Utara,0,reguler,standard,1,45000
+MTR-1472,9.34,Sambutan,Samarinda Ulu,0,urgent,standard,0,36000
+MTR-0988,9.51,Samarinda Kota,Samarinda Utara,0,reguler,standard,1,36000
+MTR-1204,2.18,Sungai Kunjang,Sungai Kunjang,0,reguler,heavy,0,31000
+MTR-1219,3.64,Sungai Kunjang,Sungai Kunjang,2,reguler,standard,1,32000
+MTR-1974,3.4,Samarinda Utara,Sungai Pinang,0,reguler,heavy,0,37000
+MTR-0746,3.01,Sungai Kunjang,Sungai Kunjang,1,reguler,standard,1,30000
+MTR-0899,3.74,Samarinda Utara,Samarinda Utara,0,reguler,heavy,0,30000
+MTR-0329,8.8,Sungai Pinang,Sambutan,0,reguler,heavy,0,39000
+MTR-1802,11.28,Loa Janan Ilir,Sungai Kunjang,0,urgent,standard,0,41000
+MTR-1945,16.11,Sungai Kunjang,Sungai Pinang,0,reguler,standard,0,43000
+MTR-1646,9.34,Sambutan,Samarinda Ulu,0,urgent,heavy,0,45000
+MTR-1462,6.65,Samarinda Kota,Sungai Pinang,1,urgent,standard,0,37000
+MTR-1138,22.44,Palaran,Samarinda Ilir,0,reguler,standard,0,55000
+MTR-0247,10.0,Sungai Kunjang,Samarinda Kota,0,urgent,standard,0,37000
+MTR-1657,9.44,Sungai Kunjang,Samarinda Seberang,0,reguler,standard,1,39000
+MTR-0799,10.94,Sungai Kunjang,Samarinda Ilir,0,reguler,standard,0,31000
+MTR-0123,11.51,Sambutan,Sungai Kunjang,0,urgent,standard,0,40000
+MTR-0560,9.68,Samarinda Seberang,Loa Janan Ilir,0,reguler,standard,1,35000
+MTR-0750,9.38,Samarinda Seberang,Sambutan,0,reguler,standard,1,38000
+MTR-1448,17.23,Loa Janan Ilir,Samarinda Ilir,0,reguler,standard,0,45000
+MTR-0526,9.68,Samarinda Seberang,Loa Janan Ilir,2,reguler,standard,0,39000
+MTR-1669,3.18,Sungai Kunjang,Sungai Kunjang,0,reguler,heavy,0,36000
+MTR-0456,0.96,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,1,30000
+MTR-0044,17.71,Loa Janan Ilir,Sambutan,0,reguler,heavy,0,53000
+MTR-1683,12.14,Samarinda Utara,Sambutan,0,reguler,standard,0,35000
+MTR-1029,1.05,Sungai Kunjang,Sungai Kunjang,1,urgent,standard,0,30000
+MTR-0526,9.68,Samarinda Seberang,Loa Janan Ilir,2,reguler,standard,0,39000
+MTR-1125,3.88,Sambutan,Samarinda Ilir,0,reguler,heavy,0,34000
+MTR-0094,9.25,Samarinda Seberang,Samarinda Ulu,0,urgent,standard,0,34000
+MTR-1043,1.44,Samarinda Kota,Samarinda Kota,0,reguler,heavy,1,45000
+MTR-1483,6.06,Samarinda Ilir,Samarinda Ulu,2,reguler,heavy,0,49000
+MTR-0507,8.75,Samarinda Ilir,Samarinda Utara,0,urgent,heavy,0,49000
+MTR-0917,18.1,Palaran,Samarinda Seberang,0,reguler,heavy,0,58000
+MTR-0086,3.56,Loa Janan Ilir,Loa Janan Ilir,2,reguler,standard,1,33000
+MTR-0595,13.72,Samarinda Ulu,Loa Janan Ilir,0,reguler,standard,0,37000
+MTR-0833,11.51,Sambutan,Sungai Kunjang,0,reguler,standard,0,33000
+MTR-1485,11.28,Loa Janan Ilir,Sungai Kunjang,0,reguler,standard,0,33000
+MTR-1191,8.8,Sungai Pinang,Sambutan,0,urgent,standard,0,36000
+MTR-1444,10.23,Loa Janan Ilir,Samarinda Seberang,0,reguler,standard,0,31000
+MTR-0946,8.72,Sambutan,Sungai Pinang,1,reguler,standard,0,32000
+MTR-1865,9.51,Samarinda Kota,Samarinda Utara,1,reguler,standard,1,41000
+MTR-0504,6.16,Sungai Pinang,Samarinda Kota,1,urgent,standard,1,40000
+MTR-1798,8.23,Sungai Kunjang,Samarinda Ulu,0,reguler,standard,1,35000
+MTR-0646,17.23,Loa Janan Ilir,Samarinda Ilir,1,reguler,standard,0,50000
+MTR-0532,10.44,Samarinda Kota,Samarinda Seberang,0,reguler,heavy,0,42000
+MTR-1646,9.34,Sambutan,Samarinda Ulu,0,urgent,heavy,0,45000
+MTR-0088,9.34,Sambutan,Samarinda Ulu,0,urgent,heavy,0,54000
+MTR-1454,3.34,Samarinda Ulu,Samarinda Ulu,0,urgent,standard,1,34000
+MTR-1127,11.28,Loa Janan Ilir,Sungai Kunjang,0,reguler,standard,0,33000
+MTR-0683,27.13,Palaran,Samarinda Ulu,0,reguler,standard,0,65000
+MTR-1865,9.51,Samarinda Kota,Samarinda Utara,1,reguler,standard,1,41000
+MTR-1802,11.28,Loa Janan Ilir,Sungai Kunjang,0,urgent,standard,0,41000
+MTR-1370,6.16,Sungai Pinang,Samarinda Kota,0,urgent,standard,0,33000
+MTR-0604,13.15,Samarinda Ulu,Samarinda Utara,0,reguler,standard,0,37000
+MTR-1057,15.81,Loa Janan Ilir,Samarinda Ulu,0,reguler,standard,0,41000
+MTR-1221,11.6,Sambutan,Samarinda Utara,0,reguler,heavy,0,51000
+MTR-1634,9.51,Samarinda Kota,Samarinda Utara,0,reguler,heavy,0,43000
+MTR-0824,9.25,Samarinda Seberang,Samarinda Ulu,1,reguler,standard,0,34000
+MTR-1665,10.0,Sungai Kunjang,Samarinda Kota,1,reguler,standard,0,34000
+MTR-0657,20.17,Palaran,Loa Janan Ilir,1,reguler,standard,0,56000
+MTR-1271,17.99,Samarinda Seberang,Palaran,0,urgent,standard,0,52000
+MTR-0034,2.78,Samarinda Seberang,Samarinda Seberang,2,urgent,standard,0,32000
+MTR-1432,3.33,Samarinda Ulu,Samarinda Ulu,0,urgent,heavy,1,49000
+MTR-1005,10.0,Sungai Kunjang,Samarinda Kota,0,reguler,heavy,0,37000
+MTR-0857,9.44,Sungai Kunjang,Samarinda Seberang,0,reguler,standard,1,35000
+MTR-0824,9.25,Samarinda Seberang,Samarinda Ulu,1,reguler,standard,0,34000
+MTR-1483,6.06,Samarinda Ilir,Samarinda Ulu,2,reguler,heavy,0,49000
+MTR-1988,2.45,Samarinda Kota,Sambutan,0,reguler,heavy,0,33000
+MTR-1299,10.0,Sungai Kunjang,Samarinda Kota,0,urgent,heavy,0,46000
+MTR-1432,3.33,Samarinda Ulu,Samarinda Ulu,0,urgent,heavy,1,49000
+MTR-0799,10.94,Sungai Kunjang,Samarinda Ilir,0,reguler,standard,0,31000
+MTR-0507,8.75,Samarinda Ilir,Samarinda Utara,0,urgent,heavy,0,49000
+MTR-0265,3.6,Sambutan,Samarinda Kota,1,urgent,standard,0,32000
+MTR-0711,18.98,Samarinda Utara,Sungai Kunjang,0,urgent,standard,0,53000
+MTR-1049,8.72,Sambutan,Sungai Pinang,1,reguler,standard,0,32000
+MTR-1513,3.88,Samarinda Utara,Samarinda Utara,0,reguler,heavy,0,33000
+MTR-1798,8.23,Sungai Kunjang,Samarinda Ulu,0,reguler,standard,1,35000
+MTR-1083,0.94,Samarinda Kota,Samarinda Ilir,0,reguler,heavy,0,35000
+MTR-1881,12.56,Samarinda Utara,Samarinda Ulu,0,urgent,standard,0,41000
+MTR-0389,16.29,Loa Janan Ilir,Samarinda Kota,0,reguler,standard,0,43000
+MTR-1009,10.82,Sungai Kunjang,Loa Janan Ilir,0,reguler,standard,0,31000
+MTR-0450,8.8,Sungai Pinang,Sambutan,0,reguler,standard,1,32000
+MTR-1610,17.53,Sambutan,Loa Janan Ilir,0,reguler,standard,0,45000
+MTR-1334,10.94,Sungai Kunjang,Samarinda Ilir,0,reguler,standard,0,31000
+MTR-1069,13.15,Samarinda Ulu,Samarinda Utara,0,reguler,standard,1,45000
+MTR-0234,6.06,Samarinda Ilir,Samarinda Ulu,0,reguler,standard,1,31000
+MTR-1722,10.0,Sungai Kunjang,Samarinda Kota,0,reguler,heavy,0,40000
+MTR-0363,10.23,Loa Janan Ilir,Samarinda Seberang,0,reguler,standard,0,31000
+MTR-1848,3.6,Sambutan,Samarinda Kota,0,reguler,heavy,0,33000
+MTR-1409,8.72,Sambutan,Sungai Pinang,1,reguler,standard,0,32000
+MTR-1127,11.28,Loa Janan Ilir,Sungai Kunjang,0,reguler,standard,0,33000
+MTR-1434,3.38,Sungai Pinang,Sungai Pinang,1,urgent,heavy,0,47000
+MTR-0500,8.23,Sungai Kunjang,Samarinda Ulu,0,reguler,heavy,1,41000
+MTR-0474,11.6,Sambutan,Samarinda Utara,1,reguler,heavy,0,45000
+MTR-0438,10.29,Samarinda Ulu,Sungai Pinang,0,urgent,standard,0,36000
+MTR-0519,8.23,Sungai Kunjang,Samarinda Ulu,0,urgent,heavy,0,53000
+MTR-0789,13.72,Samarinda Ulu,Loa Janan Ilir,0,urgent,standard,0,45000
+MTR-0153,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,heavy,0,40000
+MTR-0281,15.81,Loa Janan Ilir,Samarinda Ulu,0,reguler,standard,0,41000
+MTR-1472,9.34,Sambutan,Samarinda Ulu,0,urgent,standard,0,36000
+MTR-1772,3.65,Loa Janan Ilir,Loa Janan Ilir,0,reguler,heavy,0,31000
+MTR-0281,15.81,Loa Janan Ilir,Samarinda Ulu,0,reguler,standard,0,41000
+MTR-1540,1.83,Samarinda Ulu,Samarinda Ulu,0,reguler,heavy,0,31000
+MTR-0210,10.29,Samarinda Ulu,Sungai Pinang,0,urgent,standard,0,37000
+MTR-0899,3.74,Samarinda Utara,Samarinda Utara,0,reguler,heavy,0,30000
+MTR-1431,1.65,Sambutan,Sambutan,2,urgent,standard,0,30000
+MTR-1217,11.51,Sambutan,Sungai Kunjang,0,reguler,standard,1,42000
+MTR-0409,9.34,Sambutan,Samarinda Ulu,0,reguler,heavy,0,36000
+MTR-1828,10.94,Sungai Kunjang,Samarinda Ilir,0,reguler,heavy,0,40000
+MTR-0166,2.97,Samarinda Ilir,Sambutan,0,urgent,standard,1,31000
+MTR-0129,3.86,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,1,31000
+MTR-0946,8.72,Sambutan,Sungai Pinang,1,reguler,standard,0,32000
+MTR-1487,10.44,Samarinda Kota,Samarinda Seberang,0,reguler,standard,0,31000
+MTR-1855,26.09,Palaran,Sungai Kunjang,0,urgent,standard,0,73000
+MTR-0037,12.0,Samarinda Ilir,Samarinda Seberang,0,reguler,standard,0,33000
+MTR-1804,17.71,Loa Janan Ilir,Sambutan,0,urgent,standard,1,58000
+MTR-0507,8.75,Samarinda Ilir,Samarinda Utara,0,urgent,heavy,0,49000
+MTR-0389,16.29,Loa Janan Ilir,Samarinda Kota,0,reguler,standard,0,43000
+MTR-0273,2.58,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,1,30000
+MTR-0993,1.26,Samarinda Kota,Samarinda Kota,2,urgent,standard,0,33000
+MTR-1810,11.41,Sungai Kunjang,Sambutan,1,reguler,standard,0,38000
+MTR-0246,11.43,Samarinda Ilir,Sungai Kunjang,0,reguler,standard,0,33000
+MTR-0234,6.06,Samarinda Ilir,Samarinda Ulu,0,reguler,standard,1,31000
+MTR-1935,22.44,Palaran,Samarinda Ilir,0,reguler,standard,0,55000
+MTR-1900,3.38,Samarinda Ulu,Samarinda Ulu,1,urgent,standard,0,30000
+MTR-0044,17.71,Loa Janan Ilir,Sambutan,0,reguler,heavy,0,53000
+MTR-0409,9.34,Sambutan,Samarinda Ulu,0,reguler,heavy,0,36000
+MTR-0597,11.6,Sambutan,Samarinda Utara,0,urgent,standard,1,50000
+MTR-1787,9.87,Samarinda Kota,Sungai Kunjang,0,reguler,standard,1,38000
+MTR-1983,8.27,Samarinda Ulu,Samarinda Seberang,1,urgent,standard,1,44000
+MTR-1143,2.16,Samarinda Ulu,Samarinda Ulu,1,reguler,heavy,0,35000
+MTR-0409,9.34,Sambutan,Samarinda Ulu,0,reguler,heavy,0,36000
+MTR-1354,19.64,Loa Janan Ilir,Palaran,0,reguler,standard,0,49000
+MTR-0011,9.34,Sambutan,Samarinda Ulu,1,reguler,standard,0,34000
+MTR-1855,26.09,Palaran,Sungai Kunjang,0,urgent,standard,0,73000
+MTR-0824,9.25,Samarinda Seberang,Samarinda Ulu,1,reguler,standard,0,34000
+MTR-0282,10.23,Loa Janan Ilir,Samarinda Seberang,0,reguler,standard,0,31000
+MTR-0646,17.23,Loa Janan Ilir,Samarinda Ilir,1,reguler,standard,0,50000
+MTR-0472,17.53,Sambutan,Loa Janan Ilir,0,reguler,standard,0,45000
+MTR-0541,10.94,Sungai Kunjang,Samarinda Ilir,0,reguler,standard,0,31000
+MTR-0003,6.91,Samarinda Ulu,Samarinda Ilir,0,urgent,standard,1,40000
+MTR-1299,10.0,Sungai Kunjang,Samarinda Kota,0,urgent,heavy,0,46000
+MTR-1477,2.16,Palaran,Palaran,0,reguler,heavy,0,35000
+MTR-1646,9.34,Sambutan,Samarinda Ulu,0,urgent,heavy,0,45000
+MTR-1865,9.51,Samarinda Kota,Samarinda Utara,1,reguler,standard,1,41000
+MTR-0037,12.0,Samarinda Ilir,Samarinda Seberang,0,reguler,standard,0,33000
+MTR-1079,9.25,Samarinda Seberang,Samarinda Ulu,0,urgent,standard,0,37000
+MTR-0988,9.51,Samarinda Kota,Samarinda Utara,0,reguler,standard,1,36000
+MTR-0273,2.58,Samarinda Seberang,Samarinda Seberang,0,urgent,standard,1,30000
+MTR-1646,9.34,Sambutan,Samarinda Ulu,0,urgent,heavy,0,45000
+MTR-0573,9.68,Samarinda Seberang,Loa Janan Ilir,0,urgent,standard,0,37000
+MTR-1634,9.51,Samarinda Kota,Samarinda Utara,0,reguler,heavy,0,43000
+MTR-1097,2.11,Sungai Kunjang,Sungai Kunjang,1,urgent,standard,0,30000
+MTR-0221,3.64,Samarinda Seberang,Samarinda Seberang,0,urgent,heavy,0,31000
+MTR-0266,3.34,Samarinda Ulu,Samarinda Ulu,0,reguler,heavy,0,31000
+MTR-1938,2.43,Sungai Pinang,Sungai Pinang,1,reguler,heavy,0,37000
+MTR-1299,10.0,Sungai Kunjang,Samarinda Kota,0,urgent,heavy,0,46000
+MTR-1125,3.88,Sambutan,Samarinda Ilir,0,reguler,heavy,0,34000
+MTR-1382,2.54,Samarinda Seberang,Samarinda Seberang,0,reguler,heavy,1,34000
+MTR-0450,8.8,Sungai Pinang,Sambutan,0,reguler,standard,1,32000
+MTR-0153,5.39,Sungai Pinang,Samarinda Ilir,0,reguler,heavy,0,40000
+MTR-1650,18.1,Palaran,Samarinda Seberang,0,reguler,standard,0,47000
+MTR-0402,9.38,Samarinda Seberang,Sambutan,1,reguler,standard,1,42000
+MTR-0200,10.23,Loa Janan Ilir,Samarinda Seberang,1,urgent,standard,0,44000
+MTR-1043,1.44,Samarinda Kota,Samarinda Kota,0,reguler,heavy,1,45000
+MTR-0646,17.23,Loa Janan Ilir,Samarinda Ilir,1,reguler,standard,0,50000
+MTR-0539,3.86,Sungai Kunjang,Sungai Kunjang,0,reguler,heavy,0,32000
+MTR-0722,10.23,Loa Janan Ilir,Samarinda Seberang,0,reguler,standard,0,31000
+MTR-0438,10.29,Samarinda Ulu,Sungai Pinang,0,urgent,standard,0,36000
+MTR-1521,26.08,Palaran,Sungai Pinang,1,urgent,standard,0,74000
+MTR-0616,10.23,Loa Janan Ilir,Samarinda Seberang,2,reguler,standard,0,41000
+MTR-0733,10.29,Samarinda Ulu,Sungai Pinang,0,reguler,standard,0,31000
+MTR-1341,6.44,Samarinda Ulu,Sungai Kunjang,0,reguler,heavy,0,39000
+MTR-0363,10.23,Loa Janan Ilir,Samarinda Seberang,0,reguler,standard,0,31000
+MTR-1119,2.99,Palaran,Palaran,0,reguler,heavy,0,33000
+MTR-1906,9.44,Sungai Kunjang,Samarinda Seberang,0,urgent,standard,0,38000
+MTR-1125,3.88,Sambutan,Samarinda Ilir,0,reguler,heavy,0,34000
+MTR-1797,17.45,Samarinda Ilir,Loa Janan Ilir,0,reguler,standard,0,45000
+MTR-1974,3.4,Samarinda Utara,Sungai Pinang,0,reguler,heavy,0,37000
+MTR-0845,10.67,Samarinda Seberang,Samarinda Ilir,0,reguler,standard,0,31000
+MTR-0962,0.94,Samarinda Ilir,Samarinda Kota,1,reguler,heavy,0,36000
+MTR-0766,6.44,Samarinda Ulu,Sungai Kunjang,2,reguler,standard,0,33000
+MTR-0123,11.51,Sambutan,Sungai Kunjang,0,urgent,standard,0,40000
+MTR-0409,9.34,Sambutan,Samarinda Ulu,0,reguler,heavy,0,36000
+MTR-0771,12.56,Samarinda Utara,Samarinda Ulu,0,reguler,standard,0,35000
+MTR-1506,8.75,Samarinda Ilir,Samarinda Utara,1,reguler,standard,1,39000
+MTR-0062,6.06,Samarinda Ilir,Samarinda Ulu,0,urgent,standard,0,33000
+MTR-0550,9.22,Sungai Pinang,Samarinda Ulu,0,urgent,standard,0,36000
+MTR-1363,2.92,Loa Janan Ilir,Loa Janan Ilir,0,urgent,heavy,0,32000
+MTR-0750,9.38,Samarinda Seberang,Sambutan,0,reguler,standard,1,38000
+MTR-1987,9.22,Sungai Pinang,Samarinda Ulu,0,reguler,standard,1,34000
+MTR-1972,3.28,Samarinda Utara,Samarinda Utara,1,urgent,standard,0,32000
+MTR-0903,8.75,Samarinda Ilir,Samarinda Utara,0,reguler,standard,1,33000
+MTR-0579,8.72,Sambutan,Sungai Pinang,1,reguler,standard,0,32000
+MTR-0011,9.34,Sambutan,Samarinda Ulu,1,reguler,standard,0,34000
+MTR-1634,9.51,Samarinda Kota,Samarinda Utara,0,reguler,heavy,0,43000
+MTR-0917,18.1,Palaran,Samarinda Seberang,0,reguler,heavy,0,58000
+MTR-0435,9.49,Samarinda Utara,Samarinda Kota,0,urgent,standard,1,44000
+MTR-1341,6.44,Samarinda Ulu,Sungai Kunjang,0,reguler,heavy,0,39000
+MTR-0519,8.23,Sungai Kunjang,Samarinda Ulu,0,urgent,heavy,0,53000
+MTR-0683,27.13,Palaran,Samarinda Ulu,0,reguler,standard,0,65000
+MTR-0917,18.1,Palaran,Samarinda Seberang,0,reguler,heavy,0,58000
+MTR-0526,9.68,Samarinda Seberang,Loa Janan Ilir,2,reguler,standard,0,39000
+MTR-1282,2.83,Samarinda Ilir,Samarinda Ilir,0,urgent,heavy,0,41000
+MTR-0094,9.25,Samarinda Seberang,Samarinda Ulu,0,urgent,standard,0,34000
+MTR-0993,1.26,Samarinda Kota,Samarinda Kota,2,urgent,standard,0,33000
+MTR-0699,9.51,Samarinda Kota,Samarinda Utara,0,reguler,standard,1,34000
+MTR-0456,0.96,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,1,30000
+MTR-0340,8.27,Samarinda Ulu,Samarinda Seberang,0,urgent,standard,0,36000
+MTR-0526,9.68,Samarinda Seberang,Loa Janan Ilir,2,reguler,standard,0,39000
+MTR-1409,8.72,Sambutan,Sungai Pinang,1,reguler,standard,0,32000
+MTR-0435,9.49,Samarinda Utara,Samarinda Kota,0,urgent,standard,1,44000
+MTR-1881,12.56,Samarinda Utara,Samarinda Ulu,0,urgent,standard,0,41000
+MTR-0435,9.49,Samarinda Utara,Samarinda Kota,0,urgent,standard,1,44000
+MTR-1971,9.87,Samarinda Kota,Sungai Kunjang,2,reguler,standard,0,39000
+MTR-1545,11.43,Samarinda Ilir,Sungai Kunjang,0,urgent,standard,0,42000
+MTR-0716,10.67,Samarinda Seberang,Samarinda Ilir,0,reguler,heavy,0,36000
+MTR-0939,3.4,Samarinda Utara,Sungai Pinang,0,reguler,heavy,0,31000
+MTR-0494,1.36,Samarinda Utara,Samarinda Utara,1,urgent,standard,1,37000
+MTR-1363,2.92,Loa Janan Ilir,Loa Janan Ilir,0,urgent,heavy,0,32000
+MTR-1669,3.18,Sungai Kunjang,Sungai Kunjang,0,reguler,heavy,0,36000
+MTR-0129,3.86,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,1,31000
+MTR-1487,10.44,Samarinda Kota,Samarinda Seberang,0,reguler,standard,0,31000
+MTR-0799,10.94,Sungai Kunjang,Samarinda Ilir,0,reguler,standard,0,31000
+MTR-0935,8.23,Sungai Kunjang,Samarinda Ulu,0,reguler,standard,1,35000
+MTR-1802,11.28,Loa Janan Ilir,Sungai Kunjang,0,urgent,standard,0,41000
+MTR-0282,10.23,Loa Janan Ilir,Samarinda Seberang,0,reguler,standard,0,31000
+MTR-1231,3.86,Samarinda Utara,Samarinda Utara,0,reguler,heavy,0,36000
+MTR-1736,9.25,Samarinda Seberang,Samarinda Ulu,0,reguler,heavy,1,43000
+MTR-0684,10.23,Loa Janan Ilir,Samarinda Seberang,0,reguler,standard,0,31000
+MTR-0094,9.25,Samarinda Seberang,Samarinda Ulu,0,urgent,standard,0,34000
+MTR-0816,11.43,Samarinda Ilir,Sungai Kunjang,0,reguler,standard,0,33000
+MTR-0641,6.16,Sungai Pinang,Samarinda Kota,1,reguler,standard,1,35000
+MTR-1646,9.34,Sambutan,Samarinda Ulu,0,urgent,heavy,0,45000
+MTR-1434,3.38,Sungai Pinang,Sungai Pinang,1,urgent,heavy,0,47000
+MTR-1810,11.41,Sungai Kunjang,Sambutan,1,reguler,standard,0,38000
+MTR-1191,8.8,Sungai Pinang,Sambutan,0,urgent,standard,0,36000
+MTR-1862,9.22,Sungai Pinang,Samarinda Ulu,0,urgent,standard,0,38000
+MTR-0556,9.68,Samarinda Seberang,Loa Janan Ilir,1,reguler,standard,0,34000
+MTR-1125,3.88,Sambutan,Samarinda Ilir,0,reguler,heavy,0,34000
+MTR-0129,3.86,Loa Janan Ilir,Loa Janan Ilir,0,urgent,standard,1,31000
+MTR-0281,15.81,Loa Janan Ilir,Samarinda Ulu,0,reguler,standard,0,41000
+MTR-0766,6.44,Samarinda Ulu,Sungai Kunjang,2,reguler,standard,0,33000
+MTR-1938,2.43,Sungai Pinang,Sungai Pinang,1,reguler,heavy,0,37000
+MTR-1009,10.82,Sungai Kunjang,Loa Janan Ilir,0,reguler,standard,0,31000
+MTR-1132,6.44,Samarinda Ulu,Sungai Kunjang,0,urgent,standard,0,30000
+MTR-0683,27.13,Palaran,Samarinda Ulu,0,reguler,standard,0,65000
+MTR-1737,7.38,Samarinda Ulu,Sambutan,0,reguler,heavy,0,33000
+MTR-0623,6.65,Samarinda Kota,Sungai Pinang,2,reguler,standard,0,33000
+MTR-0946,8.72,Sambutan,Sungai Pinang,1,reguler,standard,0,32000
+MTR-0123,11.51,Sambutan,Sungai Kunjang,0,urgent,standard,0,40000
+MTR-1180,9.44,Sungai Kunjang,Samarinda Seberang,1,urgent,standard,0,42000
+MTR-1234,11.28,Loa Janan Ilir,Sungai Kunjang,0,reguler,heavy,0,49000
+MTR-0683,27.13,Palaran,Samarinda Ulu,0,reguler,standard,0,65000
+MTR-0709,3.61,Palaran,Palaran,0,reguler,heavy,1,43000
+MTR-1549,10.23,Loa Janan Ilir,Samarinda Seberang,0,reguler,standard,0,31000
+MTR-0789,13.72,Samarinda Ulu,Loa Janan Ilir,0,urgent,standard,0,45000
+MTR-0438,10.29,Samarinda Ulu,Sungai Pinang,0,urgent,standard,0,36000
+MTR-1255,9.73,Samarinda Seberang,Samarinda Kota,0,urgent,standard,0,35000
+MTR-0258,10.82,Sungai Kunjang,Loa Janan Ilir,0,urgent,standard,0,41000
+MTR-1997,11.28,Loa Janan Ilir,Sungai Kunjang,0,reguler,standard,0,33000
+MTR-1971,9.87,Samarinda Kota,Sungai Kunjang,2,reguler,standard,0,39000
+MTR-1005,10.0,Sungai Kunjang,Samarinda Kota,0,reguler,heavy,0,37000
+MTR-0597,11.6,Sambutan,Samarinda Utara,0,urgent,standard,1,50000
+MTR-0519,8.23,Sungai Kunjang,Samarinda Ulu,0,urgent,heavy,0,53000
+MTR-1895,9.44,Sungai Kunjang,Samarinda Seberang,1,reguler,heavy,0,40000
+MTR-1974,3.4,Samarinda Utara,Sungai Pinang,0,reguler,heavy,0,37000
+MTR-0305,9.56,Sambutan,Samarinda Seberang,0,reguler,standard,1,39000
+MTR-1665,10.0,Sungai Kunjang,Samarinda Kota,1,reguler,standard,0,34000
+MTR-1722,10.0,Sungai Kunjang,Samarinda Kota,0,reguler,heavy,0,40000
+MTR-0200,10.23,Loa Janan Ilir,Samarinda Seberang,1,urgent,standard,0,44000
+MTR-1810,11.41,Sungai Kunjang,Sambutan,1,reguler,standard,0,38000
+MTR-1043,1.44,Samarinda Kota,Samarinda Kota,0,reguler,heavy,1,45000
+MTR-1855,26.09,Palaran,Sungai Kunjang,0,urgent,standard,0,73000
+MTR-0501,10.44,Samarinda Kota,Samarinda Seberang,1,reguler,standard,0,36000
+MTR-1852,10.94,Sungai Kunjang,Samarinda Ilir,1,reguler,standard,0,36000
+MTR-1147,30.7,Samarinda Utara,Palaran,0,reguler,standard,0,71000
+MTR-0409,9.34,Sambutan,Samarinda Ulu,0,reguler,heavy,0,36000
+MTR-1906,9.44,Sungai Kunjang,Samarinda Seberang,0,urgent,standard,0,38000
+MTR-1855,26.09,Palaran,Sungai Kunjang,0,urgent,standard,0,73000
+MTR-0972,12.0,Samarinda Ilir,Samarinda Seberang,0,reguler,standard,0,33000
+MTR-0210,10.29,Samarinda Ulu,Sungai Pinang,0,urgent,standard,0,37000
+MTR-0037,12.0,Samarinda Ilir,Samarinda Seberang,0,reguler,standard,0,33000
+MTR-0717,8.23,Sungai Kunjang,Samarinda Ulu,0,reguler,standard,1,36000
+MTR-1997,11.28,Loa Janan Ilir,Sungai Kunjang,0,reguler,standard,0,33000
+MTR-1382,2.54,Samarinda Seberang,Samarinda Seberang,0,reguler,heavy,1,34000
+MTR-0641,6.16,Sungai Pinang,Samarinda Kota,1,reguler,standard,1,35000
+MTR-0034,2.78,Samarinda Seberang,Samarinda Seberang,2,urgent,standard,0,32000
+MTR-0988,9.51,Samarinda Kota,Samarinda Utara,0,reguler,standard,1,36000
+MTR-0962,0.94,Samarinda Ilir,Samarinda Kota,1,reguler,heavy,0,36000
+MTR-0579,8.72,Sambutan,Sungai Pinang,1,reguler,standard,0,32000
+MTR-0211,8.23,Sungai Kunjang,Samarinda Ulu,1,reguler,standard,0,32000
+MTR-0123,11.51,Sambutan,Sungai Kunjang,0,urgent,standard,0,40000
+MTR-1564,3.78,Palaran,Palaran,0,reguler,heavy,0,36000
+MTR-1207,9.68,Samarinda Seberang,Loa Janan Ilir,0,urgent,standard,0,34000
+MTR-0094,9.25,Samarinda Seberang,Samarinda Ulu,0,urgent,standard,0,34000
+MTR-0644,9.38,Samarinda Seberang,Sambutan,0,urgent,standard,0,39000
+MTR-0435,9.49,Samarinda Utara,Samarinda Kota,0,urgent,standard,1,44000
+MTR-0782,10.29,Samarinda Ulu,Sungai Pinang,0,reguler,standard,0,31000
+MTR-1078,2.45,Samarinda Kota,Sambutan,0,reguler,heavy,0,35000
+MTR-1245,3.28,Samarinda Utara,Samarinda Utara,0,urgent,heavy,0,35000
+MTR-0774,6.65,Samarinda Kota,Sungai Pinang,0,urgent,standard,0,33000
+MTR-0500,8.23,Sungai Kunjang,Samarinda Ulu,0,reguler,heavy,1,41000
+MTR-1428,10.0,Sungai Kunjang,Samarinda Kota,0,urgent,standard,0,35000
+MTR-1634,9.51,Samarinda Kota,Samarinda Utara,0,reguler,heavy,0,43000
+MTR-0532,10.44,Samarinda Kota,Samarinda Seberang,0,reguler,heavy,0,42000
+MTR-1432,3.33,Samarinda Ulu,Samarinda Ulu,0,urgent,heavy,1,49000
+MTR-1902,2.97,Sungai Kunjang,Sungai Kunjang,2,reguler,heavy,0,39000
+MTR-0086,3.56,Loa Janan Ilir,Loa Janan Ilir,2,reguler,standard,1,33000
+MTR-0641,6.16,Sungai Pinang,Samarinda Kota,1,reguler,standard,1,35000
+MTR-0269,11.6,Sambutan,Samarinda Utara,0,reguler,standard,0,33000
+MTR-0234,6.06,Samarinda Ilir,Samarinda Ulu,0,reguler,standard,1,31000
+MTR-0816,11.43,Samarinda Ilir,Sungai Kunjang,0,reguler,standard,0,33000
+MTR-0622,11.51,Sambutan,Sungai Kunjang,1,reguler,standard,0,38000
+MTR-1271,17.99,Samarinda Seberang,Palaran,0,urgent,standard,0,52000
+MTR-1895,9.44,Sungai Kunjang,Samarinda Seberang,1,reguler,heavy,0,40000
+MTR-0772,5.89,Samarinda Ilir,Sungai Pinang,1,reguler,heavy,0,40000
+MTR-1419,10.23,Loa Janan Ilir,Samarinda Seberang,0,urgent,standard,0,40000
+MTR-1971,9.87,Samarinda Kota,Sungai Kunjang,2,reguler,standard,0,39000
+MTR-0230,6.06,Samarinda Ilir,Samarinda Ulu,0,urgent,standard,0,30000
+MTR-1669,3.18,Sungai Kunjang,Sungai Kunjang,0,reguler,heavy,0,36000
+MTR-1806,13.72,Samarinda Ulu,Loa Janan Ilir,0,reguler,standard,0,37000
+MTR-1217,11.51,Sambutan,Sungai Kunjang,0,reguler,standard,1,42000
+MTR-0746,3.01,Sungai Kunjang,Sungai Kunjang,1,reguler,standard,1,30000
+MTR-0946,8.72,Sambutan,Sungai Pinang,1,reguler,standard,0,32000
+MTR-1363,2.92,Loa Janan Ilir,Loa Janan Ilir,0,urgent,heavy,0,32000
+MTR-1818,10.29,Samarinda Ulu,Sungai Pinang,0,reguler,standard,0,31000
+MTR-0982,17.53,Sambutan,Loa Janan Ilir,0,reguler,standard,0,45000
+MTR-0269,11.6,Sambutan,Samarinda Utara,0,reguler,standard,0,33000
+MTR-0972,12.0,Samarinda Ilir,Samarinda Seberang,0,reguler,standard,0,33000
+MTR-0597,11.6,Sambutan,Samarinda Utara,0,urgent,standard,1,50000
+MTR-1945,16.11,Sungai Kunjang,Sungai Pinang,0,reguler,standard,0,43000
+MTR-0166,2.97,Samarinda Ilir,Sambutan,0,urgent,standard,1,31000
+MTR-0076,3.79,Samarinda Seberang,Samarinda Seberang,0,reguler,heavy,1,31000
+MTR-0864,7.38,Samarinda Ulu,Sambutan,0,urgent,standard,0,33000
+MTR-1798,8.23,Sungai Kunjang,Samarinda Ulu,0,reguler,standard,1,35000
+MTR-0247,10.0,Sungai Kunjang,Samarinda Kota,0,urgent,standard,0,37000
+MTR-0644,9.38,Samarinda Seberang,Sambutan,0,urgent,standard,0,39000
+MTR-0647,23.7,Loa Janan Ilir,Sungai Pinang,1,reguler,standard,0,62000
+MTR-1382,2.54,Samarinda Seberang,Samarinda Seberang,0,reguler,heavy,1,34000
+MTR-1127,11.28,Loa Janan Ilir,Sungai Kunjang,0,reguler,standard,0,33000
+MTR-1164,1.24,Samarinda Ulu,Samarinda Ulu,0,reguler,heavy,0,35000
+MTR-0808,2.46,Samarinda Kota,Samarinda Kota,0,reguler,heavy,0,31000
+MTR-1787,9.87,Samarinda Kota,Sungai Kunjang,0,reguler,standard,1,38000
+MTR-1865,9.51,Samarinda Kota,Samarinda Utara,1,reguler,standard,1,41000
+MTR-0774,6.65,Samarinda Kota,Sungai Pinang,0,urgent,standard,0,33000

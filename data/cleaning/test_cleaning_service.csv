@@ -1,0 +1,401 @@
+id,distance_km,customer_location,dirt_level,worker_count,duration_hours,total_price
+CLN-0843,9.2,Sambutan,heavy cleaning,2,2.0,390000
+CLN-1131,6.55,Samarinda Seberang,general cleaning,1,2.0,180000
+CLN-0674,8.0,Samarinda Kota,light cleaning,2,1.5,210000
+CLN-0658,3.91,Sungai Kunjang,general cleaning,1,1.5,132500
+CLN-0993,5.78,Samarinda Ulu,light cleaning,1,1.5,120000
+CLN-0048,2.54,Sungai Kunjang,light cleaning,1,2.0,140000
+CLN-1620,7.0,Samarinda Kota,general cleaning,1,1.5,142500
+CLN-1237,14.67,Sungai Pinang,heavy cleaning,2,2.0,400000
+CLN-0058,8.11,Samarinda Ilir,heavy cleaning,2,2.0,390000
+CLN-1495,5.35,Samarinda Seberang,general cleaning,1,2.0,180000
+CLN-0472,9.92,Loa Janan Ilir,general cleaning,1,1.5,142500
+CLN-1363,7.06,Samarinda Kota,heavy cleaning,2,1.5,300000
+CLN-0997,2.58,Sungai Kunjang,light cleaning,1,2.0,140000
+CLN-1655,1.28,Sungai Kunjang,light cleaning,1,2.0,140000
+CLN-1063,16.62,Samarinda Utara,general cleaning,1,2.0,200000
+CLN-1384,8.11,Samarinda Kota,heavy cleaning,2,2.0,390000
+CLN-0435,8.69,Samarinda Ilir,light cleaning,2,1.5,210000
+CLN-1665,5.97,Samarinda Seberang,general cleaning,1,2.0,180000
+CLN-0815,2.39,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-1085,6.11,Samarinda Seberang,light cleaning,2,1.5,210000
+CLN-0174,6.99,Samarinda Kota,heavy cleaning,2,2.5,480000
+CLN-0784,7.27,Samarinda Kota,light cleaning,1,1.5,120000
+CLN-0475,9.13,Samarinda Ilir,light cleaning,2,1.5,210000
+CLN-0062,14.3,Sungai Pinang,light cleaning,1,2.0,160000
+CLN-1718,6.31,Samarinda Kota,general cleaning,1,1.5,142500
+CLN-1163,6.02,Samarinda Seberang,light cleaning,2,1.0,150000
+CLN-1858,12.1,Loa Janan Ilir,light cleaning,1,1.0,100000
+CLN-0106,0.98,Sungai Kunjang,light cleaning,2,1.0,140000
+CLN-0380,3.35,Sungai Kunjang,general cleaning,1,2.0,170000
+CLN-0401,2.63,Sungai Kunjang,general cleaning,1,2.0,170000
+CLN-1499,5.24,Samarinda Ulu,heavy cleaning,3,2.0,570000
+CLN-1171,6.78,Samarinda Ulu,light cleaning,1,1.5,120000
+CLN-0669,0.83,Sungai Kunjang,light cleaning,2,1.5,200000
+CLN-1016,7.92,Samarinda Ilir,light cleaning,1,1.5,120000
+CLN-0852,1.81,Sungai Kunjang,light cleaning,1,2.0,140000
+CLN-1092,8.77,Sambutan,general cleaning,2,2.5,405000
+CLN-1884,4.34,Sungai Kunjang,general cleaning,1,2.5,207500
+CLN-0036,6.95,Samarinda Seberang,light cleaning,2,1.5,210000
+CLN-1820,4.88,Samarinda Ulu,heavy cleaning,2,2.0,380000
+CLN-1834,8.7,Sambutan,light cleaning,1,2.0,150000
+CLN-1445,6.53,Samarinda Seberang,light cleaning,2,2.0,270000
+CLN-1088,1.12,Sungai Kunjang,general cleaning,2,2.5,395000
+CLN-1888,9.76,Samarinda Ilir,light cleaning,1,2.0,150000
+CLN-1478,9.29,Sambutan,heavy cleaning,2,2.0,390000
+CLN-0684,5.65,Samarinda Seberang,light cleaning,1,2.0,150000
+CLN-1204,9.37,Sambutan,light cleaning,2,1.0,150000
+CLN-1488,6.56,Samarinda Seberang,general cleaning,2,2.0,330000
+CLN-1036,2.18,Sungai Kunjang,light cleaning,2,2.0,260000
+CLN-0698,5.67,Samarinda Ulu,general cleaning,1,2.5,217500
+CLN-0773,8.6,Samarinda Ilir,light cleaning,1,1.5,120000
+CLN-1859,3.34,Sungai Kunjang,general cleaning,1,2.0,170000
+CLN-1239,7.02,Samarinda Kota,light cleaning,1,1.5,120000
+CLN-1077,2.37,Sungai Kunjang,light cleaning,2,1.5,200000
+CLN-0344,7.12,Samarinda Kota,light cleaning,1,2.0,150000
+CLN-0197,9.19,Sambutan,heavy cleaning,2,2.0,390000
+CLN-0007,1.48,Sungai Kunjang,light cleaning,2,1.5,200000
+CLN-1860,6.95,Samarinda Seberang,heavy cleaning,2,2.0,390000
+CLN-1318,5.7,Samarinda Ulu,heavy cleaning,2,2.0,390000
+CLN-0442,2.85,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-0885,8.61,Sambutan,heavy cleaning,2,3.0,570000
+CLN-1479,7.3,Samarinda Kota,light cleaning,1,2.0,150000
+CLN-0589,4.96,Samarinda Seberang,light cleaning,1,1.0,80000
+CLN-1586,4.33,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-1049,4.88,Samarinda Ulu,heavy cleaning,2,2.0,380000
+CLN-1593,1.9,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-1202,11.41,Loa Janan Ilir,light cleaning,1,1.5,130000
+CLN-0194,1.27,Sungai Kunjang,general cleaning,1,2.0,170000
+CLN-1133,4.28,Sungai Kunjang,heavy cleaning,3,2.0,560000
+CLN-1821,5.87,Samarinda Seberang,general cleaning,1,2.0,180000
+CLN-0615,12.51,Sungai Pinang,general cleaning,1,2.0,190000
+CLN-1435,2.44,Sungai Kunjang,general cleaning,1,2.0,170000
+CLN-0046,3.68,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-0003,13.12,Sungai Pinang,light cleaning,1,1.0,100000
+CLN-0246,1.21,Sungai Kunjang,heavy cleaning,2,2.0,380000
+CLN-1397,8.96,Samarinda Kota,light cleaning,1,1.5,120000
+CLN-1005,3.73,Sungai Kunjang,general cleaning,1,2.5,207500
+CLN-0968,1.27,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-0692,0.96,Sungai Kunjang,heavy cleaning,2,2.0,380000
+CLN-1970,4.74,Sungai Kunjang,light cleaning,2,1.5,200000
+CLN-0329,13.94,Sungai Pinang,general cleaning,1,2.0,190000
+CLN-1436,6.0,Samarinda Seberang,heavy cleaning,3,2.0,570000
+CLN-1234,4.71,Sungai Kunjang,light cleaning,1,1.0,80000
+CLN-0200,4.6,Sungai Kunjang,light cleaning,2,1.5,200000
+CLN-0264,1.01,Sungai Kunjang,general cleaning,2,2.5,395000
+CLN-1347,7.95,Samarinda Ilir,light cleaning,1,1.5,120000
+CLN-1659,3.73,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-1291,6.49,Samarinda Ulu,general cleaning,2,2.0,330000
+CLN-1380,3.68,Sungai Kunjang,general cleaning,1,1.5,132500
+CLN-0705,2.22,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-0544,8.28,Samarinda Ilir,general cleaning,2,2.0,330000
+CLN-0896,3.72,Sungai Kunjang,general cleaning,2,1.5,245000
+CLN-0717,1.42,Sungai Kunjang,light cleaning,1,2.0,140000
+CLN-0632,4.53,Sungai Kunjang,general cleaning,1,2.0,170000
+CLN-0308,2.32,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-0107,6.35,Samarinda Kota,heavy cleaning,2,2.0,390000
+CLN-1958,8.94,Samarinda Ilir,light cleaning,1,1.5,120000
+CLN-1810,3.55,Sungai Kunjang,light cleaning,2,1.5,200000
+CLN-0666,9.29,Sambutan,heavy cleaning,3,2.0,570000
+CLN-1441,1.76,Sungai Kunjang,light cleaning,1,1.0,80000
+CLN-0752,3.29,Sungai Kunjang,heavy cleaning,2,2.0,380000
+CLN-0379,3.25,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-1614,6.03,Samarinda Seberang,light cleaning,1,1.5,120000
+CLN-0529,3.17,Sungai Kunjang,heavy cleaning,2,2.0,380000
+CLN-1527,1.02,Sungai Kunjang,heavy cleaning,2,3.0,560000
+CLN-0257,2.38,Sungai Kunjang,heavy cleaning,2,2.5,470000
+CLN-0951,10.05,Loa Janan Ilir,light cleaning,1,2.0,160000
+CLN-1605,2.18,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-1159,8.81,Sambutan,light cleaning,1,2.0,150000
+CLN-0559,9.09,Sambutan,general cleaning,1,2.0,180000
+CLN-0534,6.57,Samarinda Ulu,light cleaning,1,1.5,120000
+CLN-1250,3.95,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-1639,6.46,Samarinda Ulu,light cleaning,1,2.0,150000
+CLN-1020,9.85,Samarinda Ilir,heavy cleaning,2,2.0,390000
+CLN-1889,9.25,Sambutan,heavy cleaning,2,3.0,570000
+CLN-1644,4.85,Samarinda Ulu,heavy cleaning,2,2.0,380000
+CLN-0880,11.52,Loa Janan Ilir,heavy cleaning,2,2.0,400000
+CLN-1313,0.94,Sungai Kunjang,general cleaning,2,2.0,320000
+CLN-1188,9.09,Sambutan,heavy cleaning,2,2.5,480000
+CLN-0350,7.9,Sambutan,general cleaning,1,2.0,180000
+CLN-1613,5.14,Samarinda Seberang,general cleaning,1,2.0,180000
+CLN-1532,7.16,Samarinda Kota,heavy cleaning,3,2.0,570000
+CLN-0353,13.11,Loa Janan Ilir,light cleaning,1,1.5,130000
+CLN-1942,7.63,Samarinda Ilir,light cleaning,2,2.0,270000
+CLN-1137,6.0,Samarinda Ulu,light cleaning,1,1.5,120000
+CLN-1727,2.23,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-1000,2.73,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-1754,5.77,Samarinda Seberang,general cleaning,1,1.5,142500
+CLN-1407,24.61,Palaran,light cleaning,2,1.5,240000
+CLN-1154,8.45,Samarinda Ilir,heavy cleaning,2,2.5,480000
+CLN-1739,5.56,Samarinda Ulu,heavy cleaning,2,2.0,390000
+CLN-1460,4.1,Sungai Kunjang,light cleaning,2,1.5,200000
+CLN-1584,1.27,Sungai Kunjang,general cleaning,1,2.0,170000
+CLN-1031,5.25,Samarinda Seberang,general cleaning,1,2.0,180000
+CLN-1842,5.96,Samarinda Seberang,general cleaning,2,2.0,330000
+CLN-1400,2.02,Sungai Kunjang,general cleaning,1,2.0,170000
+CLN-0743,1.66,Sungai Kunjang,light cleaning,2,2.0,260000
+CLN-0255,7.03,Samarinda Kota,general cleaning,1,2.0,180000
+CLN-0812,3.14,Sungai Kunjang,light cleaning,2,2.0,260000
+CLN-0082,1.75,Sungai Kunjang,light cleaning,2,2.0,260000
+CLN-1923,5.18,Samarinda Seberang,general cleaning,1,2.0,180000
+CLN-1749,17.7,Samarinda Utara,general cleaning,1,2.5,237500
+CLN-0233,4.1,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-0465,5.82,Samarinda Seberang,light cleaning,1,1.5,120000
+CLN-1950,6.52,Samarinda Ulu,light cleaning,1,1.5,120000
+CLN-0348,13.55,Sungai Pinang,heavy cleaning,2,2.0,400000
+CLN-1740,7.56,Samarinda Kota,heavy cleaning,2,2.0,390000
+CLN-0424,12.92,Sungai Pinang,light cleaning,1,1.0,100000
+CLN-1972,5.69,Samarinda Ulu,light cleaning,2,1.5,210000
+CLN-1264,1.66,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-0235,5.57,Samarinda Seberang,light cleaning,1,1.0,90000
+CLN-0399,3.15,Sungai Kunjang,general cleaning,1,2.0,170000
+CLN-1984,7.6,Samarinda Kota,heavy cleaning,2,2.5,480000
+CLN-1793,9.04,Samarinda Ilir,heavy cleaning,2,2.0,390000
+CLN-1182,3.33,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-0998,8.9,Sambutan,general cleaning,1,2.0,180000
+CLN-1899,9.52,Sambutan,heavy cleaning,2,2.0,390000
+CLN-0221,0.98,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-1684,6.03,Samarinda Ulu,light cleaning,1,1.5,120000
+CLN-1946,8.95,Sambutan,general cleaning,1,2.0,180000
+CLN-1279,12.43,Sungai Pinang,light cleaning,1,1.5,130000
+CLN-0428,9.33,Samarinda Kota,light cleaning,2,1.5,210000
+CLN-1330,11.61,Loa Janan Ilir,light cleaning,1,2.0,160000
+CLN-1994,4.02,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-1747,16.21,Samarinda Utara,general cleaning,2,2.0,350000
+CLN-1011,11.66,Loa Janan Ilir,heavy cleaning,2,2.0,400000
+CLN-0555,4.77,Sungai Kunjang,general cleaning,2,2.0,320000
+CLN-0373,2.78,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-0466,4.18,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-1439,9.08,Sambutan,light cleaning,1,1.5,120000
+CLN-1733,7.91,Samarinda Kota,light cleaning,1,1.5,120000
+CLN-1123,4.78,Samarinda Seberang,heavy cleaning,2,2.0,380000
+CLN-1449,1.25,Sungai Kunjang,general cleaning,2,2.0,320000
+CLN-0339,8.19,Samarinda Ilir,heavy cleaning,2,2.5,480000
+CLN-0718,1.42,Sungai Kunjang,general cleaning,1,1.5,132500
+CLN-0093,6.6,Samarinda Ulu,light cleaning,1,1.5,120000
+CLN-0903,2.2,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-1493,4.71,Samarinda Ulu,general cleaning,1,2.0,170000
+CLN-1771,6.65,Samarinda Seberang,heavy cleaning,2,2.5,480000
+CLN-0236,3.27,Sungai Kunjang,general cleaning,2,2.0,320000
+CLN-1437,10.08,Sambutan,light cleaning,1,2.0,160000
+CLN-1714,1.17,Sungai Kunjang,general cleaning,2,2.0,320000
+CLN-0981,6.77,Samarinda Kota,light cleaning,1,2.0,150000
+CLN-0560,5.3,Samarinda Ulu,light cleaning,2,1.5,210000
+CLN-0899,8.71,Samarinda Ilir,light cleaning,1,1.0,90000
+CLN-1164,6.17,Samarinda Seberang,light cleaning,1,1.5,120000
+CLN-0183,3.03,Sungai Kunjang,general cleaning,1,2.0,170000
+CLN-0098,13.52,Sungai Pinang,heavy cleaning,2,2.5,490000
+CLN-1186,2.59,Sungai Kunjang,general cleaning,1,2.0,170000
+CLN-0421,5.82,Samarinda Seberang,general cleaning,1,1.5,142500
+CLN-1144,1.54,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-0211,3.78,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-1573,3.21,Sungai Kunjang,heavy cleaning,2,1.5,290000
+CLN-1748,15.63,Samarinda Utara,heavy cleaning,2,2.0,410000
+CLN-1690,12.24,Loa Janan Ilir,general cleaning,2,1.5,265000
+CLN-0902,6.9,Samarinda Seberang,light cleaning,1,1.0,90000
+CLN-0341,2.18,Sungai Kunjang,heavy cleaning,2,2.0,380000
+CLN-1165,6.77,Samarinda Seberang,light cleaning,2,1.5,210000
+CLN-1290,8.09,Sambutan,general cleaning,2,2.0,330000
+CLN-0857,2.03,Sungai Kunjang,light cleaning,2,1.5,200000
+CLN-1611,1.6,Sungai Kunjang,light cleaning,1,2.0,140000
+CLN-1835,2.89,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-1636,5.58,Samarinda Seberang,heavy cleaning,2,2.0,390000
+CLN-0853,13.34,Sungai Pinang,general cleaning,2,2.0,340000
+CLN-1125,4.7,Sungai Kunjang,heavy cleaning,2,2.0,380000
+CLN-0375,4.08,Samarinda Ulu,heavy cleaning,2,3.0,560000
+CLN-0084,2.22,Sungai Kunjang,heavy cleaning,3,2.0,560000
+CLN-0397,3.76,Sungai Kunjang,heavy cleaning,2,1.5,290000
+CLN-0639,5.24,Samarinda Ulu,light cleaning,2,1.5,210000
+CLN-0156,3.57,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-1209,5.85,Samarinda Seberang,light cleaning,1,1.5,120000
+CLN-0312,1.53,Sungai Kunjang,general cleaning,1,2.0,170000
+CLN-1013,9.42,Samarinda Ilir,light cleaning,1,2.0,150000
+CLN-0552,3.22,Sungai Kunjang,light cleaning,2,1.5,200000
+CLN-0042,4.35,Sungai Kunjang,heavy cleaning,2,2.0,380000
+CLN-1365,8.62,Sambutan,general cleaning,1,2.5,217500
+CLN-0744,1.56,Sungai Kunjang,heavy cleaning,2,2.0,380000
+CLN-0215,9.19,Sambutan,light cleaning,1,1.0,90000
+CLN-0144,1.95,Sungai Kunjang,general cleaning,2,2.0,320000
+CLN-1596,5.29,Samarinda Seberang,light cleaning,1,1.5,120000
+CLN-0619,6.33,Samarinda Seberang,general cleaning,1,1.5,142500
+CLN-0138,16.17,Samarinda Utara,heavy cleaning,2,2.0,410000
+CLN-0600,3.74,Sungai Kunjang,light cleaning,2,1.0,140000
+CLN-1360,4.73,Samarinda Ulu,light cleaning,2,1.5,200000
+CLN-0440,1.08,Sungai Kunjang,light cleaning,1,2.0,140000
+CLN-0578,1.93,Sungai Kunjang,heavy cleaning,2,2.5,470000
+CLN-1043,10.97,Loa Janan Ilir,light cleaning,1,2.0,160000
+CLN-1459,2.54,Sungai Kunjang,heavy cleaning,2,2.0,380000
+CLN-0497,5.82,Samarinda Seberang,general cleaning,2,2.5,405000
+CLN-0056,6.15,Samarinda Seberang,light cleaning,2,1.5,210000
+CLN-1571,1.95,Sungai Kunjang,light cleaning,1,2.0,140000
+CLN-1808,3.09,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-1430,1.9,Sungai Kunjang,heavy cleaning,2,2.5,470000
+CLN-0879,1.46,Sungai Kunjang,light cleaning,1,2.0,140000
+CLN-0528,23.18,Palaran,light cleaning,2,1.5,240000
+CLN-0146,14.32,Sungai Pinang,light cleaning,1,2.0,160000
+CLN-1520,7.61,Samarinda Kota,light cleaning,1,1.5,120000
+CLN-1276,9.59,Sambutan,general cleaning,1,2.0,180000
+CLN-1415,8.63,Samarinda Kota,light cleaning,2,1.5,210000
+CLN-0044,12.76,Sungai Pinang,general cleaning,1,2.0,190000
+CLN-1657,2.31,Sungai Kunjang,general cleaning,1,2.0,170000
+CLN-0878,3.33,Sungai Kunjang,heavy cleaning,2,2.0,380000
+CLN-0984,4.15,Samarinda Seberang,general cleaning,2,2.0,320000
+CLN-1226,9.26,Sambutan,heavy cleaning,3,2.0,570000
+CLN-0170,2.66,Sungai Kunjang,general cleaning,1,2.5,207500
+CLN-1148,5.96,Samarinda Ulu,light cleaning,2,1.5,210000
+CLN-1590,5.19,Samarinda Ulu,light cleaning,1,2.0,150000
+CLN-1099,3.51,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-1308,9.56,Sambutan,general cleaning,1,2.0,180000
+CLN-1904,4.89,Samarinda Ulu,light cleaning,1,1.5,110000
+CLN-1852,6.85,Samarinda Kota,general cleaning,1,2.0,180000
+CLN-0015,1.1,Sungai Kunjang,heavy cleaning,2,2.0,380000
+CLN-0945,4.61,Samarinda Ulu,general cleaning,2,2.5,395000
+CLN-1701,5.07,Samarinda Ulu,general cleaning,1,2.0,180000
+CLN-0519,9.52,Samarinda Ilir,general cleaning,1,2.0,180000
+CLN-1386,4.66,Samarinda Seberang,light cleaning,1,1.5,110000
+CLN-1635,8.91,Samarinda Ilir,light cleaning,1,1.5,120000
+CLN-0172,16.87,Samarinda Utara,light cleaning,1,1.5,140000
+CLN-1201,5.55,Samarinda Seberang,light cleaning,2,2.0,270000
+CLN-1790,8.31,Samarinda Ilir,light cleaning,2,1.5,210000
+CLN-1425,6.05,Samarinda Ulu,light cleaning,2,1.0,150000
+CLN-0609,3.22,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-1026,5.71,Samarinda Ulu,general cleaning,1,2.0,180000
+CLN-0754,5.43,Samarinda Seberang,heavy cleaning,2,3.0,570000
+CLN-0774,7.68,Samarinda Kota,light cleaning,1,1.5,120000
+CLN-0673,7.84,Samarinda Kota,light cleaning,1,2.0,150000
+CLN-1057,15.73,Samarinda Utara,general cleaning,2,2.0,350000
+CLN-1813,8.32,Samarinda Kota,light cleaning,1,1.5,120000
+CLN-0795,5.91,Samarinda Kota,light cleaning,1,1.5,120000
+CLN-1211,7.99,Samarinda Ilir,light cleaning,1,1.5,120000
+CLN-1007,3.26,Sungai Kunjang,light cleaning,1,2.0,140000
+CLN-1557,6.47,Samarinda Kota,general cleaning,1,2.0,180000
+CLN-1981,4.25,Sungai Kunjang,general cleaning,1,2.0,170000
+CLN-1447,5.19,Samarinda Ulu,heavy cleaning,2,2.0,390000
+CLN-1845,15.89,Samarinda Utara,general cleaning,1,2.0,200000
+CLN-0581,5.64,Samarinda Ulu,general cleaning,1,2.0,180000
+CLN-1466,11.94,Loa Janan Ilir,light cleaning,2,1.5,220000
+CLN-0776,5.86,Samarinda Ulu,light cleaning,1,2.0,150000
+CLN-0209,0.98,Sungai Kunjang,general cleaning,1,2.0,170000
+CLN-1878,6.87,Samarinda Seberang,general cleaning,1,1.5,142500
+CLN-1653,10.75,Loa Janan Ilir,heavy cleaning,2,2.0,400000
+CLN-0462,3.2,Sungai Kunjang,general cleaning,1,2.0,170000
+CLN-0151,7.9,Samarinda Kota,light cleaning,1,2.0,150000
+CLN-1071,7.3,Sambutan,heavy cleaning,2,2.0,390000
+CLN-1867,2.23,Sungai Kunjang,heavy cleaning,2,2.0,380000
+CLN-1167,7.97,Sambutan,heavy cleaning,2,2.5,480000
+CLN-1371,2.05,Sungai Kunjang,light cleaning,1,2.0,140000
+CLN-0310,8.9,Sambutan,general cleaning,1,2.0,180000
+CLN-0500,11.62,Loa Janan Ilir,general cleaning,1,2.0,190000
+CLN-0286,5.69,Samarinda Ulu,general cleaning,1,2.0,180000
+CLN-1991,1.62,Sungai Kunjang,general cleaning,1,2.0,170000
+CLN-1568,3.39,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-0154,8.21,Samarinda Kota,heavy cleaning,2,2.0,390000
+CLN-0999,1.68,Sungai Kunjang,light cleaning,1,2.0,140000
+CLN-1930,2.21,Sungai Kunjang,general cleaning,2,2.0,320000
+CLN-1191,9.85,Sambutan,light cleaning,1,1.5,120000
+CLN-1196,5.9,Samarinda Seberang,general cleaning,2,2.0,330000
+CLN-1642,0.93,Sungai Kunjang,general cleaning,1,2.0,170000
+CLN-0874,12.98,Sungai Pinang,light cleaning,1,2.0,160000
+CLN-0790,5.31,Samarinda Ulu,general cleaning,2,2.0,330000
+CLN-1183,6.3,Samarinda Ulu,general cleaning,2,2.0,330000
+CLN-0245,2.29,Sungai Kunjang,heavy cleaning,2,2.0,380000
+CLN-1426,8.85,Sambutan,light cleaning,1,2.0,150000
+CLN-0826,8.51,Samarinda Kota,light cleaning,1,2.0,150000
+CLN-1803,6.27,Samarinda Ulu,heavy cleaning,2,3.0,570000
+CLN-1463,3.94,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-0723,4.56,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-0738,3.84,Sungai Kunjang,general cleaning,2,1.5,245000
+CLN-0423,16.52,Samarinda Utara,heavy cleaning,2,2.5,500000
+CLN-1394,2.73,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-1974,3.39,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-0026,2.1,Sungai Kunjang,light cleaning,1,2.0,140000
+CLN-0876,5.36,Samarinda Ulu,light cleaning,1,1.0,90000
+CLN-0293,4.58,Sungai Kunjang,general cleaning,1,2.0,170000
+CLN-1643,14.49,Sungai Pinang,light cleaning,1,1.0,100000
+CLN-0384,8.83,Sambutan,light cleaning,2,2.0,270000
+CLN-0463,5.64,Samarinda Ulu,heavy cleaning,2,3.0,570000
+CLN-1024,5.35,Samarinda Ulu,heavy cleaning,2,2.0,390000
+CLN-1195,5.11,Samarinda Seberang,heavy cleaning,2,2.0,390000
+CLN-0166,4.44,Sungai Kunjang,light cleaning,2,2.0,260000
+CLN-0012,3.19,Sungai Kunjang,heavy cleaning,2,2.5,470000
+CLN-1857,3.13,Sungai Kunjang,heavy cleaning,2,2.5,470000
+CLN-0872,7.41,Samarinda Ulu,heavy cleaning,3,2.0,570000
+CLN-0978,4.47,Sungai Kunjang,heavy cleaning,2,2.0,380000
+CLN-1912,10.09,Samarinda Ilir,light cleaning,1,1.5,130000
+CLN-0625,5.72,Samarinda Seberang,heavy cleaning,3,2.0,570000
+CLN-1357,7.94,Samarinda Ilir,light cleaning,1,1.5,120000
+CLN-0477,3.25,Sungai Kunjang,heavy cleaning,2,2.0,380000
+CLN-1863,11.21,Loa Janan Ilir,general cleaning,2,2.0,340000
+CLN-0824,6.39,Samarinda Seberang,general cleaning,1,2.5,217500
+CLN-0747,5.31,Samarinda Seberang,general cleaning,1,2.5,217500
+CLN-0682,4.09,Sungai Kunjang,light cleaning,2,1.5,200000
+CLN-1035,2.93,Sungai Kunjang,heavy cleaning,2,3.0,560000
+CLN-0020,9.18,Samarinda Ilir,general cleaning,1,2.0,180000
+CLN-1919,7.83,Samarinda Ilir,light cleaning,2,1.0,150000
+CLN-0404,1.08,Sungai Kunjang,light cleaning,1,2.0,140000
+CLN-1689,8.26,Sambutan,heavy cleaning,2,3.0,570000
+CLN-0875,8.22,Samarinda Ilir,light cleaning,2,1.5,210000
+CLN-1886,9.25,Sambutan,light cleaning,1,2.0,150000
+CLN-1679,14.11,Sungai Pinang,heavy cleaning,2,3.0,580000
+CLN-1470,7.63,Samarinda Ilir,heavy cleaning,2,2.0,390000
+CLN-1399,2.7,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-0231,5.44,Samarinda Ulu,light cleaning,1,1.5,120000
+CLN-1270,8.83,Sambutan,heavy cleaning,2,2.0,390000
+CLN-1695,4.27,Samarinda Ulu,light cleaning,2,1.5,200000
+CLN-1866,1.79,Sungai Kunjang,light cleaning,2,1.5,200000
+CLN-0030,5.45,Samarinda Ulu,heavy cleaning,2,2.0,390000
+CLN-0701,7.03,Samarinda Kota,general cleaning,1,2.0,180000
+CLN-1660,4.95,Samarinda Seberang,light cleaning,2,1.5,200000
+CLN-0709,3.21,Sungai Kunjang,general cleaning,2,2.0,320000
+CLN-0890,1.16,Sungai Kunjang,light cleaning,1,2.0,140000
+CLN-1780,13.19,Sungai Pinang,general cleaning,2,2.0,340000
+CLN-1511,4.03,Sungai Kunjang,light cleaning,1,1.0,80000
+CLN-0394,6.48,Samarinda Ulu,light cleaning,1,1.5,120000
+CLN-0640,5.55,Samarinda Ulu,general cleaning,2,2.0,330000
+CLN-0140,9.45,Sambutan,heavy cleaning,2,3.0,570000
+CLN-1295,9.63,Sambutan,light cleaning,2,1.5,210000
+CLN-0430,4.01,Sungai Kunjang,general cleaning,2,2.0,320000
+CLN-1033,16.45,Samarinda Utara,general cleaning,1,1.5,162500
+CLN-1427,5.59,Samarinda Ulu,general cleaning,1,2.0,180000
+CLN-1359,5.92,Samarinda Seberang,heavy cleaning,3,2.0,570000
+CLN-1917,1.67,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-1185,4.12,Sungai Kunjang,light cleaning,2,1.5,200000
+CLN-0798,7.91,Samarinda Ilir,light cleaning,1,2.0,150000
+CLN-1483,6.88,Samarinda Kota,general cleaning,2,2.0,330000
+CLN-0448,4.69,Sungai Kunjang,heavy cleaning,2,2.0,380000
+CLN-0941,9.16,Samarinda Ilir,light cleaning,1,1.5,120000
+CLN-0136,6.14,Samarinda Seberang,heavy cleaning,2,3.0,570000
+CLN-0963,8.66,Samarinda Ilir,light cleaning,1,1.5,120000
+CLN-0395,3.87,Sungai Kunjang,general cleaning,1,2.0,170000
+CLN-0185,7.31,Samarinda Ilir,light cleaning,1,1.5,120000
+CLN-1134,16.58,Samarinda Utara,general cleaning,1,2.0,200000
+CLN-0469,16.5,Samarinda Utara,general cleaning,1,2.0,200000
+CLN-0340,2.02,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-0751,5.58,Samarinda Seberang,light cleaning,1,2.0,150000
+CLN-1102,4.0,Sungai Kunjang,light cleaning,1,2.0,140000
+CLN-0859,8.21,Samarinda Kota,general cleaning,1,2.0,180000
+CLN-0087,8.01,Samarinda Ilir,general cleaning,2,2.0,330000
+CLN-0886,7.32,Samarinda Kota,general cleaning,1,2.0,180000
+CLN-1864,3.62,Sungai Kunjang,general cleaning,1,2.0,170000
+CLN-0642,3.54,Sungai Kunjang,light cleaning,2,1.0,140000
+CLN-0254,2.73,Sungai Kunjang,light cleaning,1,1.0,80000
+CLN-1960,1.33,Sungai Kunjang,general cleaning,1,2.0,170000
+CLN-0158,1.37,Sungai Kunjang,light cleaning,2,1.5,200000
+CLN-1799,3.41,Sungai Kunjang,general cleaning,1,2.0,170000
+CLN-0089,3.27,Sungai Kunjang,light cleaning,1,1.0,80000
+CLN-0407,11.05,Loa Janan Ilir,light cleaning,1,1.5,130000
+CLN-1034,3.04,Sungai Kunjang,general cleaning,2,2.0,320000
+CLN-0080,4.03,Sungai Kunjang,heavy cleaning,2,3.0,560000
+CLN-1069,11.69,Loa Janan Ilir,light cleaning,1,1.5,130000
+CLN-1794,2.81,Sungai Kunjang,light cleaning,1,2.0,140000
+CLN-0072,2.8,Sungai Kunjang,general cleaning,1,2.0,170000
+CLN-0719,6.55,Samarinda Kota,general cleaning,1,1.5,142500
+CLN-1597,2.45,Sungai Kunjang,general cleaning,1,2.0,170000
+CLN-0905,3.06,Sungai Kunjang,light cleaning,1,1.5,110000
+CLN-0426,7.58,Samarinda Kota,light cleaning,2,1.0,150000
+CLN-1980,3.18,Sungai Kunjang,light cleaning,1,2.0,140000
+CLN-0888,13.9,Sungai Pinang,general cleaning,1,1.5,152500
+CLN-1025,15.62,Samarinda Utara,light cleaning,1,2.0,170000
+CLN-1369,4.55,Sungai Kunjang,heavy cleaning,2,2.0,380000
+CLN-1920,8.48,Samarinda Kota,heavy cleaning,2,3.0,570000

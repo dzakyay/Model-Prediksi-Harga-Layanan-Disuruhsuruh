@@ -1,0 +1,290 @@
+{
+    "project": "Smart Pricing Predictor UMKM disuruhsuruh (4 Layanan Modular)",
+    "updated_at": "2026-12-03T11:24:24.940148",
+    "team": "A26-CS031",
+    "services": {
+        "antar_barang_motor": {
+            "service_key": "antar_barang_motor",
+            "service_name": "Antar Barang (Motor)",
+            "model_file": "D:\\SEMESTER 5\\ASAH\\Capstone\\AI ENGINEER\\Model Prediksi Harga Layanan\\models\\model_antar_barang_motor.joblib",
+            "split_source": "Official DS Train/Test Split",
+            "features": {
+                "numeric": [
+                    "distance_km"
+                ],
+                "categorical": [
+                    "pickup_location",
+                    "delivery_location",
+                    "additional_stops",
+                    "urgency_level",
+                    "item_condition",
+                    "is_night_order"
+                ]
+            },
+            "target": "total_price",
+            "baseline_comparison": [
+                {
+                    "Model": "Random Forest",
+                    "MAE (Rp)": 1012.59,
+                    "RMSE (Rp)": 2506.34,
+                    "R2 Score": 0.9182
+                },
+                {
+                    "Model": "Decision Tree",
+                    "MAE (Rp)": 1149.17,
+                    "RMSE (Rp)": 2990.78,
+                    "R2 Score": 0.8835
+                },
+                {
+                    "Model": "Linear Regression",
+                    "MAE (Rp)": 1297.43,
+                    "RMSE (Rp)": 1997.49,
+                    "R2 Score": 0.948
+                }
+            ],
+            "best_algorithm": "Tuned Random Forest Regressor",
+            "best_params": {
+                "regressor__max_depth": 10,
+                "regressor__min_samples_split": 5,
+                "regressor__n_estimators": 100
+            },
+            "metrics": {
+                "MAE": 1008.01,
+                "RMSE": 2482.25,
+                "R2": 0.9198
+            },
+            "balancing_info": {
+                "Layanan": "Antar Barang (Motor)",
+                "Ukuran Train Asli": 1600,
+                "Ukuran Balanced": 2772,
+                "MAE Train Asli (Rp)": 1012.59,
+                "MAE Train Balanced (Rp)": 1019.28,
+                "R2 Train Asli": 0.9182,
+                "R2 Train Balanced": 0.9053,
+                "Efek Balancing": "Sesuai Catatan DS (Tidak Otomatis Meningkat)"
+            }
+        },
+        "antar_barang_mobil": {
+            "service_key": "antar_barang_mobil",
+            "service_name": "Antar Barang (Mobil / Pickup)",
+            "model_file": "D:\\SEMESTER 5\\ASAH\\Capstone\\AI ENGINEER\\Model Prediksi Harga Layanan\\models\\model_antar_barang_mobil.joblib",
+            "split_source": "Official DS Train/Test Split",
+            "features": {
+                "numeric": [
+                    "distance_km"
+                ],
+                "categorical": [
+                    "pickup_location",
+                    "delivery_location",
+                    "additional_stops",
+                    "urgency_level",
+                    "item_condition",
+                    "is_night_order"
+                ]
+            },
+            "target": "total_price",
+            "baseline_comparison": [
+                {
+                    "Model": "Decision Tree",
+                    "MAE (Rp)": 1320.0,
+                    "RMSE (Rp)": 8184.44,
+                    "R2 Score": 0.9766
+                },
+                {
+                    "Model": "Random Forest",
+                    "MAE (Rp)": 1496.2,
+                    "RMSE (Rp)": 7543.65,
+                    "R2 Score": 0.9801
+                },
+                {
+                    "Model": "Linear Regression",
+                    "MAE (Rp)": 4455.9,
+                    "RMSE (Rp)": 6719.36,
+                    "R2 Score": 0.9842
+                }
+            ],
+            "best_algorithm": "Tuned Random Forest Regressor",
+            "best_params": {
+                "regressor__max_depth": null,
+                "regressor__min_samples_split": 2,
+                "regressor__n_estimators": 100
+            },
+            "metrics": {
+                "MAE": 1496.2,
+                "RMSE": 7543.65,
+                "R2": 0.9801
+            },
+            "balancing_info": {
+                "Layanan": "Antar Barang (Mobil / Pickup)",
+                "Ukuran Train Asli": 1600,
+                "Ukuran Balanced": 2625,
+                "MAE Train Asli (Rp)": 1496.2,
+                "MAE Train Balanced (Rp)": 1390.15,
+                "R2 Train Asli": 0.9801,
+                "R2 Train Balanced": 0.9835,
+                "Efek Balancing": "Meningkat"
+            }
+        },
+        "titip_beli": {
+            "service_key": "titip_beli",
+            "service_name": "Titip Beli",
+            "model_file": "D:\\SEMESTER 5\\ASAH\\Capstone\\AI ENGINEER\\Model Prediksi Harga Layanan\\models\\model_titip_beli.joblib",
+            "split_source": "Official DS Train/Test Split",
+            "features": {
+                "numeric": [
+                    "item_count",
+                    "store_count",
+                    "distance_km"
+                ],
+                "categorical": [
+                    "difficulty_item",
+                    "shopping_location",
+                    "difficulty_level"
+                ]
+            },
+            "target": "total_price",
+            "baseline_comparison": [
+                {
+                    "Model": "Decision Tree",
+                    "MAE (Rp)": 15.0,
+                    "RMSE (Rp)": 173.21,
+                    "R2 Score": 0.9991
+                },
+                {
+                    "Model": "Random Forest",
+                    "MAE (Rp)": 33.15,
+                    "RMSE (Rp)": 189.43,
+                    "R2 Score": 0.9989
+                },
+                {
+                    "Model": "Linear Regression",
+                    "MAE (Rp)": 1440.57,
+                    "RMSE (Rp)": 1675.42,
+                    "R2 Score": 0.9174
+                }
+            ],
+            "best_algorithm": "Tuned Random Forest Regressor",
+            "best_params": {
+                "regressor__max_depth": null,
+                "regressor__min_samples_split": 2,
+                "regressor__n_estimators": 50
+            },
+            "metrics": {
+                "MAE": 32.5,
+                "RMSE": 191.32,
+                "R2": 0.9989
+            },
+            "balancing_info": {
+                "Layanan": "Titip Beli",
+                "Ukuran Train Asli": 1600,
+                "Ukuran Balanced": 1695,
+                "MAE Train Asli (Rp)": 33.15,
+                "MAE Train Balanced (Rp)": 69.6,
+                "R2 Train Asli": 0.9989,
+                "R2 Train Balanced": 0.9968,
+                "Efek Balancing": "Sesuai Catatan DS (Tidak Otomatis Meningkat)"
+            }
+        },
+        "cleaning": {
+            "service_key": "cleaning",
+            "service_name": "Cleaning",
+            "model_file": "D:\\SEMESTER 5\\ASAH\\Capstone\\AI ENGINEER\\Model Prediksi Harga Layanan\\models\\model_cleaning.joblib",
+            "split_source": "Official DS Train/Test Split",
+            "features": {
+                "numeric": [
+                    "distance_km",
+                    "worker_count",
+                    "duration_hours"
+                ],
+                "categorical": [
+                    "customer_location",
+                    "dirt_level"
+                ]
+            },
+            "target": "total_price",
+            "baseline_comparison": [
+                {
+                    "Model": "Decision Tree",
+                    "MAE (Rp)": 100.0,
+                    "RMSE (Rp)": 1224.74,
+                    "R2 Score": 0.9999
+                },
+                {
+                    "Model": "Random Forest",
+                    "MAE (Rp)": 200.75,
+                    "RMSE (Rp)": 952.17,
+                    "R2 Score": 1.0
+                },
+                {
+                    "Model": "Linear Regression",
+                    "MAE (Rp)": 17996.85,
+                    "RMSE (Rp)": 21099.87,
+                    "R2 Score": 0.9755
+                }
+            ],
+            "best_algorithm": "Tuned Random Forest Regressor",
+            "best_params": {
+                "regressor__max_depth": null,
+                "regressor__min_samples_split": 2,
+                "regressor__n_estimators": 50
+            },
+            "metrics": {
+                "MAE": 202.5,
+                "RMSE": 967.01,
+                "R2": 0.9999
+            },
+            "balancing_info": {
+                "Layanan": "Cleaning",
+                "Ukuran Train Asli": 1600,
+                "Ukuran Balanced": 1950,
+                "MAE Train Asli (Rp)": 200.75,
+                "MAE Train Balanced (Rp)": 229.62,
+                "R2 Train Asli": 1.0,
+                "R2 Train Balanced": 0.9999,
+                "Efek Balancing": "Sesuai Catatan DS (Tidak Otomatis Meningkat)"
+            }
+        }
+    },
+    "side_quest_balancing_summary": [
+        {
+            "Layanan": "Antar Barang (Motor)",
+            "Ukuran Train Asli": 1600,
+            "Ukuran Balanced": 2772,
+            "MAE Train Asli (Rp)": 1012.59,
+            "MAE Train Balanced (Rp)": 1019.28,
+            "R2 Train Asli": 0.9182,
+            "R2 Train Balanced": 0.9053,
+            "Efek Balancing": "Sesuai Catatan DS (Tidak Otomatis Meningkat)"
+        },
+        {
+            "Layanan": "Antar Barang (Mobil / Pickup)",
+            "Ukuran Train Asli": 1600,
+            "Ukuran Balanced": 2625,
+            "MAE Train Asli (Rp)": 1496.2,
+            "MAE Train Balanced (Rp)": 1390.15,
+            "R2 Train Asli": 0.9801,
+            "R2 Train Balanced": 0.9835,
+            "Efek Balancing": "Meningkat"
+        },
+        {
+            "Layanan": "Titip Beli",
+            "Ukuran Train Asli": 1600,
+            "Ukuran Balanced": 1695,
+            "MAE Train Asli (Rp)": 33.15,
+            "MAE Train Balanced (Rp)": 69.6,
+            "R2 Train Asli": 0.9989,
+            "R2 Train Balanced": 0.9968,
+            "Efek Balancing": "Sesuai Catatan DS (Tidak Otomatis Meningkat)"
+        },
+        {
+            "Layanan": "Cleaning",
+            "Ukuran Train Asli": 1600,
+            "Ukuran Balanced": 1950,
+            "MAE Train Asli (Rp)": 200.75,
+            "MAE Train Balanced (Rp)": 229.62,
+            "R2 Train Asli": 1.0,
+            "R2 Train Balanced": 0.9999,
+            "Efek Balancing": "Sesuai Catatan DS (Tidak Otomatis Meningkat)"
+        }
+    ]
+}
