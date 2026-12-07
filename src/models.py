@@ -9,7 +9,11 @@ from sklearn.linear_model import LinearRegression
 from sklearn.tree import DecisionTreeRegressor
 from sklearn.ensemble import RandomForestRegressor
 from sklearn.model_selection import GridSearchCV
-from sklearn.metrics import mean_absolute_error, root_mean_squared_error, r2_score
+from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
+
+
+def _calc_rmse(y_true, y_pred) -> float:
+    return float(np.sqrt(mean_squared_error(y_true, y_pred)))
 
 
 def get_candidate_models(random_state: int = 42) -> dict:
@@ -66,7 +70,7 @@ def evaluate_candidate_models(
 
         delta_mae = mean_absolute_error(y_delta_test, bounded_delta)
         total_mae = mean_absolute_error(y_total_test, total_pred)
-        total_rmse = root_mean_squared_error(y_total_test, total_pred)
+        total_rmse = _calc_rmse(y_total_test, total_pred)
         total_r2 = r2_score(y_total_test, total_pred)
 
         eval_records.append({

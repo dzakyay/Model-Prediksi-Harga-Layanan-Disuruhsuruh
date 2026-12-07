@@ -15,7 +15,7 @@ from datetime import datetime
 from sklearn.model_selection import train_test_split
 from sklearn.pipeline import Pipeline
 from sklearn.ensemble import RandomForestRegressor
-from sklearn.metrics import mean_absolute_error, root_mean_squared_error, r2_score
+from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 
 from src.config import SERVICE_CONFIGS, EXCLUDED_SERVICES, METADATA_PATH, get_service_config
 from src.layer1_sop import compute_layer1_series
@@ -151,7 +151,7 @@ def train_single_service(service_key: str, cv: int = 3, random_state: int = 42) 
     tuned_total_pred = base_test + tuned_delta
 
     tuned_mae = mean_absolute_error(y_total_test, tuned_total_pred)
-    tuned_rmse = root_mean_squared_error(y_total_test, tuned_total_pred)
+    tuned_rmse = float(np.sqrt(mean_squared_error(y_total_test, tuned_total_pred)))
     tuned_r2 = r2_score(y_total_test, tuned_total_pred)
 
     # Statistik bobot kontribusi Layer 2 terhadap total harga prediksi

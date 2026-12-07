@@ -1,0 +1,4 @@
+# Dependensi tambahan untuk PythonAnywhere (memanfaatkan numpy/pandas/scikit-learn sistem)
+fastapi>=0.115.0
+pydantic>=2.9.0
+a2wsgi>=1.10.0
