@@ -72,7 +72,10 @@ class MobilOrderRequest(_BaseDeliveryRequest):
 
 
 class TitipBeliOrderRequest(BaseModel):
-    shopping_location: str = Field(..., min_length=2, description="Lokasi belanja populer di Samarinda")
+    shopping_location: Optional[str] = Field(
+        None,
+        description="Opsional lokasi belanja di Samarinda (boleh kosong/null di awal jika dipilih mitra saat order berjalan)",
+    )
     item_count: int = Field(..., ge=1, le=100, description="Jumlah barang titipan")
     store_count: int = Field(1, ge=1, le=20, description="Jumlah toko yang dikunjungi")
     difficulty_item: str = Field(
@@ -91,10 +94,18 @@ class TitipBeliOrderRequest(BaseModel):
         description="Opsional bobot redaman Layer 2 (default 1.0)",
     )
 
+    @field_validator("shopping_location")
+    @classmethod
+    def normalize_empty_shopping_location(cls, v):
+        if v is None:
+            return None
+        stripped = v.strip()
+        return stripped if stripped else None
+
     model_config = ConfigDict(
         json_schema_extra={
             "example": {
-                "shopping_location": "Pasar Segiri",
+                "shopping_location": None,
                 "item_count": 9,
                 "store_count": 2,
                 "difficulty_item": "sulit/khusus",

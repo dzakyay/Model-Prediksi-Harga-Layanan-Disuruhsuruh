@@ -254,6 +254,11 @@ class PricePredictorV2:
 
         df = cls._normalize_inputs(service_key, df)
 
+        # Pastikan seluruh kolom Layer 2 tersedia (misal shopping_location yang dikosongkan)
+        for col in layer2_cols:
+            if col not in df.columns:
+                df[col] = np.nan
+
         # Tahap 3: Layer 1 Harga Awal (Deterministik SOP, Tanpa ML)
         layer1_prices = compute_layer1_series(service_key, df)
 

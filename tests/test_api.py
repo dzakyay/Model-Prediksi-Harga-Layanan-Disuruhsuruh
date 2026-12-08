@@ -113,13 +113,28 @@ def test_predict_titip_beli_and_dynamic_route():
         "distance_km": 5.2,
     }
     res_direct = client.post("/api/v1/predict/titip_beli", json=payload)
-    res_dyn = client.post("/api/v1/predict/titip_beli", json=payload)
     assert res_direct.status_code == 200
-    assert res_dyn.status_code == 200
     body = res_direct.json()
     assert body["layer1_base_price"] == 21000
     assert body["layer2_delta_rp"] == 15000
     assert body["recommended_price"] == 36000
+
+    # shopping_location opsional: boleh tidak dikirim, null, atau string kosong ""
+    for empty_loc in [{}, {"shopping_location": None}, {"shopping_location": "   "}]:
+        p_opt = {
+            "item_count": 3,
+            "store_count": 1,
+            "difficulty_item": "sederhana",
+            "difficulty_level": "sederhana",
+            "distance_km": 4.0,
+            **empty_loc,
+        }
+        res_opt = client.post("/api/v1/predict/titip_beli", json=p_opt)
+        assert res_opt.status_code == 200
+        b_opt = res_opt.json()
+        assert b_opt["layer1_base_price"] == 17000
+        assert b_opt["layer2_delta_rp"] == 5000
+        assert b_opt["recommended_price"] == 22000
 
 
 def test_error_handling_validation_excluded_and_not_found():
