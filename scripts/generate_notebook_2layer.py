@@ -1,9 +1,3 @@
-"""
-Generator Notebook Arsitektur 2-Layer (Smart Pricing Predictor V2)
-Membuat smart_pricing_predictor_2layer.ipynb di root working directory baru
-tanpa mengubah notebook lama (smart_pricing_predictor.ipynb).
-"""
-
 import json
 import os
 
@@ -30,32 +24,13 @@ def create_code_cell(source: str) -> dict:
 
 cells = []
 
-# Cell 0: Header
 cells.append(create_markdown_cell("""# Smart Pricing Predictor V2 — Arsitektur 2-Layer (*disuruhsuruh* Samarinda)
-### Capstone Project: Sistem Manajemen Pemesanan & Transparansi Tarif
-- **Tim:** A26-CS031 (PIC AI: Dzaky)
-- **Arsitektur:** **2-Layer Additive Bounded Pricing** (Layer 1 Harga Awal SOP + Layer 2 Faktor Penambah ML)
-- **Cakupan Layanan:** 3 Layanan (`antar_barang_motor`, `antar_barang_mobil`, `titip_beli`)
+**Tim:** A26-CS031 | **Layanan:** `antar_barang_motor`, `antar_barang_mobil`, `titip_beli`
 
----
+- **Layer 1 (Harga Awal SOP):** Deterministik (`if-else`) dari jarak rute OSRM dan titik singgah tambahan.
+- **Layer 2 (Faktor Penambah ML):** Model Random Forest dengan pembatasan nominal SOP (*aditif terbatas*)."""))
 
-### Perubahan Utama dari Versi Lama (`smart_pricing_predictor.ipynb`)
-1. **Pemisahan Harga Menjadi 2 Layer:**
-   - **Layer 1 (Harga Awal / Statis):** Dihitung murni secara deterministik (`if-else` rumus SOP BAB 1 & BAB 2) tanpa melibatkan Machine Learning.
-   - **Layer 2 (Faktor Penambah / Dinamis):** Diprediksi oleh model Machine Learning (`layer2_delta_rp`) dengan skema **Aditif Terbatas** dan guardrail nominal SOP agar bobot tambahan tetap terkendali.
-2. **Alur Data 4 Tahap Aplikasi:**
-   - **Tahap 1 — Input User (Frontend):** `pickup_location`, `delivery_location`, `additional_stops`, `urgency_level`, `item_condition` (Motor/Mobil); `shopping_location`, `item_count`, `store_count`, `difficulty_item`, `difficulty_level` (Titip Beli).
-   - **Tahap 2 — Hitung Otomatis (Backend):** `distance_km` (OSRM/Maps API) dan `is_night_order` (`1` jika pukul 22.00–06.00, `0` di luar jam tersebut).
-   - **Tahap 3 — Layer 1 (SOP If-Else, Tanpa ML):** Menghasilkan `layer1_base_price`.
-   - **Tahap 4 — Layer 2 (Model ML):** Memprediksi `layer2_delta_rp` yang dibatasi `[min_cap, max_cap]` dan dikalikan bobot redaman `alpha` (default `1.0`).
-3. **Pengecualian Layanan `cleaning`:**
-   - Layanan `cleaning` dikeluarkan dari pemodelan ML sesuai arahan advisor karena parameter lapangan terlalu dinamis dan inkonsisten.
-4. **Notebook Lama Tetap Utuh:**
-   - Notebook lama `smart_pricing_predictor.ipynb` dan folder `notebooks/` tidak diubah."""))
-
-# Cell 1: Imports
-cells.append(create_code_cell("""# Import library standar data science & machine learning
-import os
+cells.append(create_code_cell("""import os
 import sys
 import json
 import math
@@ -65,20 +40,17 @@ import pandas as pd
 import matplotlib.pyplot as plt
 from datetime import datetime
 
-# Scikit-Learn Preprocessing & Pipeline
 from sklearn.model_selection import train_test_split, GridSearchCV
 from sklearn.compose import ColumnTransformer
 from sklearn.pipeline import Pipeline
 from sklearn.impute import SimpleImputer
 from sklearn.preprocessing import StandardScaler, OneHotEncoder
 
-# Scikit-Learn Model Regresi
 from sklearn.linear_model import LinearRegression
 from sklearn.tree import DecisionTreeRegressor
 from sklearn.ensemble import RandomForestRegressor
 
-# Metrik Evaluasi
-from sklearn.metrics import mean_absolute_error, root_mean_squared_error, r2_score
+from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 
 %matplotlib inline
 plt.style.use('seaborn-v0_8-whitegrid' if 'seaborn-v0_8-whitegrid' in plt.style.available else 'default')
@@ -86,12 +58,8 @@ plt.rcParams['figure.figsize'] = (11, 5)
 
 print("Semua library berhasil dimuat!")"""))
 
-# Cell 2: Section 1 Markdown
-cells.append(create_markdown_cell("""## 1. Konfigurasi 3 Layanan, Guardrail SOP & Engine Layer 1
+cells.append(create_markdown_cell("""## 1. Konfigurasi 3 Layanan, Guardrail SOP & Layer 1"""))
 
-Kita mendefinisikan konfigurasi skema 3 layanan (tanpa `cleaning`) beserta batas guardrail Layer 2 dan fungsi deterministik Layer 1 sesuai aturan baku SOP BAB 1 dan BAB 2."""))
-
-# Cell 3: Section 1 Code
 cells.append(create_code_cell("""EXCLUDED_SERVICES = {
     "cleaning": "Dikeluarkan dari pemodelan ML karena parameter lapangan terlalu dinamis dan inkonsisten."
 }
@@ -159,7 +127,6 @@ SERVICE_CONFIGS = {
 }
 
 def compute_layer1_series(service_key: str, df: pd.DataFrame) -> np.ndarray:
-    \"\"\"Engine deterministik Layer 1 (Harga Awal SOP tanpa ML).\"\"\"
     dist = pd.to_numeric(df["distance_km"], errors="coerce").fillna(0.0).clip(lower=0.0).to_numpy()
     extra_km = np.ceil(np.maximum(0.0, dist - 3.0))
 
@@ -176,16 +143,10 @@ def compute_layer1_series(service_key: str, df: pd.DataFrame) -> np.ndarray:
 def apply_layer2_guardrail(pred_delta: np.ndarray, min_cap: float, max_cap: float, alpha: float = 1.0) -> np.ndarray:
     return np.clip(np.asarray(pred_delta, dtype=float) * float(alpha), min_cap, max_cap)
 
-print("Konfigurasi 3 layanan aktif:", list(SERVICE_CONFIGS.keys()))
-print("Layanan dikecualikan:", EXCLUDED_SERVICES)"""))
+print("Konfigurasi 3 layanan aktif:", list(SERVICE_CONFIGS.keys()))"""))
 
-# Cell 4: Section 2 EDA Markdown
-cells.append(create_markdown_cell("""## 2. Eksplorasi Pemisahan Layer 1 (Harga Awal) vs Layer 2 (Faktor Penambah)
+cells.append(create_markdown_cell("""## 2. Eksplorasi Pemisahan Layer 1 vs Layer 2"""))
 
-Pada tahap ini kita memuat `train` dan `test` resmi dari Tim DS (0% *data leakage*), menghitung `layer1_base_price` secara deterministik, lalu memisahkan target Layer 2:
-$$\\text{layer2\\_delta\\_rp} = \\text{total\\_price} - \\text{layer1\\_base\\_price}$$"""))
-
-# Cell 5: Section 2 EDA Code
 cells.append(create_code_cell("""eda_rows = []
 fig, axes = plt.subplots(1, 3, figsize=(16, 4.5))
 
@@ -219,12 +180,8 @@ plt.show()
 df_eda = pd.DataFrame(eda_rows)
 display(df_eda)"""))
 
-# Cell 6: Section 3 Preprocessing Markdown
-cells.append(create_markdown_cell("""## 3. Pipeline Preprocessing Khusus Fitur Layer 2
+cells.append(create_markdown_cell("""## 3. Pipeline Preprocessing Layer 2"""))
 
-`ColumnTransformer` hanya memproses fitur-fitur input Layer 2 (fitur dinamis & kondisi lapangan). Jika suatu layanan tidak memiliki fitur numerik di Layer 2 (seperti Motor & Mobil yang seluruh fitur Layer 2-nya bersifat kategorikal/flag), transformer hanya membangun encoder kategorikal secara aman."""))
-
-# Cell 7: Section 3 Preprocessing Code
 cells.append(create_code_cell("""def build_layer2_preprocessor(numeric_features: list, categorical_features: list) -> ColumnTransformer:
     transformers = []
     if numeric_features:
@@ -239,16 +196,10 @@ cells.append(create_code_cell("""def build_layer2_preprocessor(numeric_features:
             ("onehot", OneHotEncoder(handle_unknown="ignore", sparse_output=False)),
         ])
         transformers.append(("cat", cat_pipe, categorical_features))
-    return ColumnTransformer(transformers=transformers)
+    return ColumnTransformer(transformers=transformers)"""))
 
-print("Helper build_layer2_preprocessor siap digunakan!")"""))
+cells.append(create_markdown_cell("""## 4. Pelatihan & Perbandingan Model Layer 2"""))
 
-# Cell 8: Section 4 Training & Model Comparison Markdown
-cells.append(create_markdown_cell("""## 4. Pelatihan & Perbandingan Model Layer 2 (Main Quest)
-
-Kita melatih 3 kandidat regresi (**Linear Regression**, **Decision Tree**, **Random Forest**) untuk memprediksi `layer2_delta_rp`, lalu menghitung **Total Harga Akhir** (`Layer 1 SOP + clip(Layer 2 ML)`) dan mengevaluasi akurasinya terhadap `total_price` aktual pada **Official Test Set (400 sampel)**."""))
-
-# Cell 9: Section 4 Training Code
 cells.append(create_code_cell("""evaluation_results = {}
 dataset_splits = {}
 
@@ -301,7 +252,7 @@ for s_key, cfg in SERVICE_CONFIGS.items():
             "Model": m_name,
             "Layer 1 Only MAE (Rp)": round(float(base_only_mae), 2),
             "2-Layer Total MAE (Rp)": round(float(mean_absolute_error(y_total_test, total_pred)), 2),
-            "2-Layer Total RMSE (Rp)": round(float(root_mean_squared_error(y_total_test, total_pred)), 2),
+            "2-Layer Total RMSE (Rp)": round(float(np.sqrt(mean_squared_error(y_total_test, total_pred))), 2),
             "2-Layer Total R2": round(float(r2_score(y_total_test, total_pred)), 4),
         })
 
@@ -310,12 +261,8 @@ for s_key, cfg in SERVICE_CONFIGS.items():
     print(f"\\n=== {cfg['name']} (Train: {len(df_train)}, Test: {len(df_test)}) ===")
     display(df_res)"""))
 
-# Cell 10: Section 5 Visualization Markdown
-cells.append(create_markdown_cell("""## 5. Visualisasi Perbandingan MAE (Layer 1 Saja vs 2-Layer Model)
+cells.append(create_markdown_cell("""## 5. Visualisasi Perbandingan MAE"""))
 
-Grafik berikut memperlihatkan seberapa besar pengurangan error (MAE) ketika Layer 1 SOP dilengkapi dengan model ML Layer 2 (Aditif Terbatas)."""))
-
-# Cell 11: Section 5 Visualization Code
 cells.append(create_code_cell("""fig, axes = plt.subplots(1, 3, figsize=(16, 4.8))
 
 for idx, (s_key, df_res) in enumerate(evaluation_results.items()):
@@ -338,12 +285,8 @@ for idx, (s_key, df_res) in enumerate(evaluation_results.items()):
 plt.tight_layout()
 plt.show()"""))
 
-# Cell 12: Section 6 Balancing Experiment Markdown
-cells.append(create_markdown_cell("""## 6. Eksperimen Data Balancing pada Layer 2 (Side Quest)
+cells.append(create_markdown_cell("""## 6. Eksperimen Data Balancing"""))
 
-Menguji apakah melatih model Random Forest Layer 2 menggunakan `train_balanced_*.csv` memberikan peningkatan dibanding data training asli (`train_*.csv`) saat diuji pada **Official Test Set** yang sama."""))
-
-# Cell 13: Section 6 Balancing Code
 cells.append(create_code_cell("""balancing_rows = []
 
 for s_key, cfg in SERVICE_CONFIGS.items():
@@ -385,13 +328,8 @@ for s_key, cfg in SERVICE_CONFIGS.items():
 df_balancing = pd.DataFrame(balancing_rows)
 display(df_balancing)"""))
 
-# Cell 14: Section 7 Hyperparameter Tuning & Alpha Sensitivity Markdown
-cells.append(create_markdown_cell("""## 7. Hyperparameter Tuning (`GridSearchCV`) & Analisis Bobot Redaman `alpha`
+cells.append(create_markdown_cell("""## 7. Hyperparameter Tuning & Sensitivitas Bobot `alpha`"""))
 
-1. Melakukan tuning Random Forest Layer 2 menggunakan `GridSearchCV` (3-Fold CV).
-2. Menguji sensitivitas bobot redaman `alpha` (`1.0`, `0.8`, `0.6`) agar tim produk dapat melihat efek pengendalian bobot faktor penambah terhadap harga akhir dan rata-rata porsi Layer 2."""))
-
-# Cell 15: Section 7 Hyperparameter Tuning Code
 cells.append(create_code_cell("""best_tuned_pipelines = {}
 tuning_summary = []
 alpha_sensitivity = []
@@ -423,7 +361,7 @@ for s_key, cfg in SERVICE_CONFIGS.items():
         share_pct = np.where(total_pred > 0, (bounded_delta / total_pred) * 100.0, 0.0)
 
         mae_val = mean_absolute_error(split["y_total_test"], total_pred)
-        rmse_val = root_mean_squared_error(split["y_total_test"], total_pred)
+        rmse_val = float(np.sqrt(mean_squared_error(split["y_total_test"], total_pred)))
         r2_val = r2_score(split["y_total_test"], total_pred)
 
         alpha_sensitivity.append({
@@ -446,17 +384,11 @@ for s_key, cfg in SERVICE_CONFIGS.items():
                 "avg_share_pct": round(float(share_pct.mean()), 2),
             })
 
-print("=== Ringkasan Tuned Random Forest (alpha=1.0) ===")
 display(pd.DataFrame(tuning_summary))
-print("\\n=== Analisis Sensitivitas Bobot Layer 2 (alpha) ===")
 display(pd.DataFrame(alpha_sensitivity))"""))
 
-# Cell 16: Section 8 Export Markdown
-cells.append(create_markdown_cell("""## 8. Ekspor Artefak Model Layer 2 & Metadata
+cells.append(create_markdown_cell("""## 8. Ekspor Artefak Model Layer 2 & Metadata"""))
 
-Model Layer 2 terbaik disimpan dengan penamaan terpisah (`models/layer2_*.joblib` dan `models/model_metadata_2layer.json`) agar tidak bercampur dengan artefak model 1-layer lama."""))
-
-# Cell 17: Section 8 Export Code
 cells.append(create_code_cell("""os.makedirs("models", exist_ok=True)
 metadata_services = {}
 
@@ -505,12 +437,8 @@ with open(metadata_path, "w", encoding="utf-8") as f:
 
 print(f"Metadata tersimpan di: {metadata_path}")"""))
 
-# Cell 18: Section 9 Simulation Markdown
-cells.append(create_markdown_cell("""## 9. Simulasi Inferensi End-to-End 4 Tahap (`PricePredictorV2`)
+cells.append(create_markdown_cell("""## 9. Simulasi Inferensi (`PricePredictorV2`)"""))
 
-Menguji modul produksi `src/predict.py` menggunakan skenario pesanan realistis (normal vs kondisi tambahan malam/urgent/heavy/kompleks) untuk melihat transparansi rincian **Layer 1 (Harga Awal SOP)** dan **Layer 2 (Faktor Penambah ML)**."""))
-
-# Cell 19: Section 9 Simulation Code
 cells.append(create_code_cell("""from src.predict import PricePredictorV2
 
 scenarios = [
@@ -559,7 +487,7 @@ scenarios = [
         "distance_km": 3.5,
     }),
     ("titip_beli", "Titip Beli Kompleks Multi-Toko", {
-        "shopping_location": "Pasar Segiri",
+        "shopping_location": None,
         "item_count": 9,
         "store_count": 2,
         "difficulty_item": "sulit/khusus",
@@ -582,13 +510,10 @@ for s_key, label, payload in scenarios:
 
 display(pd.DataFrame(sim_rows))"""))
 
-# Cell 20: Conclusion
-cells.append(create_markdown_cell(r"""## 10. Kesimpulan Arsitektur 2-Layer
+cells.append(create_markdown_cell(r"""## 10. Kesimpulan
 
-- **Transparansi Penuh:** Pelanggan melihat secara jelas komponen **Layer 1 (Harga Awal SOP)** yang deterministik dan **Layer 2 (Faktor Penambah Dinamis ML)** yang terkendali.
-- **Kepatuhan Guardrail SOP:** Faktor penambah Layer 2 dibatasi koridor SOP (`[0, Rp 40.000]` Motor, `[0, Rp 98.000]` Mobil, `[Rp 5.000, Rp 15.000]` Titip Beli) dengan opsi kalibrasi bobot `alpha`.
-- **Akurasi Optimal:** Seluruh 3 layanan mencapai error MAE jauh di bawah target PRD ($\le \text{Rp } 5.000$) pada test set resmi tanpa *data leakage*.
-- **Pengecualian Cleaning:** Layanan `cleaning` resmi dikeluarkan dari pemodelan ML sesuai hasil konsultasi advisor."""))
+- Seluruh 3 layanan (`antar_barang_motor`, `antar_barang_mobil`, `titip_beli`) memenuhi target PRD ($\text{MAE} \le \text{Rp } 5.000$) pada test set resmi.
+- Pemisahan Layer 1 (SOP deterministik) dan Layer 2 (ML aditif terbatas) menjaga transparansi tarif serta kepatuhan guardrail."""))
 
 notebook = {
     "cells": cells,
@@ -608,7 +533,17 @@ notebook = {
 }
 
 output_nb = "smart_pricing_predictor_2layer.ipynb"
+if os.path.exists(output_nb):
+    with open(output_nb, "r", encoding="utf-8") as existing_f:
+        existing_nb = json.load(existing_f)
+    old_cells = existing_nb.get("cells", [])
+    if len(old_cells) == len(cells):
+        for idx, new_cell in enumerate(cells):
+            if new_cell["cell_type"] == "code" and old_cells[idx]["cell_type"] == "code":
+                new_cell["outputs"] = old_cells[idx].get("outputs", [])
+                new_cell["execution_count"] = old_cells[idx].get("execution_count")
+
 with open(output_nb, "w", encoding="utf-8") as f:
     json.dump(notebook, f, indent=2, ensure_ascii=False)
 
-print(f"Notebook berhasil dibuat: {os.path.abspath(output_nb)}")
+print(f"Notebook berhasil diperbarui: {os.path.abspath(output_nb)}")

@@ -6,12 +6,10 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 
 WORKDIR /app
 
-# Install production serving dependencies only
 COPY requirements-serve.txt .
 RUN pip install --no-cache-dir --upgrade pip && \
     pip install --no-cache-dir -r requirements-serve.txt
 
-# Copy runtime application code and 2-Layer trained model artifacts
 COPY app.py .
 COPY src/ ./src/
 COPY models/layer2_*.joblib ./models/

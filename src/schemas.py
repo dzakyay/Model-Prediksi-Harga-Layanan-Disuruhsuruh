@@ -1,7 +1,3 @@
-"""
-Skema Request & Response Pydantic untuk REST API Smart Pricing Predictor V2 (2-Layer).
-"""
-
 from typing import Any, Dict, List, Optional, Union
 from pydantic import BaseModel, ConfigDict, Field, field_validator
 
@@ -9,18 +5,18 @@ from pydantic import BaseModel, ConfigDict, Field, field_validator
 class _BaseDeliveryRequest(BaseModel):
     pickup_location: str = Field(..., min_length=2, description="Kecamatan penjemputan di Samarinda")
     delivery_location: str = Field(..., min_length=2, description="Kecamatan tujuan di Samarinda")
-    distance_km: float = Field(..., ge=0.0, le=200.0, description="Jarak rute berkendara (km) dari backend/OSRM")
+    distance_km: float = Field(..., ge=0.0, le=200.0, description="Jarak rute berkendara (km)")
     additional_stops: int = Field(0, ge=0, le=20, description="Jumlah titik singgah tambahan")
     item_condition: str = Field("standard", description="Kondisi barang ('standard' atau 'heavy')")
     is_night_order: Optional[Union[int, bool]] = Field(
         None,
-        description="Status order malam pukul 22.00-06.00 (0 atau 1; otomatis dideteksi jika kosong)",
+        description="Status order malam pukul 22.00-06.00 (0 atau 1)",
     )
     alpha: Optional[float] = Field(
         None,
         gt=0.0,
         le=1.5,
-        description="Opsional bobot redaman Layer 2 (default 1.0 sesuai konfigurasi layanan)",
+        description="Bobot redaman Layer 2 (default 1.0)",
     )
 
     @field_validator("is_night_order")
@@ -74,7 +70,7 @@ class MobilOrderRequest(_BaseDeliveryRequest):
 class TitipBeliOrderRequest(BaseModel):
     shopping_location: Optional[str] = Field(
         None,
-        description="Opsional lokasi belanja di Samarinda (boleh kosong/null di awal jika dipilih mitra saat order berjalan)",
+        description="Lokasi belanja di Samarinda (opsional)",
     )
     item_count: int = Field(..., ge=1, le=100, description="Jumlah barang titipan")
     store_count: int = Field(1, ge=1, le=20, description="Jumlah toko yang dikunjungi")
@@ -91,7 +87,7 @@ class TitipBeliOrderRequest(BaseModel):
         None,
         gt=0.0,
         le=1.5,
-        description="Opsional bobot redaman Layer 2 (default 1.0)",
+        description="Bobot redaman Layer 2 (default 1.0)",
     )
 
     @field_validator("shopping_location")

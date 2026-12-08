@@ -1,8 +1,3 @@
-"""
-Engine Deterministik Layer 1 (Harga Awal SOP - Tanpa Machine Learning).
-Menghitung tarif dasar statis menggunakan aturan baku SOP BAB 1 & BAB 2 UMKM disuruhsuruh.
-"""
-
 import math
 import numpy as np
 import pandas as pd
@@ -21,10 +16,6 @@ def _safe_int(val, default: int = 0) -> int:
 
 
 def compute_layer1_breakdown(service_key: str, row: dict | pd.Series) -> dict:
-    """
-    Menghitung rincian komponen Harga Awal (Layer 1) untuk satu pesanan
-    murni berdasarkan rumus SOP tanpa ML.
-    """
     dist = max(0.0, _safe_float(row.get("distance_km"), 0.0))
 
     if service_key == "antar_barang_motor":
@@ -64,7 +55,6 @@ def compute_layer1_breakdown(service_key: str, row: dict | pd.Series) -> dict:
 
 
 def compute_layer1_series(service_key: str, df: pd.DataFrame) -> np.ndarray:
-    """Menghitung array layer1_base_price secara vektorial untuk seluruh DataFrame."""
     dist = pd.to_numeric(df["distance_km"], errors="coerce").fillna(0.0).clip(lower=0.0).to_numpy()
     extra_km = np.ceil(np.maximum(0.0, dist - 3.0))
 

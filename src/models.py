@@ -1,7 +1,3 @@
-"""
-Modul Pelatihan, Evaluasi, dan Tuning Model Regresi Layer 2 (Faktor Penambah).
-"""
-
 import numpy as np
 import pandas as pd
 from sklearn.pipeline import Pipeline
@@ -17,7 +13,6 @@ def _calc_rmse(y_true, y_pred) -> float:
 
 
 def get_candidate_models(random_state: int = 42) -> dict:
-    """Mengembalikan daftar model kandidat untuk prediksi layer2_delta_rp."""
     return {
         "Linear Regression": LinearRegression(),
         "Decision Tree": DecisionTreeRegressor(random_state=random_state),
@@ -31,7 +26,6 @@ def apply_layer2_guardrail(
     max_cap: float,
     alpha: float = 1.0,
 ) -> np.ndarray:
-    """Menerapkan bobot redaman (alpha) dan nominal guardrail [min_cap, max_cap]."""
     scaled = np.asarray(pred_delta, dtype=float) * float(alpha)
     return np.clip(scaled, min_cap, max_cap)
 
@@ -48,10 +42,6 @@ def evaluate_candidate_models(
     alpha: float = 1.0,
     random_state: int = 42,
 ) -> tuple:
-    """
-    Melatih 3 kandidat model pada target layer2_delta_rp, lalu mengevaluasi
-    total harga akhir (Layer 1 + Layer 2 Terbatas) terhadap total_price aktual.
-    """
     candidates = get_candidate_models(random_state=random_state)
     eval_records = []
     trained_pipelines = {}
@@ -94,7 +84,6 @@ def tune_random_forest(
     cv: int = 3,
     random_state: int = 42,
 ):
-    """Menjalankan GridSearchCV untuk mencari hyperparameter terbaik Random Forest Layer 2."""
     if param_grid is None:
         param_grid = {
             "regressor__n_estimators": [50, 100],

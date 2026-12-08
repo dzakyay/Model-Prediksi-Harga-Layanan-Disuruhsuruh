@@ -1,8 +1,3 @@
-"""
-Modul Pipeline Preprocessing Data untuk Fitur Layer 2 menggunakan Scikit-Learn.
-Menangani kondisi ketika fitur numerik Layer 2 kosong (misal pada Motor & Mobil).
-"""
-
 from sklearn.compose import ColumnTransformer
 from sklearn.pipeline import Pipeline
 from sklearn.impute import SimpleImputer
@@ -10,11 +5,6 @@ from sklearn.preprocessing import StandardScaler, OneHotEncoder
 
 
 def build_preprocessor(numeric_features: list, categorical_features: list) -> ColumnTransformer:
-    """
-    Membangun scikit-learn ColumnTransformer otomatis untuk Layer 2:
-    - Fitur numerik (jika ada): SimpleImputer (median) + StandardScaler
-    - Fitur kategorikal (jika ada): SimpleImputer (most_frequent) + OneHotEncoder (handle_unknown='ignore')
-    """
     transformers = []
 
     if numeric_features:

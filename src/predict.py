@@ -1,13 +1,3 @@
-"""
-Modul Inferensi & Estimasi Harga 2-Layer (FastAPI/Backend Ready).
-
-Alur 4 Tahap:
-1. Input User (Frontend): lokasi, additional_stops, urgency_level, item_condition, dll.
-2. Hitung Otomatis (Backend): distance_km (OSRM), is_night_order (22.00-06.00).
-3. Layer 1 (SOP Deterministik, Tanpa ML): layer1_base_price.
-4. Layer 2 (Model ML Aditif Terbatas): layer2_delta_rp -> Total = Layer 1 + Layer 2.
-"""
-
 import os
 import joblib
 import numpy as np
@@ -59,13 +49,10 @@ TRAINING_RANGES = {
 
 
 class PricePredictorV2:
-    """Engine inferensi arsitektur 2-Layer untuk UMKM disuruhsuruh."""
-
     _loaded_models = {}
 
     @classmethod
     def get_model(cls, service_key: str):
-        """Memuat pipeline Layer 2 (.joblib) dengan in-memory caching."""
         if service_key not in cls._loaded_models:
             config = get_service_config(service_key)
             model_path = config["model_path"]
@@ -79,7 +66,6 @@ class PricePredictorV2:
 
     @staticmethod
     def is_night_hour(dt: Optional[datetime] = None) -> int:
-        """Helper backend untuk menentukan is_night_order (22.00 - 06.00)."""
         current = dt or datetime.now()
         return 1 if (current.hour >= 22 or current.hour < 6) else 0
 
@@ -208,7 +194,7 @@ class PricePredictorV2:
         bounds = TRAINING_RANGES.get(service_key, {})
         for col, (min_v, max_v) in bounds.items():
             if col == "distance_km":
-                continue  # Layer 1 SOP mengekstrapolasi jarak secara linear tanpa batas
+                continue
             if col in row and pd.notna(row[col]):
                 val = float(row[col])
                 if val < min_v or val > max_v:
@@ -228,10 +214,6 @@ class PricePredictorV2:
         data: Union[Dict, List[Dict], pd.DataFrame],
         alpha: Optional[float] = None,
     ) -> dict:
-        """
-        Memprediksi harga dengan arsitektur 2-Layer Aditif Terbatas:
-        Total = Layer 1 (SOP Deterministik) + clip(alpha * Layer 2 ML Delta, min_cap, max_cap).
-        """
         config = get_service_config(service_key)
         model = cls.get_model(service_key)
 
@@ -254,15 +236,12 @@ class PricePredictorV2:
 
         df = cls._normalize_inputs(service_key, df)
 
-        # Pastikan seluruh kolom Layer 2 tersedia (misal shopping_location yang dikosongkan)
         for col in layer2_cols:
             if col not in df.columns:
                 df[col] = np.nan
 
-        # Tahap 3: Layer 1 Harga Awal (Deterministik SOP, Tanpa ML)
         layer1_prices = compute_layer1_series(service_key, df)
 
-        # Tahap 4: Layer 2 Model ML (Faktor Penambah Aditif Terbatas)
         raw_deltas = model.predict(df[layer2_cols])
         bounded_deltas = apply_layer2_guardrail(raw_deltas, min_cap, max_cap, alpha=used_alpha)
 
@@ -326,5 +305,4 @@ class PricePredictorV2:
         }
 
 
-# Alias untuk kompatibilitas backward dengan pemanggil lama
 PricePredictor = PricePredictorV2

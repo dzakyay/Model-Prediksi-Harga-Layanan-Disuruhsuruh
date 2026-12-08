@@ -1,12 +1,3 @@
-"""
-REST API Serving (FastAPI) untuk Smart Pricing Predictor V2 (Arsitektur 2-Layer).
-Menyediakan dokumentasi interaktif Swagger UI (/docs) & OpenAPI (/openapi.json),
-validasi Pydantic, pre-loading model di memori, serta penanganan error terstruktur.
-
-Menjalankan server lokal:
-    uvicorn src.api:app --host 0.0.0.0 --port 8000 --reload
-"""
-
 import os
 from contextlib import asynccontextmanager
 from typing import Any, Dict, Type
@@ -36,7 +27,6 @@ SERVICE_SCHEMA_MAP: Dict[str, Type[BaseModel]] = {
 
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
-    """Pre-load seluruh artefak .joblib Layer 2 saat startup agar bebas cold-start."""
     for s_key in SERVICE_CONFIGS:
         try:
             PricePredictorV2.get_model(s_key)
@@ -49,8 +39,7 @@ app = FastAPI(
     title="Smart Pricing Predictor API V2 (2-Layer) — UMKM disuruhsuruh",
     description=(
         "REST API prediksi tarif layanan UMKM *disuruhsuruh* Samarinda berbasis "
-        "**Arsitektur 2-Layer Aditif Terbatas** (Layer 1 Harga Awal SOP + Layer 2 Faktor Penambah ML). "
-        "Mencakup 3 layanan aktif (`antar_barang_motor`, `antar_barang_mobil`, `titip_beli`)."
+        "Arsitektur 2-Layer Aditif Terbatas (Layer 1 Harga Awal SOP + Layer 2 Faktor Penambah ML)."
     ),
     version="2.0.0",
     lifespan=lifespan,
@@ -62,8 +51,6 @@ app = FastAPI(
     },
 )
 
-# CORS untuk komunikasi dengan Backend Express.js / Frontend internal
-# Di production dapat diset lewat env ALLOWED_ORIGINS (dipisah koma)
 _raw_origins = os.getenv("ALLOWED_ORIGINS", "*").strip()
 _allowed_origins = ["*"] if _raw_origins == "*" else [o.strip() for o in _raw_origins.split(",") if o.strip()]
 
@@ -143,7 +130,7 @@ async def generic_exception_handler(_request: Request, _exc: Exception):
         content={
             "status": "error",
             "error_code": "INTERNAL_SERVER_ERROR",
-            "message": "Terjadi kesalahan internal pada layanan AI. Backend dapat menggunakan fallback SOP.",
+            "message": "Terjadi kesalahan internal pada layanan AI.",
             "details": None,
         },
     )
@@ -247,7 +234,7 @@ def predict_titip_beli(payload: TitipBeliOrderRequest):
     summary="Endpoint Dinamis Prediksi Tarif 2-Layer",
 )
 def predict_dynamic(service_key: str, payload: Dict[str, Any] = Body(...)):
-    get_service_config(service_key)  # Memastikan cleaning (400) & unknown key (404) ditangani konsisten
+    get_service_config(service_key)
     schema_cls = SERVICE_SCHEMA_MAP[service_key]
     try:
         validated = schema_cls(**payload)

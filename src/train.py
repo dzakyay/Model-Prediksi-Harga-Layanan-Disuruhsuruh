@@ -1,10 +1,3 @@
-"""
-Skrip Pelatihan Terpadu Arsitektur 2-Layer (Smart Pricing Predictor V2).
-Dapat dijalankan langsung melalui CLI:
-    python -m src.train --service all
-    python -m src.train --service antar_barang_motor
-"""
-
 import os
 import json
 import argparse
@@ -24,10 +17,6 @@ from src.models import evaluate_candidate_models, tune_random_forest, apply_laye
 
 
 def load_train_test_frames(config: dict, random_state: int = 42):
-    """
-    Memuat dataframe train & test resmi dari Tim DS (bebas data leakage).
-    Fallback ke 80/20 split jika file terpisah belum tersedia.
-    """
     train_path = config.get("train_path")
     test_path = config.get("test_path")
 
@@ -64,7 +53,6 @@ def train_single_service(service_key: str, cv: int = 3, random_state: int = 42) 
     )
     print(f"Sumber Split: {split_source} | Total: {total_rows} | Train: {len(df_train)} | Test: {len(df_test)}")
 
-    # Hitung Layer 1 (Harga Awal SOP) secara deterministik
     base_train = compute_layer1_series(service_key, df_train)
     base_test = compute_layer1_series(service_key, df_test)
 
@@ -76,12 +64,10 @@ def train_single_service(service_key: str, cv: int = 3, random_state: int = 42) 
     X_test = df_test[feature_cols]
 
     base_only_mae = mean_absolute_error(y_total_test, base_test)
-    print(f"Baseline Layer 1 Saja (Tanpa ML) -> MAE: Rp {base_only_mae:,.2f}")
+    print(f"Baseline Layer 1 Saja -> MAE: Rp {base_only_mae:,.2f}")
 
     preprocessor = build_preprocessor(num_cols, cat_cols)
 
-    # Evaluasi 3 model kandidat pada target Layer 2 (delta_rp)
-    print("Mengevaluasi model kandidat Layer 2 (Aditif Terbatas)...")
     df_eval, _ = evaluate_candidate_models(
         preprocessor=preprocessor,
         X_train=X_train,
@@ -102,10 +88,8 @@ def train_single_service(service_key: str, cv: int = 3, random_state: int = 42) 
         )
         baseline_metrics.append(row.to_dict())
 
-    # Side Quest: Pengujian Data Balancing pada target Layer 2
     balancing_info = None
     if os.path.exists(config["balanced_path"]):
-        print("[Side Quest] Menguji Pengaruh Data Balancing pada Layer 2...")
         df_bal = pd.read_csv(config["balanced_path"])
         base_bal = compute_layer1_series(service_key, df_bal)
         y_delta_bal = df_bal[target].to_numpy(dtype=float) - base_bal
@@ -142,8 +126,6 @@ def train_single_service(service_key: str, cv: int = 3, random_state: int = 42) 
         print(f"  RF Asli     -> Total MAE: Rp {rf_orig_row['Total MAE (Rp)']:,.2f} | R2: {rf_orig_row['Total R2']}")
         print(f"  RF Balanced -> Total MAE: Rp {mae_bal:,.2f} | R2: {r2_bal:.4f}")
 
-    # Hyperparameter Tuning Random Forest Layer 2
-    print("Melakukan Hyperparameter Tuning (GridSearchCV) Layer 2...")
     best_pipe, best_params = tune_random_forest(
         preprocessor, X_train, y_delta_train, cv=cv, random_state=random_state
     )
@@ -153,8 +135,6 @@ def train_single_service(service_key: str, cv: int = 3, random_state: int = 42) 
     tuned_mae = mean_absolute_error(y_total_test, tuned_total_pred)
     tuned_rmse = float(np.sqrt(mean_squared_error(y_total_test, tuned_total_pred)))
     tuned_r2 = r2_score(y_total_test, tuned_total_pred)
-
-    # Statistik bobot kontribusi Layer 2 terhadap total harga prediksi
     share_pct = np.where(tuned_total_pred > 0, (tuned_delta / tuned_total_pred) * 100.0, 0.0)
 
     print(f"Best Params: {best_params}")
@@ -163,7 +143,7 @@ def train_single_service(service_key: str, cv: int = 3, random_state: int = 42) 
 
     model_path = config["model_path"]
     joblib.dump(best_pipe, model_path)
-    print(f"Artefak model Layer 2 tersimpan di: {model_path}")
+    print(f"Artefak model tersimpan di: {model_path}")
 
     return {
         "service_key": service_key,
@@ -198,7 +178,6 @@ def train_single_service(service_key: str, cv: int = 3, random_state: int = 42) 
 
 
 def train_all(cv: int = 3, random_state: int = 42):
-    print("=== MEMULAI PELATIHAN ARSITEKTUR 2-LAYER (3 LAYANAN) ===")
     services_summary = {}
     balancing_summaries = []
 
@@ -221,8 +200,7 @@ def train_all(cv: int = 3, random_state: int = 42):
             f,
             indent=4,
         )
-    print(f"\nMetadata 2-Layer berhasil disimpan di: {METADATA_PATH}")
-    print("Seluruh model Layer 2 (3 layanan) berhasil dilatih dan diekspor!")
+    print(f"\nMetadata tersimpan di: {METADATA_PATH}")
 
 
 if __name__ == "__main__":
@@ -232,7 +210,7 @@ if __name__ == "__main__":
         type=str,
         default="all",
         choices=list(SERVICE_CONFIGS.keys()) + ["all"],
-        help="Layanan yang akan dilatih (default: all)",
+        help="Layanan yang akan dilatih",
     )
     args = parser.parse_args()
 
