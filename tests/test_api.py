@@ -154,9 +154,7 @@ def test_error_handling_validation_excluded_and_not_found():
     assert res_bad_dyn.json()["error_code"] == "INVALID_INPUT"
 
     res_clean = client.post("/api/v1/predict/cleaning", json={"distance_km": 5.0})
-    assert res_clean.status_code == 400
-    assert res_clean.json()["error_code"] == "SERVICE_EXCLUDED_OR_INVALID"
+    assert res_clean.status_code == 404
 
     res_unk = client.post("/api/v1/predict/layanan_palsu", json={"distance_km": 5.0})
     assert res_unk.status_code == 404
-    assert res_unk.json()["error_code"] == "SERVICE_NOT_FOUND"

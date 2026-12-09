@@ -1,14 +1,13 @@
 import os
 from contextlib import asynccontextmanager
-from typing import Any, Dict, Type
 
-from fastapi import Body, FastAPI, Request, status
+from fastapi import FastAPI, Request, status
 from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
-from pydantic import BaseModel, ValidationError
+from pydantic import BaseModel
 
-from src.config import EXCLUDED_SERVICES, SERVICE_CONFIGS, get_service_config
+from src.config import EXCLUDED_SERVICES, SERVICE_CONFIGS
 from src.predict import PricePredictorV2
 from src.schemas import (
     ErrorResponse,
@@ -17,12 +16,6 @@ from src.schemas import (
     PredictionResponse,
     TitipBeliOrderRequest,
 )
-
-SERVICE_SCHEMA_MAP: Dict[str, Type[BaseModel]] = {
-    "antar_barang_motor": MotorOrderRequest,
-    "antar_barang_mobil": MobilOrderRequest,
-    "titip_beli": TitipBeliOrderRequest,
-}
 
 
 @asynccontextmanager
@@ -225,19 +218,3 @@ def predict_mobil(payload: MobilOrderRequest):
 )
 def predict_titip_beli(payload: TitipBeliOrderRequest):
     return _run_prediction("titip_beli", payload)
-
-
-@app.post(
-    "/api/v1/predict/{service_key}",
-    response_model=PredictionResponse,
-    tags=["Predictions"],
-    summary="Endpoint Dinamis Prediksi Tarif 2-Layer",
-)
-def predict_dynamic(service_key: str, payload: Dict[str, Any] = Body(...)):
-    get_service_config(service_key)
-    schema_cls = SERVICE_SCHEMA_MAP[service_key]
-    try:
-        validated = schema_cls(**payload)
-    except ValidationError as exc:
-        raise RequestValidationError(exc.errors()) from exc
-    return _run_prediction(service_key, validated)

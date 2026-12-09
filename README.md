@@ -174,7 +174,6 @@ Dokumentasi interaktif tersedia di `/docs` dan skema OpenAPI di `/openapi.json`.
 | `POST` | `/api/v1/predict/antar_barang_motor` | Prediksi tarif 2-Layer Motor |
 | `POST` | `/api/v1/predict/antar_barang_mobil` | Prediksi tarif 2-Layer Mobil/Pickup |
 | `POST` | `/api/v1/predict/titip_beli` | Prediksi tarif 2-Layer Titip Beli |
-| `POST` | `/api/v1/predict/{service_key}` | Endpoint dinamis (menolak `cleaning` dengan HTTP `400`) |
 
 ### 3. Automated Test Suite
 ```bash
