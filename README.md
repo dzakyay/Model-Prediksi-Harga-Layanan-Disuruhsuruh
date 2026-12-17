@@ -42,16 +42,14 @@ $$\text{Total\_Harga} = \text{Harga\_Awal}_{\text{Layer 1}} + \text{clip}\big(\a
 
 ## 3. Sumber Data, API Publik & Library
 
-1. **Dataset Tim Data Science & Internal UMKM (`data/`):**
-   - `data/antar_barang_motor/` (`dataset_antarbarang_motor.csv`, `train_*`, `test_*`, `train_balanced_*`) — 2.000 baris (1.600 train / 400 test).
-   - `data/antar_barang_mobil/` (`dataset_antarbarang_mobil.csv`, `train_*`, `test_*`, `train_balanced_*`) — 2.000 baris (1.600 train / 400 test).
-   - `data/titip_beli/` (`dataset_dss_titip_beli.csv`, `train_*`, `test_*`, `train_balanced_*`) — 2.000 baris (1.600 train / 400 test).
+1. **Dataset Internal UMKM (`data/`):**
    - `data/disuruhsuruh/Pencatatan_orderan_disuruhsuruh.xlsx` — 516 catatan transaksi riil UMKM sebagai kalibrasi SOP internal BAB 0–5.
 2. **Dataset Publik Referensi Distribusi Fitur:**
    - **Olist Brazilian E-Commerce Dataset:** Sebaran jarak pengiriman lokal (`jarak_olist_lokal`).
-   - **Delivery Cost Prediction / Raw Delivery Data:** Probabilitas barang berat (`p_heavy`) dan prioritas pesanan.
+   - **Logistics Delivery Cost Prediction / Raw Delivery Data:** Probabilitas barang berat (`p_heavy`) dan prioritas pesanan.
    - **Indonesia E-Commerce Logistics:** Rasio layanan ekspres (`p_urgent`) dan *benchmark* tarif IDR.
    - **Dunnhumby & Omnichannel Retail Dataset:** Distribusi jumlah barang (`item_count`) dan tingkat kesulitan fisik barang (`difficulty_item`) pada Titip Beli.
+   - **A Connected In-Store and Online Customer:** Membentuk skor atribut fisik produk untuk mengklasifikasikan tingkat kesulitan belanja (difficulty_item: sederhana, sedang/banyak, dan sulit/khusus) dengan ambang kalibrasi kuantil 62% dan 88%.
 3. **API & Topologi Geografis Publik:**
    - **OSRM (Open Source Routing Machine):** Jarak rute berkendara aktual antarkecamatan & lokasi belanja di Kota Samarinda.
    - **OpenStreetMap Nominatim:** Geocoding koordinat 10 kecamatan Samarinda dan 9 lokasi belanja populer.
