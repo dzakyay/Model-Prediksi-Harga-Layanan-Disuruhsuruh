@@ -60,7 +60,7 @@ $$\text{Total\_Harga} = \text{Harga\_Awal}_{\text{Layer 1}} + \text{clip}\big(\a
 
 ## 4. Perbandingan Model & Pemilihan Model Terbaik
 
-Seluruh model dilatih dari nol pada `train_*.csv` (1.600 baris) dan dievaluasi pada **Official Test Set (`test_*.csv`, 400 sampel)** menggunakan metrik **MAE**, **RMSE**, dan **$R^2$** (target PRD: $\text{MAE} \le \text{Rp } 5.000$).
+Seluruh model dilatih dari nol pada `train_*.csv` (1.600 baris) dan dievaluasi pada **Official Test Set (`test_*.csv`, 400 sampel)** menggunakan metrik **MAE**, **RMSE**, dan **$R^2$**.
 
 | Layanan | Konfigurasi / Model | Total MAE (Rp) | Total RMSE (Rp) | Total $R^2$ |
 | :--- | :--- | :---: | :---: | :---: |
